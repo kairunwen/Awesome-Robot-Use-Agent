@@ -10415,5 +10415,12 @@
       "year": 2026,
       "source": "https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf"
     }
+  },
+  "https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82": {
+    "source": "https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82",
+    "date": "2026-11-26",
+    "authors": [
+      "Pham Binh"
+    ]
   }
 }

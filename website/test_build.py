@@ -74,7 +74,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertTrue(all(img.get('align') == 'texttop' for img in page.select('#learning-resources img[alt="YouTube"]')))
         self.assertLess(source.index('\n## Benchmarks\n'), source.index('\n## Learning Resources\n'))
         self.assertLess(source.index('\n## Learning Resources\n'), source.index('\n## 🤝 Contributing\n'))
-        for ident, count in [('articles', 8), ('papers', 221), ('datasets', 5), ('benchmarks-1', 67)]:
+        for ident, count in [('articles', 9), ('papers', 221), ('datasets', 5), ('benchmarks-1', 67)]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())
         disclosures = page.select('#projects details.project-group')
@@ -138,7 +138,7 @@ class WebsiteTest(unittest.TestCase):
         agentic_robots = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2610.20442"]').find_parent(class_='reading-entry')
         self.assertIn('Towards Agentic Robots: Model, Data, Environment, and Harness', agentic_robots.get_text())
         self.assertIsNotNone(agentic_robots.find('a', href='https://github.com/chonghanqin/Awesome-Agentic-Robots'))
-        self.assertEqual(len(page.select('#articles .reading-entry')), 8)
+        self.assertEqual(len(page.select('#articles .reading-entry')), 9)
         for card in page.select('.reading-entry'):
             link_labels = [a.get_text(strip=True) for a in card.select('.reading-links a')]
             priorities = [{'Paper': 0, 'Report': 1, 'Project': 2, 'PDF': 3}.get(label, 4) for label in link_labels]
@@ -236,7 +236,7 @@ class WebsiteTest(unittest.TestCase):
             'https://arxiv.org/abs/2609.10522',
         ])
         self.assertFalse(page.select('.reading-resource.is-unlisted[href]'))
-        self.assertEqual(len(page.select('#articles .reading-resources')), 8)
+        self.assertEqual(len(page.select('#articles .reading-resources')), 9)
         self.assertNotIn('not independently deployed here', show.select_one('.entry-body').get_text())
         self.assertNotIn('not independently deployed here', show.select_one('.reading-description').get_text())
         source_demos = project_source.select('table:has(th:first-child)')

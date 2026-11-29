@@ -8343,36 +8343,6 @@
       "source": "https://mind2act-world.com/"
     }
   },
-  "https://mit-han-lab.github.io/pear-blog/paper.pdf": {
-    "source": "https://mit-han-lab.github.io/pear-blog/",
-    "date": "2026",
-    "authors": [
-      "Jiaming Tang",
-      "Zhuoyang Zhang",
-      "Junxian Guo",
-      "Fangzhou Zhao",
-      "Yilong Zhao",
-      "Zekai Li",
-      "Xingyang Li",
-      "Yuyang Zhao",
-      "Song Bian",
-      "Zhijian Liu",
-      "Song Han"
-    ],
-    "institutions": [
-      {
-        "name": "MIT",
-        "url": "https://www.mit.edu/",
-        "logo": "institutions/48b327b71a4b.ico",
-        "logo_source": "https://www.mit.edu/themes/mit/assets/favicon/favicon.ico"
-      }
-    ],
-    "publication": {
-      "venue": "Technical report",
-      "year": 2026,
-      "source": "https://mit-han-lab.github.io/pear-blog/paper.pdf"
-    }
-  },
   "https://arxiv.org/abs/2611.16872": {
     "source": "https://arxiv.org/pdf/2611.16872",
     "date": "2026-11-12",
@@ -9777,6 +9747,673 @@
       "venue": "ArXiv",
       "year": 2026,
       "source": "https://arxiv.org/abs/2611.30989"
+    }
+  },
+  "https://arxiv.org/abs/2611.26341": {
+    "source": "https://arxiv.org/abs/2611.26341",
+    "date": "2026-11-19",
+    "authors": [
+      "Zilang Cen",
+      "Chao Tang",
+      "Fangcheng Liu",
+      "Weishi Mi",
+      "Wei Hao",
+      "JiaYu Xu",
+      "Dehao Huang",
+      "Yehui Tang",
+      "Xiaohui Cui",
+      "Tingguang Li",
+      "Xiaoyuan Zhang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.26341"
+    }
+  },
+  "https://arxiv.org/abs/2611.32093": {
+    "source": "https://arxiv.org/abs/2611.32093",
+    "date": "2026-11-24",
+    "authors": [
+      "Hongbo Duan",
+      "Fan Du",
+      "Haipeng Luo",
+      "Bin Qian",
+      "Zichao Nie",
+      "Yilin Mi",
+      "Yaopeng Tian",
+      "Jiake Tian",
+      "Siyuan Liu",
+      "Yan Gao",
+      "Fangming Liu",
+      "Xueqian Wang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.32093"
+    }
+  },
+  "https://arxiv.org/abs/2611.32533": {
+    "source": "https://arxiv.org/abs/2611.32533",
+    "date": "2026-11-24",
+    "authors": [
+      "Jiayi Liu",
+      "Ke Ye",
+      "Jiaming Zhou",
+      "Yufei Huang",
+      "Haotian Liang",
+      "Kun-Yu Lin",
+      "Junwei Liang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.32533"
+    }
+  },
+  "https://arxiv.org/abs/2611.31894": {
+    "source": "https://arxiv.org/abs/2611.31894",
+    "date": "2026-11-24",
+    "authors": [
+      "Zheng Sun",
+      "Zhuo Li",
+      "Zhihao Li",
+      "Hengyi Sim",
+      "Ge Wang",
+      "Ziyue Zhu",
+      "Mingkai Jia",
+      "Fei Chen"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.31894"
+    }
+  },
+  "https://arxiv.org/abs/2611.22584": {
+    "source": "https://arxiv.org/abs/2611.22584",
+    "date": "2026-11-17",
+    "authors": [
+      "Chen Zhao",
+      "Zipeng Ye",
+      "Shifeng Bao",
+      "Yihan Lin",
+      "Haitao Shen",
+      "Yining Luo",
+      "Yuchen Xie",
+      "Jing Zhang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.22584"
+    }
+  },
+  "https://arxiv.org/abs/2611.29377": {
+    "source": "https://arxiv.org/abs/2611.29377",
+    "date": "2026-11-22",
+    "authors": [
+      "Shilin Shan",
+      "Yuxuan Hu",
+      "Chuhao Zhou",
+      "Yimeng Dong",
+      "Bohan Hou",
+      "Jiaqi Bai",
+      "Boyu Ma",
+      "Jiahua Dong",
+      "Jianfei Yang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.29377"
+    }
+  },
+  "https://arxiv.org/abs/2611.27689": {
+    "source": "https://arxiv.org/abs/2611.27689",
+    "date": "2026-11-20",
+    "authors": [
+      "Zhenxuan Fan",
+      "Zhuoya Wang",
+      "Yuqian Yuan",
+      "Wenqiao Zhang",
+      "Juncheng Li",
+      "Jun Xiao",
+      "Siliang Tang",
+      "Yueting Zhuang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.27689"
+    }
+  },
+  "https://arxiv.org/abs/2611.25656": {
+    "source": "https://arxiv.org/abs/2611.25656",
+    "date": "2026-11-19",
+    "authors": [
+      "Chenyuan Zhou",
+      "Chaoyi Huang",
+      "Zibo Wang",
+      "Zhiyuan Li",
+      "Yong-Lu Li"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.25656"
+    }
+  },
+  "https://arxiv.org/abs/2611.33739": {
+    "source": "https://arxiv.org/abs/2611.33739",
+    "date": "2026-11-25",
+    "authors": [
+      "Shengming Liu",
+      "Yunyi Gao",
+      "Xinyi Wang",
+      "Jianyong Sun",
+      "Shuai Wang",
+      "Yi Deng",
+      "Li Chenye",
+      "Mingcai Zhou",
+      "Sim Kuan Goh"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.33739"
+    }
+  },
+  "https://arxiv.org/abs/2611.30101": {
+    "source": "https://arxiv.org/abs/2611.30101",
+    "date": "2026-11-23",
+    "authors": [
+      "Gengming Cui",
+      "Mingfei Han",
+      "Jiawei Zhang",
+      "Mozheng Liao",
+      "Yunkai Guo",
+      "Minghao Jin",
+      "Tingwen Du",
+      "Salman Khan",
+      "Xiaojun Chang",
+      "Zhihui Li"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.30101"
+    }
+  },
+  "https://arxiv.org/abs/2611.32186": {
+    "source": "https://arxiv.org/abs/2611.32186",
+    "date": "2026-11-24",
+    "authors": [
+      "Bailin He",
+      "Xiting Zhao",
+      "Kang Wang",
+      "Xinyu Zhou",
+      "Yongxing Cui",
+      "Haojie Liu",
+      "Qiao Sun",
+      "Hongyan Zhang",
+      "Wenqiang Zhang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.32186"
+    }
+  },
+  "https://arxiv.org/abs/2611.22291": {
+    "source": "https://arxiv.org/abs/2611.22291",
+    "date": "2026-11-17",
+    "authors": [
+      "Kaixin Li",
+      "Meng Luo",
+      "Yanlin Li",
+      "Yuchen Tian",
+      "Xiang Liu",
+      "Xiangru Jian",
+      "Yan Yang",
+      "Zhiheng Xi",
+      "Yang Zhang",
+      "Ziyang Luo",
+      "Mingfei Cheng",
+      "Hongzhan Lin"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.22291"
+    }
+  },
+  "https://arxiv.org/abs/2611.26376": {
+    "source": "https://arxiv.org/abs/2611.26376",
+    "date": "2026-11-19",
+    "authors": [
+      "Ziyue Wang",
+      "Yaopeng Yang",
+      "Liyi Zhou"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.26376"
+    }
+  },
+  "https://arxiv.org/abs/2611.26196": {
+    "source": "https://arxiv.org/abs/2611.26196",
+    "date": "2026-11-19",
+    "authors": [
+      "Wei Dai",
+      "Jinkun Liu",
+      "Jiayi Chen",
+      "Han Liu",
+      "Wenbo Ding",
+      "Shaolun Huang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.26196"
+    }
+  },
+  "https://arxiv.org/abs/2611.30188": {
+    "source": "https://arxiv.org/abs/2611.30188",
+    "date": "2026-11-23",
+    "authors": [
+      "Wenhao Li",
+      "Yu Han",
+      "Xiu Su",
+      "Dehao Wu",
+      "Keke Huang",
+      "Shan You",
+      "Fei Wang",
+      "Chang Xu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.30188"
+    }
+  },
+  "https://arxiv.org/abs/2611.32245": {
+    "source": "https://arxiv.org/abs/2611.32245",
+    "date": "2026-11-24",
+    "authors": [
+      "Jiajie Zhang",
+      "Yankai Xiang",
+      "Changhao Chen"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.32245"
+    }
+  },
+  "https://arxiv.org/abs/2611.32238": {
+    "source": "https://arxiv.org/abs/2611.32238",
+    "date": "2026-11-24",
+    "authors": [
+      "Kaipeng Fang",
+      "Yuhao Wang",
+      "Ji Zhang",
+      "Yunsong Zhou",
+      "Jingkuan Song",
+      "Lianli Gao"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.32238"
+    }
+  },
+  "https://arxiv.org/abs/2611.16632": {
+    "source": "https://arxiv.org/abs/2611.16632",
+    "date": "2026-11-12",
+    "authors": [
+      "Pengfei Ye",
+      "Zhiyang Dou",
+      "Yuxiang Ma",
+      "Haonan Chen",
+      "Heng Yang",
+      "Edward H. Adelson"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.16632"
+    }
+  },
+  "https://arxiv.org/abs/2611.30997": {
+    "source": "https://arxiv.org/abs/2611.30997",
+    "date": "2026-11-23",
+    "authors": [
+      "Xinxin Liu",
+      "Anh Dao",
+      "Wenrui Bao",
+      "Rafid Ahmed",
+      "Bingxin Xu",
+      "Ming Li",
+      "Chen Chen",
+      "Yuzhang Shang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.30997"
+    }
+  },
+  "https://arxiv.org/abs/2611.32813": {
+    "source": "https://arxiv.org/abs/2611.32813",
+    "date": "2026-11-24",
+    "authors": [
+      "Kaidi Zhang",
+      "Pengyuan Guo",
+      "Zhengtong Xu",
+      "Caiyi Zhang",
+      "Huayi Gou",
+      "Guanlin Huang",
+      "Aaron Lim",
+      "Anas Rafei",
+      "Yu She"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.32813"
+    }
+  },
+  "https://arxiv.org/abs/2611.27467": {
+    "source": "https://arxiv.org/abs/2611.27467",
+    "date": "2026-11-20",
+    "authors": [
+      "Caoyuan Ma",
+      "Wendi Liu",
+      "Zhimin Zhang",
+      "Muyao Niu",
+      "Yujie Lu",
+      "Zengxi Zhang",
+      "Ji Zhao",
+      "Shuai Dong",
+      "Wenpu Liu",
+      "Ziyue Wang",
+      "Wenzheng Chang",
+      "Taiqiang Wu",
+      "Weichu Xie",
+      "Yuqi Xu",
+      "Haiyuan Wan",
+      "Xuehui Wang",
+      "Jiaqi Wang",
+      "Wenqi Shao",
+      "Yinqiang Zheng"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.27467"
+    }
+  },
+  "https://arxiv.org/abs/2611.33390": {
+    "source": "https://arxiv.org/abs/2611.33390",
+    "date": "2026-11-24",
+    "authors": [
+      "Qineng Wang",
+      "Jianwen Lyu",
+      "Pingyue Zhang",
+      "Reuben Tan",
+      "Xiaoyu Huang",
+      "Tonghe Zhang",
+      "Kangrui Wang",
+      "Yelong Shen",
+      "Jianfeng Gao",
+      "Guanya Shi",
+      "Ruohan Zhang",
+      "Manling Li"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.33390"
+    }
+  },
+  "https://arxiv.org/abs/2611.32683": {
+    "source": "https://arxiv.org/abs/2611.32683",
+    "date": "2026-11-24",
+    "authors": [
+      "Yunzi Wu",
+      "Sunyao Zhou",
+      "Xiaotao Zhang",
+      "Yucheng Deng",
+      "Yuehao Huang",
+      "Lin Qian",
+      "Xuanrui Cui",
+      "Xinhai Li",
+      "Chenjia Bai",
+      "Hongqing Chu",
+      "Xuelong Li"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.32683"
+    }
+  },
+  "https://arxiv.org/abs/2611.30555": {
+    "source": "https://arxiv.org/abs/2611.30555",
+    "date": "2026-11-23",
+    "authors": [
+      "Jiawei Guo",
+      "Yu Huang",
+      "Dijiang Dong",
+      "Yue Liu",
+      "Peiran Ren",
+      "Wei Shen"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.30555"
+    }
+  },
+  "https://arxiv.org/abs/2611.29558": {
+    "source": "https://arxiv.org/abs/2611.29558",
+    "date": "2026-11-22",
+    "authors": [
+      "Haoxiang Zhan",
+      "Haoqin Hong",
+      "Congcong Zhu",
+      "Jingrun Chen"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.29558"
+    }
+  },
+  "https://arxiv.org/abs/2611.32233": {
+    "source": "https://arxiv.org/abs/2611.32233",
+    "date": "2026-11-24",
+    "authors": [
+      "Yujie Zhao",
+      "Anthony L. Hu",
+      "Zimeng Huang",
+      "Zhijing Wu",
+      "Luobin Wang",
+      "Richard Li",
+      "Shrivas Sudharsan",
+      "Henrik I. Christensen",
+      "Jishen Zhao"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.32233"
+    }
+  },
+  "https://arxiv.org/abs/2611.30047": {
+    "source": "https://arxiv.org/abs/2611.30047",
+    "date": "2026-11-23",
+    "authors": [
+      "Yunbei Zhang",
+      "Yuyou Zhang",
+      "Janet Wang",
+      "Ming Liu",
+      "Yijiang Li",
+      "Yikai Wang",
+      "Weirui Ye",
+      "Ding Zhao",
+      "Jihun Hamm"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.30047"
+    }
+  },
+  "https://arxiv.org/abs/2611.27306": {
+    "source": "https://arxiv.org/abs/2611.27306",
+    "date": "2026-11-20",
+    "authors": [
+      "Xiaotao Zhang",
+      "Lin Qian",
+      "Hao Zhang",
+      "Xuanrui Cui",
+      "Yuehao Huang",
+      "Yunzi Wu",
+      "Yucheng Deng",
+      "Jiankun Dong",
+      "Hujun Yin",
+      "Xinhai Li",
+      "Chenjia Bai",
+      "Xuelong Li"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.27306"
+    }
+  },
+  "https://arxiv.org/abs/2611.32649": {
+    "source": "https://arxiv.org/abs/2611.32649",
+    "date": "2026-11-24",
+    "authors": [
+      "Qingle Liu",
+      "Jieming Li",
+      "Pei-lin Li",
+      "Shenghan Zheng",
+      "Ruize Yang",
+      "Sunqi Fan",
+      "Deyao Hong",
+      "Huan-ang Gao",
+      "Meng-Hao Guo",
+      "Shuojin Yang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.32649"
+    }
+  },
+  "https://arxiv.org/abs/2611.33010": {
+    "source": "https://arxiv.org/abs/2611.33010",
+    "date": "2026-11-24",
+    "authors": [
+      "Xuanchen Liu",
+      "Hejun Zhang",
+      "Boxuan Dong",
+      "Ying Wu",
+      "Heshuai Li",
+      "Wen Gao",
+      "Yonghong Tian",
+      "Weihao Yu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.33010"
+    }
+  },
+  "https://arxiv.org/abs/2611.18562": {
+    "source": "https://arxiv.org/abs/2611.18562",
+    "date": "2026-11-13",
+    "authors": [
+      "Jiaming Tang",
+      "Zhuoyang Zhang",
+      "Junxian Guo",
+      "Fangzhou Zhao",
+      "Yilong Zhao",
+      "Zekai Li",
+      "Xingyang Li",
+      "Yuyang Zhao",
+      "Song Bian",
+      "Zhijian Liu",
+      "Song Han"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.18562"
+    },
+    "institutions": [
+      {
+        "name": "MIT",
+        "url": "https://www.mit.edu/",
+        "logo": "institutions/48b327b71a4b.ico",
+        "logo_source": "https://www.mit.edu/themes/mit/assets/favicon/favicon.ico"
+      }
+    ]
+  },
+  "https://artificialanalysis.ai/articles/aa-robotics-sim": {
+    "date": "2026-11-25",
+    "authors": [],
+    "source": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+    "date_source": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+    "institutions": [
+      {
+        "name": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/",
+        "logo": "institutions/artificial-analysis.ico",
+        "logo_source": "https://artificialanalysis.ai/favicon.ico"
+      }
+    ],
+    "publication": {
+      "venue": "Research preview",
+      "year": 2026,
+      "source": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+      "checked_at": "2026-11-30"
+    }
+  },
+  "https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf": {
+    "source": "https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf",
+    "date": "2026-11-20",
+    "date_source": "https://huggingface.co/datasets/xlangai/RoboWild",
+    "authors": [
+      "Yimo Cai",
+      "Delin Chen",
+      "Junhao Chen",
+      "Kaiqian Cui",
+      "Zicheng Gong",
+      "Zhewei Kang",
+      "Yitao Liu",
+      "Jiamin Song",
+      "Haoyuan Wu",
+      "Weiming Wu",
+      "Yingming Zheng",
+      "Zilong Zhou",
+      "Tao Yu",
+      "Yitong Li",
+      "Haikong Lu",
+      "Taiye Lu",
+      "Zhao Pu",
+      "Yuxiang Wan"
+    ],
+    "publication": {
+      "venue": "Technical report",
+      "year": 2026,
+      "source": "https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf"
     }
   }
 }

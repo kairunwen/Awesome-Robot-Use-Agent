@@ -373,7 +373,7 @@ def reading_entry(name, description, metadata, fields, category, index, links, p
         if label == name:
             label = 'Read article' if kind == 'Article' else 'Paper'
         types = []
-        if re.search(r'\b(data|datasets?)\b', label, re.I) or url.startswith('https://huggingface.co/datasets/'):
+        if re.search(r'\b(data|datasets?)\b', label, re.I) or (url.startswith('https://huggingface.co/datasets/') and label != 'Paper' and not re.search(r'\.pdf(?:[?#]|$)', url, re.I)):
             types.append('Data')
         if re.search(r'\bcode\b', label, re.I) and url.startswith('https://github.com/'):
             types.append('Code')

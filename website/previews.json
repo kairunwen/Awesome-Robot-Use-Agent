@@ -699,10 +699,6 @@
     "image": "previews/spotter.jpg",
     "source": "https://arxiv.org/pdf/2609.36808v2"
   },
-  "https://mit-han-lab.github.io/pear-blog/paper.pdf": {
-    "image": "previews/pear.png",
-    "source": "https://github.com/mit-han-lab/pear"
-  },
   "https://arxiv.org/abs/2611.16872": {
     "image": "previews/2611.16872.jpg",
     "source": "https://arxiv.org/pdf/2611.16872"
@@ -866,5 +862,89 @@
   "https://arxiv.org/abs/2611.34671": {
     "image": "previews/2611.34671.jpg",
     "source": "https://arxiv.org/pdf/2611.34671"
+  },
+  "https://arxiv.org/abs/2611.22291": {
+    "image": "previews/2611.22291.jpg",
+    "source": "https://arxiv.org/pdf/2611.22291"
+  },
+  "https://arxiv.org/abs/2611.33739": {
+    "image": "previews/2611.33739.jpg",
+    "source": "https://arxiv.org/pdf/2611.33739"
+  },
+  "https://arxiv.org/abs/2611.32813": {
+    "image": "previews/2611.32813.jpg",
+    "source": "https://arxiv.org/pdf/2611.32813"
+  },
+  "https://arxiv.org/abs/2611.32533": {
+    "image": "previews/2611.32533.jpg",
+    "source": "https://arxiv.org/pdf/2611.32533"
+  },
+  "https://arxiv.org/abs/2611.32245": {
+    "image": "previews/2611.32245.jpg",
+    "source": "https://arxiv.org/pdf/2611.32245"
+  },
+  "https://arxiv.org/abs/2611.32238": {
+    "image": "previews/2611.32238.jpg",
+    "source": "https://arxiv.org/pdf/2611.32238"
+  },
+  "https://arxiv.org/abs/2611.32186": {
+    "image": "previews/2611.32186.jpg",
+    "source": "https://arxiv.org/pdf/2611.32186"
+  },
+  "https://arxiv.org/abs/2611.32093": {
+    "image": "previews/2611.32093.jpg",
+    "source": "https://arxiv.org/pdf/2611.32093"
+  },
+  "https://arxiv.org/abs/2611.31894": {
+    "image": "previews/2611.31894.jpg",
+    "source": "https://arxiv.org/pdf/2611.31894"
+  },
+  "https://arxiv.org/abs/2611.30997": {
+    "image": "previews/2611.30997.jpg",
+    "source": "https://arxiv.org/pdf/2611.30997"
+  },
+  "https://arxiv.org/abs/2611.30188": {
+    "image": "previews/2611.30188.jpg",
+    "source": "https://arxiv.org/pdf/2611.30188"
+  },
+  "https://arxiv.org/abs/2611.30101": {
+    "image": "previews/2611.30101.jpg",
+    "source": "https://arxiv.org/pdf/2611.30101"
+  },
+  "https://arxiv.org/abs/2611.29377": {
+    "image": "previews/2611.29377.jpg",
+    "source": "https://arxiv.org/pdf/2611.29377"
+  },
+  "https://arxiv.org/abs/2611.27689": {
+    "image": "previews/2611.27689.jpg",
+    "source": "https://arxiv.org/pdf/2611.27689"
+  },
+  "https://arxiv.org/abs/2611.26376": {
+    "image": "previews/2611.26376.jpg",
+    "source": "https://arxiv.org/pdf/2611.26376"
+  },
+  "https://arxiv.org/abs/2611.26341": {
+    "image": "previews/2611.26341.jpg",
+    "source": "https://arxiv.org/pdf/2611.26341"
+  },
+  "https://arxiv.org/abs/2611.26196": {
+    "image": "previews/2611.26196.jpg",
+    "source": "https://arxiv.org/pdf/2611.26196"
+  },
+  "https://arxiv.org/abs/2611.25656": {
+    "image": "previews/2611.25656.jpg",
+    "source": "https://arxiv.org/pdf/2611.25656"
+  },
+  "https://arxiv.org/abs/2611.22584": {
+    "image": "previews/2611.22584.jpg",
+    "source": "https://arxiv.org/pdf/2611.22584"
+  },
+  "https://arxiv.org/abs/2611.16632": {
+    "image": "previews/2611.16632.jpg",
+    "source": "https://arxiv.org/pdf/2611.16632"
+  },
+  "https://arxiv.org/abs/2611.18562": {
+    "image": "previews/2611.18562.jpg",
+    "source": "https://arxiv.org/pdf/2611.18562"
   }
 }

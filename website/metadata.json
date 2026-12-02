@@ -10518,5 +10518,49 @@
       "year": 2026,
       "source": "https://arxiv.org/abs/2611.39572"
     }
+  },
+  "https://cleo.blog/": {
+    "source": "https://cleo.blog/",
+    "date": "2026-12-01",
+    "date_source": "https://x.com/junyi42/status/2127845681163599947",
+    "authors": [
+      "Junyi Zhang",
+      "Wenli Xiao",
+      "Zihan Wang",
+      "Jiaxin Ge",
+      "Chuyao Fu",
+      "Haozhe Jiang",
+      "Ken Zheng",
+      "Shaofeng Yin",
+      "Xiuyu Li",
+      "Pieter Abbeel",
+      "Guanya Shi",
+      "Trevor Darrell",
+      "Angjoo Kanazawa",
+      "Haiwen Feng"
+    ],
+    "institutions": [
+      {
+        "name": "UC Berkeley",
+        "url": "https://www.berkeley.edu/",
+        "logo": "institutions/ed145e7420a6.ico",
+        "logo_source": "https://brand.berkeley.edu/favicon.ico"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "url": "https://www.cmu.edu/",
+        "logo": "institutions/3c0141232566.ico",
+        "logo_source": "https://www.cmu.edu/themes/custom/cmu_base/favicon.ico"
+      },
+      {
+        "name": "Magenta Labs, Impossible Inc.",
+        "url": "https://cleo.blog/"
+      }
+    ],
+    "publication": {
+      "venue": "Research Blog",
+      "year": 2026,
+      "source": "https://cleo.blog/"
+    }
   }
 }

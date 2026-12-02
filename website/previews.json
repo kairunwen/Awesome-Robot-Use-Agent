@@ -954,5 +954,9 @@
   "https://arxiv.org/abs/2611.39572": {
     "image": "previews/2611.39572.jpg",
     "source": "https://arxiv.org/pdf/2611.39572"
+  },
+  "https://cleo.blog/": {
+    "image": "previews/cleo.jpg",
+    "source": "https://pbs.twimg.com/amplify_video_thumb/2127845355865972736/img/lQYBDjSFYjW3qhOm.jpg"
   }
 }

@@ -10484,5 +10484,39 @@
       "year": 2026,
       "source": "https://arxiv.org/abs/2611.39431"
     }
+  },
+  "https://arxiv.org/abs/2611.39572": {
+    "source": "https://arxiv.org/abs/2611.39572",
+    "date": "2026-11-29",
+    "authors": [
+      "Shaoli Hu",
+      "Kaichen Zhou",
+      "Xuan Qi",
+      "Yuhong Zhao",
+      "Yue Ma",
+      "Feng Chen",
+      "Yuelei Li",
+      "Zhuoyang Liu",
+      "Ao Qu",
+      "Mazeyu Ji",
+      "Ruihai Wu",
+      "Xiaomeng Hu",
+      "Zhiqin Yang",
+      "Chenxin Li",
+      "Tsung-Yi Ho",
+      "Zhiyong Fan",
+      "Qifeng Chen",
+      "Jinhua Zhao",
+      "Wenhan Luo",
+      "Mengyu Wang",
+      "Mac Schwager",
+      "Paul Liang",
+      "Fangneng Zhan"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.39572"
+    }
   }
 }

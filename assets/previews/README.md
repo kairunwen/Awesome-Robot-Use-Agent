@@ -44,3 +44,10 @@ Copies of official previews, resized where needed. Animated WebP files retain th
 - [rosworld-overview.jpg](https://arxiv.org/html/2611.27467v1/overview.png) — ROSWORLD workstation overview from the paper.
 - [gamma-scape-overview.jpg](https://arxiv.org/html/2611.27306v1/figure1_teaser_v2.png) — γ-Scape mobile embodied intelligence overview from the paper.
 - [robowild-overview.jpg](https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf) — RoboWild overview (Figure 1) from the RoboWild technical report.
+- [opencap-overview.jpg](https://arxiv.org/html/2612.02930v1/fig_overview.png) — OpenCaP deployment audit overview from the paper.
+- [roboescape-overview.jpg](https://arxiv.org/html/2612.02012v1/teaser.png) — RoboEscape verifiable escape-room benchmark overview from the paper.
+- [robosimready-overview.jpg](https://arxiv.org/html/2612.00957v1/teaser.png) — RoboSimReady simulation-ready Real2Sim benchmark overview from the paper.
+- [lbj-bench-overview.jpg](https://arxiv.org/html/2611.41406v1/pipeline.png) — LBJ-Bench closed-loop household hazard benchmark overview from the paper.
+- [robomite-overview.jpg](https://arxiv.org/html/2611.37041v1/_teaser.png) — RoboMite multi-turn cross-task manipulation benchmark overview from the paper.
+- [leaf-overview.jpg](https://arxiv.org/html/2611.36670v1/LEF_Bench.png) — LEAF learning-from-failure benchmark overview from the paper.
+- [real2simlab-overview.jpg](https://arxiv.org/html/2611.34849v1/overview.png) — Real2SimLab unified Real2Sim evaluation and reward platform overview from the paper.

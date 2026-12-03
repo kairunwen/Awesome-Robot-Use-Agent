@@ -10562,5 +10562,32 @@
       "year": 2026,
       "source": "https://cleo.blog/"
     }
+  },
+  "https://arxiv.org/abs/2612.02557": {
+    "source": "https://arxiv.org/abs/2612.02557",
+    "date": "2026-12-01",
+    "authors": [
+      "Kehan Li",
+      "Kun Xiang",
+      "Zesen Cheng",
+      "Pengchong Qiao",
+      "Minghao Zhu",
+      "Bohan Hou",
+      "Xin Li",
+      "Minghua Zeng",
+      "Siteng Huang",
+      "Yaxi Zhao",
+      "Xu Wang",
+      "Siheng Li",
+      "Chengju Liu",
+      "Jianfei Yang",
+      "Deli Zhao",
+      "Mingxiu Chen"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.02557"
+    }
   }
 }

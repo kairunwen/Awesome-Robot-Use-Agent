@@ -895,6 +895,7 @@ Tutorials, courses, talks, and interviews for learning about robot-use agents.
 - [Awesome AI 3D Modeling & Robotics](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) — Examples of AI models for 3D modeling, industrial design, CAD, and robot control.
 - [Awesome Astra Embodied AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) — Resources on GPT-6 Astra applications in embodied AI and robotics.
 - [Awesome Robot Use Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent) — A related collection of papers and resources on robot-use agents, tool-based robot control, embodied runtimes, and self-evolving robotic systems.
+- [Awesome-Real2Sim](https://github.com/Real2SimHub/Awesome-Real2Sim) — A curated map of real-to-simulation research covering physical twins, sim-ready assets, scene twins, simulation programs, learned simulators, benchmarks, datasets, and surveys.
 
 
 ---

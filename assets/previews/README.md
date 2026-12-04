@@ -51,3 +51,8 @@ Copies of official previews, resized where needed. Animated WebP files retain th
 - [robomite-overview.jpg](https://arxiv.org/html/2611.37041v1/_teaser.png) — RoboMite multi-turn cross-task manipulation benchmark overview from the paper.
 - [leaf-overview.jpg](https://arxiv.org/html/2611.36670v1/LEF_Bench.png) — LEAF learning-from-failure benchmark overview from the paper.
 - [real2simlab-overview.jpg](https://arxiv.org/html/2611.34849v1/overview.png) — Real2SimLab unified Real2Sim evaluation and reward platform overview from the paper.
+- [wet-op-bench-overview.jpg](https://sage-physicalai.github.io/Wet-OP-Bench-doc/assets/figures/benchmark-overview.jpg) — WET-OP Bench wet-lab operations benchmark overview from the project documentation.
+- [embodiverse-overview.jpg](https://arxiv.org/html/2612.04362v1/gallery.png) — EmbodiVerse open-world embodiments gallery from the paper.
+- [visual-attacks-overview.jpg](https://arxiv.org/pdf/2612.03452) — Tabletop hazard and visual-attack benchmark overview from arXiv:2612.03452.
+- [apro-overview.jpg](https://arxiv.org/html/2612.03204v1/fig1_regimes.png) — APRO three-regime agentic physical reasoning overview from the paper.
+- [personarobotbench-overview.jpg](https://arxiv.org/html/2612.01475v1/Figure3_schematic_rollout.png) — PersonaRobotBench personalized robot execution overview from the paper.

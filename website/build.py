@@ -95,12 +95,33 @@ def read_readme(source):
     return soup
 
 
+def load_source():
+    """Load root README.md with split sections (Social Demos) re-inlined for the website."""
+    readme = (ROOT / 'README.md').read_text()
+    demos_doc = (ROOT / 'docs' / 'social-demos.md').read_text()
+    _, sep, body = demos_doc.partition('<!-- social-demos:body -->\n')
+    assert sep, 'Missing <!-- social-demos:body --> marker in docs/social-demos.md'
+    body = body.rstrip('\n')
+    body = body.replace('src="../assets/', 'src="assets/')
+    body = body.replace('href="../README.md#', 'href="#')
+    body = body.replace('](../README.md#', '](#')
+    body = body.replace('[Back to top](#social-demos)', '[Back to top](#awesome-robot-use-agent-rua)')
+    combined, replacements = re.subn(
+        r'<!-- social-demos:placeholder:start -->.*?<!-- social-demos:placeholder:end -->',
+        lambda _: body,
+        readme,
+        flags=re.S,
+    )
+    assert replacements == 1, f'Expected 1 social-demos placeholder, found {replacements}'
+    return combined.replace('docs/social-demos.md#', '#')
+
+
 def build():
     previews_path = HERE / 'previews.json'
     previews = json.loads(previews_path.read_text()) if previews_path.exists() else {}
     metadata_path = HERE / 'metadata.json'
     reading_metadata = json.loads(metadata_path.read_text()) if metadata_path.exists() else {}
-    source = (ROOT / 'README.md').read_text()
+    source = load_source()
     # This invitation belongs in the README; visitors are already on the website.
     source = re.sub(r'(, better| Better) viewed on the \[website\]\(https://kairunwen.github.io/Awesome-Robot-Use-Agent/#social-demos\)\.', lambda match: '.' if match[1].startswith(',') else '', source)
     soup = read_readme(source)

@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - README.md
+      - docs/**
       - assets/logo.png
       - website/**
       - .github/workflows/pages.yml

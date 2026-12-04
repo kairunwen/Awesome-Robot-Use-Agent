@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
-from build import ROOT
+from build import ROOT, load_source
 
 
 def check(target):
@@ -34,7 +34,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--url', action='append', help='Check only this URL; repeat for multiple URLs')
     args = parser.parse_args()
-    page = BeautifulSoup(MarkdownIt('commonmark').enable('table').render((ROOT / 'README.md').read_text()), 'html.parser')
+    page = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(load_source()), 'html.parser')
     targets = {}
     for element, attribute, is_image in [('a', 'href', False), ('img', 'src', True)]:
         for tag in page.select(f'{element}[{attribute}]'):

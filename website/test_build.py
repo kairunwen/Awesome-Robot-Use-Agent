@@ -3,7 +3,7 @@ import json
 import unittest
 from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
-from build import build, read_readme, ROOT, OUT
+from build import build, load_source, read_readme, ROOT, OUT
 
 
 class WebsiteTest(unittest.TestCase):
@@ -30,7 +30,18 @@ class WebsiteTest(unittest.TestCase):
         self.assertEqual(code.get_text(), bibtex)
         self.assertFalse(code.select('span[style]'))
         self.assertIn('Awesome Computer Use Agent', page.select_one('#acknowledgements').get_text())
-        source = (ROOT / 'README.md').read_text()
+        source = load_source()
+        raw_readme = (ROOT / 'README.md').read_text()
+        self.assertLess(len((ROOT / 'README.md').read_bytes()), 512_000)
+        demos_path = ROOT / 'docs' / 'social-demos.md'
+        self.assertTrue(demos_path.is_file())
+        demos_text = demos_path.read_text()
+        demos_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(demos_text), 'html.parser')
+        self.assertEqual(len(demos_dom.select('.demo-gallery-card')), 61)
+        self.assertNotIn('src="assets/', demos_text)
+        self.assertIn('src="../assets/', demos_text)
+        self.assertIn('docs/social-demos.md', raw_readme)
+        self.assertNotIn('demo-gallery-card', raw_readme)
         gallery_source = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(source), 'html.parser')
         gallery_cards = gallery_source.select('.demo-gallery-card')
         self.assertEqual(len(gallery_cards), len(page.select('.demo-card')))
@@ -138,6 +149,10 @@ class WebsiteTest(unittest.TestCase):
         agentic_robots = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2610.20442"]').find_parent(class_='reading-entry')
         self.assertIn('Towards Agentic Robots: Model, Data, Environment, and Harness', agentic_robots.get_text())
         self.assertIsNotNone(agentic_robots.find('a', href='https://github.com/chonghanqin/Awesome-Agentic-Robots'))
+        x_harness = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2611.34778"]').find_parent(class_='reading-entry')
+        self.assertIsNotNone(x_harness.select_one('.reading-links a[href="https://google-research.github.io/x-as-policies/"]'))
+        self.assertIsNotNone(x_harness.select_one('.reading-resources a[href="https://github.com/google-research/x-as-policies"]'))
+        self.assertIsNotNone(x_harness.select_one('.reading-resources a[href="https://huggingface.co/datasets/yuxianglai117/x-as-policies"]'))
         self.assertEqual(len(page.select('#articles .reading-entry')), 9)
         for card in page.select('.reading-entry'):
             link_labels = [a.get_text(strip=True) for a in card.select('.reading-links a')]

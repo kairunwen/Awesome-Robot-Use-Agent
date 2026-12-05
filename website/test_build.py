@@ -85,6 +85,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertTrue(all(img.get('align') == 'texttop' for img in page.select('#learning-resources img[alt="YouTube"]')))
         self.assertLess(source.index('\n## Benchmarks\n'), source.index('\n## Learning Resources\n'))
         self.assertLess(source.index('\n## Learning Resources\n'), source.index('\n## 🤝 Contributing\n'))
+        self.assertIsNotNone(page.select_one('#related-links a[href="https://jiafei1224.github.io/top10robotlearning2026.github.io/#agentic-robotics"]'))
         for ident, count in [('articles', 9), ('papers', 270), ('datasets', 5), ('benchmarks-1', 79)]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())

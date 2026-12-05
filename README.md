@@ -717,6 +717,7 @@ Tutorials, courses, talks, and interviews for learning about robot-use agents.
 - [Awesome-Real2Sim](https://github.com/Real2SimHub/Awesome-Real2Sim) — A curated map of real-to-simulation research covering physical twins, sim-ready assets, scene twins, simulation programs, learned simulators, benchmarks, datasets, and surveys.
 - [Awesome Frontier Models as Robot Policies](https://github.com/liuxjerry/awesome-frontier-models-as-robot-policies) — Curated list and benchmark leaderboards tracking frontier LLMs and VLMs used as robot policies, harnesses, and real-world evaluations.
 - [Agentic Robotics (Datawhale)](https://github.com/datawhalechina/agentic-robotics) — Open-source Chinese tutorial and simulation lab series ([online book](https://datawhalechina.github.io/agentic-robotics/)) covering robot-use agent principles, architectures, and hands-on simulation exercises (Alpha release, CC BY-NC-SA 4.0).
+- [Top 10 in Robot Learning 2026 (Agentic Robotics)](https://jiafei1224.github.io/top10robotlearning2026.github.io/#agentic-robotics) — Interactive leaderboard and community voting site by Jiafei Duan tracking 10,308 arXiv robot-learning papers from 2026 across 21 topics—including a dedicated Agentic Robotics tab (588 papers)—ranked by citations, citation rate, GitHub stars, and votes ([GitHub](https://github.com/jiafei1224/top10robotlearning2026.github.io)).
 
 
 ---

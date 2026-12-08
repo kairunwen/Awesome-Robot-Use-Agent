@@ -11847,5 +11847,630 @@
       "year": 2026,
       "source": "https://arxiv.org/abs/2612.01475"
     }
+  },
+  "https://arxiv.org/abs/2612.07934": {
+    "source": "https://arxiv.org/abs/2612.07934",
+    "date": "2026-12-01",
+    "date_source": "https://x.com/junyi42/status/2127845681163599947",
+    "authors": [
+      "Junyi Zhang",
+      "Wenli Xiao",
+      "Zihan Wang",
+      "Jiaxin Ge",
+      "Chuyao Fu",
+      "Haozhe Jiang",
+      "Ken Zheng",
+      "Shaofeng Yin",
+      "Xiuyu Li",
+      "Pieter Abbeel",
+      "Guanya Shi",
+      "Trevor Darrell",
+      "Angjoo Kanazawa",
+      "Haiwen Feng"
+    ],
+    "institutions": [
+      {
+        "name": "UC Berkeley",
+        "url": "https://www.berkeley.edu/",
+        "logo": "institutions/ed145e7420a6.ico",
+        "logo_source": "https://brand.berkeley.edu/favicon.ico"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "url": "https://www.cmu.edu/",
+        "logo": "institutions/3c0141232566.ico",
+        "logo_source": "https://www.cmu.edu/themes/custom/cmu_base/favicon.ico"
+      },
+      {
+        "name": "Magenta Labs, Impossible Inc.",
+        "url": "https://cleo.blog/"
+      }
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.07934"
+    }
+  },
+  "https://arxiv.org/abs/2612.06775": {
+    "source": "https://arxiv.org/abs/2612.06775",
+    "date": "2026-12-04",
+    "date_source": "https://arxiv.org/abs/2612.06775",
+    "authors": [
+      "Zhaoqing He",
+      "Hang Li",
+      "Xian Pu",
+      "Li Wang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.06775"
+    },
+    "institutions": [
+      {
+        "name": "China Academy of Information and Communications Technology"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.07080": {
+    "source": "https://arxiv.org/abs/2612.07080",
+    "date": "2026-12-04",
+    "date_source": "https://arxiv.org/abs/2612.07080",
+    "authors": [
+      "Zheng Sun",
+      "Ge Wang",
+      "Mingkai Jia",
+      "Ziyue Zhu",
+      "Rui Zhang",
+      "Qiang He",
+      "Zhiqi Xiao",
+      "Yi Zhong",
+      "Quanxing Pan",
+      "Ye Tian",
+      "Lin Shao"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.07080"
+    },
+    "institutions": [
+      {
+        "name": "Roboscience"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.06958": {
+    "source": "https://arxiv.org/abs/2612.06958",
+    "date": "2026-12-04",
+    "date_source": "https://arxiv.org/abs/2612.06958",
+    "authors": [
+      "JianHeng Song",
+      "Mingjie Pan",
+      "Yue Zhou",
+      "Sukai Wang",
+      "Runkun Ju",
+      "Xiaowei Cai",
+      "Shijie Wu",
+      "Shaowei Li",
+      "Long Zhang",
+      "Youlun Peng",
+      "Wangzheng Wang",
+      "JiangHan",
+      "Yifei Wei",
+      "Xiaoya Lu",
+      "Sen Chen",
+      "Zonghua Chen",
+      "Xindong He",
+      "Maoqing Yao",
+      "Guanghui Ren"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.06958"
+    },
+    "institutions": [
+      {
+        "name": "AgiBot",
+        "url": "https://www.agibot.com/",
+        "logo": "institutions/32bd315d6044.ico",
+        "logo_source": "https://www.agibot.com/favicon.ico"
+      },
+      {
+        "name": "Peking University",
+        "url": "https://www.pku.edu.cn/",
+        "logo": "institutions/b26f74c5b62b.ico",
+        "logo_source": "https://www.pku.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Beihang University",
+        "url": "https://www.buaa.edu.cn/"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "url": "https://www.sjtu.edu.cn/",
+        "logo": "institutions/18ff21907047.png",
+        "logo_source": "https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png"
+      },
+      {
+        "name": "Tongji University",
+        "url": "https://www.tongji.edu.cn/",
+        "logo": "institutions/tongji-university.png",
+        "logo_source": "https://www.tongji.edu.cn/images/smalllogo.png"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.06920": {
+    "source": "https://arxiv.org/abs/2612.06920",
+    "date": "2026-12-04",
+    "date_source": "https://arxiv.org/abs/2612.06920",
+    "authors": [
+      "Sam Padilla"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.06920"
+    },
+    "institutions": [
+      {
+        "name": "By Crux",
+        "url": "https://by-crux.github.io/thinking-faster/"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.06860": {
+    "source": "https://arxiv.org/abs/2612.06860",
+    "date": "2026-12-04",
+    "date_source": "https://arxiv.org/abs/2612.06860",
+    "authors": [
+      "Banghai Zhang",
+      "Borui Xu",
+      "Wenyuan Shao",
+      "Xiaoyu Ma",
+      "Hantao Mei",
+      "Lianyu Hu",
+      "Zhanxi Wang",
+      "Yang Liu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.06860"
+    },
+    "institutions": [
+      {
+        "name": "Northwestern Polytechnical University"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "url": "https://www.ntu.edu.sg/",
+        "logo": "institutions/e6e97fc8806a.png",
+        "logo_source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/favicon.png"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.06597": {
+    "source": "https://arxiv.org/abs/2612.06597",
+    "date": "2026-12-03",
+    "date_source": "https://arxiv.org/abs/2612.06597",
+    "authors": [
+      "Gyuree Kang",
+      "David Hyunchul Shim"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.06597"
+    },
+    "institutions": [
+      {
+        "name": "KAIST",
+        "url": "https://www.kaist.ac.kr/",
+        "logo": "institutions/79caea73f5dc.ico",
+        "logo_source": "https://www.kaist.ac.kr/favicon.ico"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.07435": {
+    "source": "https://arxiv.org/abs/2612.07435",
+    "date": "2026-12-04",
+    "date_source": "https://arxiv.org/abs/2612.07435",
+    "authors": [
+      "Yufei Liu",
+      "Xieyuanli Chen",
+      "Zilong Zhang",
+      "Ang Li",
+      "Hainan Pan",
+      "Kaihong Huang",
+      "Zhiwen Zeng",
+      "Yan Xie",
+      "Huimin Lu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.07435"
+    },
+    "institutions": [
+      {
+        "name": "National University of Defense Technology"
+      },
+      {
+        "name": "Honor Robotics Team"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.07823": {
+    "source": "https://arxiv.org/abs/2612.07823",
+    "date": "2026-12-04",
+    "date_source": "https://arxiv.org/abs/2612.07823",
+    "authors": [
+      "Xianbin Yang",
+      "Shan Zhang",
+      "Yifan Xu",
+      "Yaguang Song",
+      "Xiaoshan Yang",
+      "Changsheng Xu"
+    ],
+    "publication": {
+      "venue": "AAAI",
+      "year": 2027,
+      "source": "https://arxiv.org/abs/2612.07823"
+    }
+  },
+  "https://arxiv.org/abs/2612.06747": {
+    "source": "https://arxiv.org/abs/2612.06747",
+    "date": "2026-12-04",
+    "date_source": "https://arxiv.org/abs/2612.06747",
+    "authors": [
+      "Haoyue Zhang",
+      "Xuanzhi Feng",
+      "Hanyong Wang",
+      "Ruolan Jiao",
+      "Weiheng Gao",
+      "Yongjiang Liu",
+      "Xiaoyi Pang",
+      "Jingcai Guo",
+      "Jie Zhang",
+      "Song Guo"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.06747"
+    },
+    "institutions": [
+      {
+        "name": "Hong Kong University of Science and Technology",
+        "url": "https://hkust.edu.hk/",
+        "logo": "institutions/0d36aeb3c8ca.ico",
+        "logo_source": "https://hkust.edu.hk/themes/custom/hkust/favicon.ico"
+      },
+      {
+        "name": "The Hong Kong Polytechnic University",
+        "url": "https://www.polyu.edu.hk/",
+        "logo": "institutions/2611.10748.ico",
+        "logo_source": "https://www.polyu.edu.hk/-/media/department/home/setting/favicon.ico?rev=3645ae56c1674f7ba7ff351ec16123df&hash=362CCC9C57A3CEBB5D28EEA507E98503"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.05284": {
+    "source": "https://arxiv.org/abs/2612.05284",
+    "date": "2026-12-03",
+    "date_source": "https://arxiv.org/abs/2612.05284",
+    "authors": [
+      "Zeyu Lou",
+      "Yanhong Zeng",
+      "Shaohan Yu",
+      "Yong Wang",
+      "Ken Li",
+      "Jiazhe Wei",
+      "Wende Tan",
+      "Yujun Shen",
+      "Yukang Cao",
+      "Chenyang Si"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.05284"
+    },
+    "institutions": [
+      {
+        "name": "Nanjing University",
+        "url": "https://www.nju.edu.cn/",
+        "logo": "institutions/3e8ca55becad.png",
+        "logo_source": "https://www.nju.edu.cn/images/favicon.png"
+      },
+      {
+        "name": "Ant Group"
+      },
+      {
+        "name": "Zhejiang University",
+        "url": "https://www.zju.edu.cn/",
+        "logo": "institutions/0ee75557079d.ico",
+        "logo_source": "https://www.zju.edu.cn/_upload/tpl/0b/bf/3007/template3007/favicon.ico"
+      },
+      {
+        "name": "Imperial College London",
+        "url": "https://www.imperial.ac.uk/"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "url": "https://www.ntu.edu.sg/",
+        "logo": "institutions/e6e97fc8806a.png",
+        "logo_source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/favicon.png"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.06147": {
+    "source": "https://arxiv.org/abs/2612.06147",
+    "date": "2026-12-03",
+    "date_source": "https://arxiv.org/abs/2612.06147",
+    "authors": [
+      "Bofang Jia",
+      "Runxu He",
+      "Xinyang Song",
+      "Fengyin Ke",
+      "Jingbo Gao",
+      "Qi Zhang",
+      "Wei Xiao",
+      "Zhenyu Wu",
+      "Haichao Liu",
+      "Haoqian Wang",
+      "Shizhe Zhang",
+      "Jingsong Liang",
+      "Yingqi Zheng",
+      "Peizhi Tang",
+      "Minghui Lin",
+      "Yuquan Xue",
+      "Xiaofeng Wang",
+      "Zheng Zhu",
+      "Wanhua Li",
+      "Ziwei Wang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.06147"
+    },
+    "institutions": [
+      {
+        "name": "Nanyang Technological University",
+        "url": "https://www.ntu.edu.sg/",
+        "logo": "institutions/e6e97fc8806a.png",
+        "logo_source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/favicon.png"
+      },
+      {
+        "name": "Fudan University",
+        "url": "https://www.fudan.edu.cn/",
+        "logo": "institutions/9e6d695284ef.ico",
+        "logo_source": "https://www.fudan.edu.cn/_upload/tpl/00/0e/14/template14/images/favicon.ico"
+      },
+      {
+        "name": "Beijing University of Posts and Telecommunications"
+      },
+      {
+        "name": "National University of Singapore",
+        "url": "https://nus.edu.sg/",
+        "logo": "institutions/nus.png",
+        "logo_source": "https://www.comp.nus.edu.sg/wp-content/uploads/2023/09/cropped-favicon-192x192.png"
+      },
+      {
+        "name": "Tsinghua University",
+        "url": "https://www.tsinghua.edu.cn/",
+        "logo": "institutions/896430aee7f5.ico",
+        "logo_source": "https://www.tsinghua.edu.cn/favicon.ico"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.04911": {
+    "source": "https://arxiv.org/abs/2612.04911",
+    "date": "2026-12-03",
+    "date_source": "https://arxiv.org/abs/2612.04911",
+    "authors": [
+      "Libo Long",
+      "Rui Hu",
+      "Dejie Yang",
+      "Xibo Ding",
+      "Youyin Wang",
+      "Changxin He",
+      "Hongyi Yang",
+      "Yihan Xu",
+      "Yicheng Sun",
+      "Chenhao Wang",
+      "Jianhua Xu",
+      "Lin Ma",
+      "Chao Yang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.04911"
+    },
+    "institutions": [
+      {
+        "name": "1011.AI"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.05317": {
+    "source": "https://arxiv.org/abs/2612.05317",
+    "date": "2026-12-03",
+    "date_source": "https://arxiv.org/abs/2612.05317",
+    "authors": [
+      "Jianheng Hu",
+      "Yunpeng Zhang",
+      "Dongfang Xu",
+      "Dalong Du",
+      "Shuai Shen",
+      "Yang Li"
+    ],
+    "publication": {
+      "venue": "AAAI",
+      "year": 2027,
+      "source": "https://arxiv.org/abs/2612.05317"
+    }
+  },
+  "https://arxiv.org/abs/2612.02446": {
+    "source": "https://arxiv.org/abs/2612.02446",
+    "date": "2026-12-01",
+    "date_source": "https://arxiv.org/abs/2612.02446",
+    "authors": [
+      "Xi Lin",
+      "Zhixu Li",
+      "Wenqian Zhang",
+      "Zhenghao Ni",
+      "Dayong Fang",
+      "Jiachen Li"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.02446"
+    },
+    "institutions": [
+      {
+        "name": "Georgia Institute of Technology",
+        "url": "https://www.gatech.edu/",
+        "logo": "institutions/georgia-tech.ico",
+        "logo_source": "https://www.gatech.edu/themes/custom/gatech/favicon.ico"
+      },
+      {
+        "name": "University of California, Riverside",
+        "url": "https://www.ucr.edu/"
+      },
+      {
+        "name": "University of Toronto",
+        "url": "https://www.utoronto.ca/"
+      },
+      {
+        "name": "University of Michigan",
+        "url": "https://umich.edu/"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.00846": {
+    "source": "https://arxiv.org/abs/2612.00846",
+    "date": "2026-12-01",
+    "date_source": "https://arxiv.org/abs/2612.00846",
+    "authors": [
+      "Makoto Sato",
+      "Nobuaki Fukuchi",
+      "Kei Kase"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.00846"
+    },
+    "institutions": [
+      {
+        "name": "The University of Tokyo"
+      },
+      {
+        "name": "NVIDIA",
+        "url": "https://www.nvidia.com/",
+        "logo": "institutions/479f42ca565a.ico",
+        "logo_source": "https://www.nvidia.com/favicon.ico"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.03411": {
+    "source": "https://arxiv.org/abs/2612.03411",
+    "date": "2026-12-02",
+    "date_source": "https://arxiv.org/abs/2612.03411",
+    "authors": [
+      "Chuanrui Zhang",
+      "Duomin Wang",
+      "Zaijia Yang",
+      "Lu Shi",
+      "Daquan Zhou",
+      "Ruihua Zhang",
+      "Ziwei Wang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.03411"
+    },
+    "institutions": [
+      {
+        "name": "NVIDIA",
+        "url": "https://www.nvidia.com/",
+        "logo": "institutions/479f42ca565a.ico",
+        "logo_source": "https://www.nvidia.com/favicon.ico"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "url": "https://www.ntu.edu.sg/",
+        "logo": "institutions/e6e97fc8806a.png",
+        "logo_source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/favicon.png"
+      },
+      {
+        "name": "Peking University",
+        "url": "https://www.pku.edu.cn/",
+        "logo": "institutions/b26f74c5b62b.ico",
+        "logo_source": "https://www.pku.edu.cn/favicon.ico"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2611.40798": {
+    "source": "https://arxiv.org/abs/2611.40798",
+    "date": "2026-11-30",
+    "date_source": "https://arxiv.org/abs/2611.40798",
+    "authors": [
+      "Lian Fu",
+      "Fengbi Lan",
+      "Ruihan Yu",
+      "Kaipeng Zhang",
+      "Zhixiang Wang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.40798"
+    },
+    "institutions": [
+      {
+        "name": "Alaya Lab",
+        "url": "https://alaya-lab.github.io/AgentAssemble/"
+      },
+      {
+        "name": "The University of Tokyo"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.03306": {
+    "source": "https://arxiv.org/abs/2612.03306",
+    "date": "2026-12-02",
+    "date_source": "https://arxiv.org/abs/2612.03306",
+    "authors": [
+      "Sangoh Lee",
+      "Sangwoo Mo",
+      "Wook-Shin Han"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.03306"
+    },
+    "institutions": [
+      {
+        "name": "POSTECH",
+        "url": "https://www.postech.ac.kr/"
+      }
+    ]
+  },
+  "https://www.youtube.com/watch?v=SuZwqlS-weA": {
+    "source": "https://www.youtube.com/watch?v=SuZwqlS-weA",
+    "date": "2026-11-12",
+    "date_source": "https://agentic-robotics-workshop.github.io/",
+    "authors": [
+      "CoRL 2026 Workshop on Agentic Robotics"
+    ]
   }
 }

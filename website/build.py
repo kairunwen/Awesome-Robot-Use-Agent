@@ -47,6 +47,77 @@ def read_readme(source):
                 row.append(cell.extract())
             body.append(row)
         gallery.replace_with(table)
+    # Normalize compact GFM tables and inline <details> inside table cells so
+    # Markdown tables and legacy HTML layout-* tables produce the same DOM.
+    for detail in soup.select('td details'):
+        classes = detail.get('class', [])
+        if 'entry-notes' not in classes:
+            detail['class'] = [*classes, 'entry-notes']
+    for table in soup.select('table'):
+        classes = table.get('class', [])
+        if 'layout-paper' in classes or 'layout-benchmark' in classes:
+            continue
+        headers = [th.get_text(' ', strip=True) for th in table.select('thead th')]
+        if headers == ['Work', 'Links', 'Summary']:
+            table['class'] = [*classes, 'layout-paper']
+            for row in table.select('tbody tr'):
+                cells = row.find_all('td', recursive=False)
+                if len(cells) != 3:
+                    continue
+                sub = cells[0].find('sub')
+                if sub and 'layout-meta' not in sub.get('class', []):
+                    sub['class'] = [*sub.get('class', []), 'layout-meta']
+                if not cells[1].select_one('.layout-links'):
+                    linkbar = soup.new_tag('div', attrs={'class': 'layout-links'})
+                    for child in list(cells[1].contents):
+                        linkbar.append(child.extract())
+                    cells[1].append(linkbar)
+                if not cells[2].select_one('.layout-description'):
+                    notes = cells[2].find('details', recursive=False)
+                    desc = soup.new_tag('p', attrs={'class': 'layout-description'})
+                    for child in list(cells[2].contents):
+                        if child is notes:
+                            break
+                        desc.append(child.extract())
+                    if desc.contents and isinstance(desc.contents[-1], str):
+                        trimmed = desc.contents[-1].rstrip()
+                        if trimmed:
+                            desc.contents[-1].replace_with(trimmed)
+                        else:
+                            desc.contents[-1].extract()
+                    cells[2].insert(0, desc)
+        elif headers == ['Preview', 'Benchmark', 'Environment', 'Evaluation']:
+            table['class'] = [*classes, 'layout-benchmark']
+            for row in table.select('tbody tr'):
+                cells = row.find_all('td', recursive=False)
+                if len(cells) != 4:
+                    continue
+                sub = cells[1].find('sub')
+                if sub and 'layout-meta' not in sub.get('class', []):
+                    sub['class'] = [*sub.get('class', []), 'layout-meta']
+                if not cells[3].select_one('.layout-links'):
+                    notes = cells[3].find('details', recursive=False)
+                    br = cells[3].find('br', recursive=False)
+                    desc = soup.new_tag('p', attrs={'class': 'layout-description'})
+                    linkbar = soup.new_tag('div', attrs={'class': 'layout-links'})
+                    seen_br = False
+                    for child in list(cells[3].contents):
+                        if child is notes:
+                            break
+                        if child is br and not seen_br:
+                            seen_br = True
+                            child.decompose()
+                            continue
+                        (linkbar if seen_br else desc).append(child.extract())
+                    for box in (desc, linkbar):
+                        if box.contents and isinstance(box.contents[-1], str):
+                            trimmed = box.contents[-1].rstrip()
+                            if trimmed:
+                                box.contents[-1].replace_with(trimmed)
+                            else:
+                                box.contents[-1].extract()
+                    cells[3].insert(0, linkbar)
+                    cells[3].insert(0, desc)
     for table in soup.select('table.layout-paper, table.layout-benchmark'):
         paper = 'layout-paper' in table.get('class', [])
         social = 'layout-social' in table.get('class', [])

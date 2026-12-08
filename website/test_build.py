@@ -77,16 +77,17 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#papers h3#benchmarks'))
         self.assertIsNotNone(page.select_one('section#benchmarks-1'))
         self.assertIsNotNone(page.select_one('[data-filter="learning-resources"]'))
-        self.assertEqual(len(page.select('#learning-resources .entry')), 5)
-        self.assertEqual(len(page.select('#learning-resources img[alt="YouTube"]')), 5)
-        self.assertEqual([a['href'] for a in page.select('#learning-resources .entry strong a')], ['https://www.youtube.com/watch?v=Hco-tpjsEuc', 'https://www.youtube.com/watch?v=9YioJzz0tpk', 'https://www.youtube.com/playlist?list=PLPRcF5HR02_U', 'https://www.youtube.com/playlist?list=PLSN0qpDfUvTM', 'https://www.youtube.com/watch?v=6YnLB0XbTnI'])
-        self.assertEqual([e['data-date'] for e in page.select('#learning-resources .entry')], ['2026-10-10', '2025-02-08', '2026-09-23', '2026-09-08', '2026-08-03'])
+        self.assertEqual(len(page.select('#learning-resources .entry')), 6)
+        self.assertEqual(len(page.select('#learning-resources img[alt="YouTube"]')), 6)
+        self.assertEqual([a['href'] for a in page.select('#learning-resources .entry strong a')], ['https://www.youtube.com/watch?v=SuZwqlS-weA', 'https://www.youtube.com/watch?v=Hco-tpjsEuc', 'https://www.youtube.com/watch?v=9YioJzz0tpk', 'https://www.youtube.com/playlist?list=PLPRcF5HR02_U', 'https://www.youtube.com/playlist?list=PLSN0qpDfUvTM', 'https://www.youtube.com/watch?v=6YnLB0XbTnI'])
+        self.assertEqual([e['data-date'] for e in page.select('#learning-resources .entry')], ['2026-11-12', '2026-10-10', '2025-02-08', '2026-09-23', '2026-09-08', '2026-08-03'])
         self.assertTrue(all(item.find('a', href=True).find('img', alt='YouTube') for item in page.select('#learning-resources .entry')))
         self.assertTrue(all(img.get('align') == 'texttop' for img in page.select('#learning-resources img[alt="YouTube"]')))
         self.assertLess(source.index('\n## Benchmarks\n'), source.index('\n## Learning Resources\n'))
         self.assertLess(source.index('\n## Learning Resources\n'), source.index('\n## 🤝 Contributing\n'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://jiafei1224.github.io/top10robotlearning2026.github.io/#agentic-robotics"]'))
-        for ident, count in [('articles', 9), ('papers', 270), ('datasets', 5), ('benchmarks-1', 79)]:
+        self.assertIsNotNone(page.select_one('#related-links a[href="https://github.com/YanjieZe/awesome-agentic-robotics"]'))
+        for ident, count in [('articles', 9), ('papers', 288), ('datasets', 5), ('benchmarks-1', 79)]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())
         disclosures = page.select('#projects details.project-group')
@@ -141,7 +142,13 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(dates, sorted(dates, reverse=True))
             self.assertEqual([b.get_text() for b in page.select(f'#{section} [data-reading-sort]')], ['Newest', 'Most stars', 'Most cited'])
         self.assertFalse(page.select('#papers .preview-table'))
-        self.assertEqual(len(page.select('#papers .reading-entry')), 270)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 288)
+        cleo = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.07934"]').find_parent(class_='reading-entry')
+        self.assertIsNotNone(cleo.select_one('.reading-cover img[src="previews/cleo.jpg"]'))
+        self.assertIsNotNone(cleo.select_one('.reading-links a[href="https://cleo.blog/"]'))
+        pass_critic = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.05317"]').find_parent(class_='reading-entry')
+        self.assertIn('AAAI 2027', pass_critic.select_one('.reading-publication').get_text())
+        self.assertIsNotNone(pass_critic.select_one('.reading-resources a[href="https://github.com/dreamkeeperhu/Pass-Critic"]'))
         embodied_evo = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2610.18867"]').find_parent(class_='reading-entry')
         self.assertIn('EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence', embodied_evo.get_text())
         self.assertIsNotNone(embodied_evo.select_one('.reading-cover img[src="https://raw.githubusercontent.com/Einsia/EmbodiedEvo/main/docs/images/embodiedevo-hero.png"]'))
@@ -193,11 +200,13 @@ class WebsiteTest(unittest.TestCase):
         self.assertEqual(embodied, ['Publication ICML 2025'] * 2)
         # Thumbnail destinations do not replace visible paper/project badges.
         compact = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(source), 'html.parser')
+        self.assertNotRegex(compact.get_text(), r'\]\[[a-z][a-z0-9]{1,2}\]')
         for name in ('EmbodiedBench', 'Embodied Agent Interface (EAI)'):
             row = compact.find('strong', string=name).find_parent('tr')
-            labels = {img['alt'] for img in row.select('.layout-links img')}
+            badges = row.select('img[src*="img.shields.io"]')
+            labels = {img['alt'] for img in badges}
             self.assertTrue({'Paper', 'Project', 'Data'} <= labels, name)
-            self.assertEqual(row.select_one('.layout-links img')['alt'], 'Paper')
+            self.assertEqual(badges[0]['alt'], 'Paper')
         for arxiv_id in ('2502.09560', '2410.07166'):
             card = page.select_one(f'#benchmarks-1 [data-citation-id="ARXIV:{arxiv_id}"]').find_parent('article')
             self.assertIsNotNone(card.select_one('.reading-links a[href*="github.io"]'))

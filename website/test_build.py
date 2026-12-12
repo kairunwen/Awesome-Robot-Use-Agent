@@ -91,8 +91,11 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())
         disclosures = page.select('#projects details.project-group')
-        self.assertEqual([len(d.select('.entry')) for d in disclosures], [23, 15, 35, 61])
+        self.assertEqual([len(d.select('.entry')) for d in disclosures], [23, 15, 36, 61])
         self.assertEqual([d.has_attr('open') for d in disclosures], [False, False, False, True])
+        ruaboard = disclosures[2].find('a', href='https://github.com/Agentic-Intelligence-Lab/ruaboard').find_parent(class_='entry')
+        self.assertIn('RUABoard', ruaboard.get_text())
+        self.assertIsNotNone(ruaboard.find('a', href='https://pypi.org/project/ruaboard/'))
         forma = disclosures[2].find('a', href='https://github.com/wrong-nebula/forma').find_parent(class_='entry')
         self.assertIn('Forma', forma.get_text())
         self.assertIsNotNone(forma.find('a', href='https://github.com/wrong-nebula/forma/blob/main/docs/how-to/connect-ai-agents.md'))
@@ -109,6 +112,10 @@ class WebsiteTest(unittest.TestCase):
         rax = disclosures[0].find('a', href='https://github.com/robot-agent-exploration/rax').find_parent(class_='entry')
         self.assertIn('RAX', rax.get_text())
         self.assertIsNotNone(rax.find('a', href='https://robot-agent-exploration.com/rax.pdf'))
+        cleanrua = disclosures[0].find('a', href='https://github.com/Agentic-Intelligence-Lab/CleanRUA').find_parent(class_='entry')
+        self.assertIn('CleanRUA', cleanrua.get_text())
+        self.assertIsNotNone(cleanrua.find('a', href='https://agentic-intelligence-lab.org/CleanRUA/'))
+        self.assertIsNotNone(cleanrua.find('a', href='https://github.com/Agentic-Intelligence-Lab/CleanRUA/blob/main/docs/evaluation.md'))
         self.assertNotRegex(page.select_one('#projects').get_text(), r'Browse \d+ resources')
         self.assertEqual(len(page.select('#projects .demo-card')), 61)
         self.assertEqual(len(page.select('#benchmarks-1 .reading-cover img')), 78)
@@ -246,7 +253,7 @@ class WebsiteTest(unittest.TestCase):
             self.assertTrue(row.select_one('td:first-child a img')['alt'])
             self.assertIsNotNone(row.select_one('details.entry-notes summary'))
         tool_tables = [t for t in project_source.select('table') if 'Deployment & evidence' in [h.get_text() for h in t.select('th')]]
-        self.assertEqual(sum(len(t.select('tbody tr')) for t in tool_tables), 36)
+        self.assertEqual(sum(len(t.select('tbody tr')) for t in tool_tables), 37)
         for table in tool_tables:
             self.assertEqual([h.get_text() for h in table.select('th')], ['Resource', 'Role', 'Interface', 'Deployment & evidence', 'Official source'])
             for row in table.select('tbody tr'):

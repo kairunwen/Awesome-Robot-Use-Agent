@@ -13533,5 +13533,26 @@
         "url": "https://www.utoronto.ca/"
       }
     ]
+  },
+  "https://arxiv.org/abs/2612.13621": {
+    "source": "https://arxiv.org/abs/2612.13621",
+    "date": "2026-12-08",
+    "date_source": "https://arxiv.org/abs/2612.13621",
+    "authors": [
+      "Quan Meng",
+      "Snehal Jauhri",
+      "Angela Dai"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.13621"
+    },
+    "institutions": [
+      {
+        "name": "Technical University of Munich",
+        "url": "https://www.tum.de/"
+      }
+    ]
   }
 }

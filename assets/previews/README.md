@@ -56,3 +56,8 @@ Copies of official previews, resized where needed. Animated WebP files retain th
 - [visual-attacks-overview.jpg](https://arxiv.org/pdf/2612.03452) — Tabletop hazard and visual-attack benchmark overview from arXiv:2612.03452.
 - [apro-overview.jpg](https://arxiv.org/html/2612.03204v1/fig1_regimes.png) — APRO three-regime agentic physical reasoning overview from the paper.
 - [personarobotbench-overview.jpg](https://arxiv.org/html/2612.01475v1/Figure3_schematic_rollout.png) — PersonaRobotBench personalized robot execution overview from the paper.
+- [robot-daily-exam-overview.jpg](https://arxiv.org/html/2612.15352v1/fig1_overview_teaser.png) — Robot Daily Exam (RDE) multi-day workplace benchmark overview from arXiv:2612.15352.
+- [robotarena360-overview.jpg](https://arxiv.org/html/2612.15479v1/methods.png) — RobotArena∞ 360 single-image 3D digital twin and agentic scoring overview from the paper.
+- [e2rua-overview.jpg](https://arxiv.org/html/2612.10501v1/benchmark-final.png) — e2RUA benchmark and agentic evaluator overview from the paper.
+- [robodeliberator-overview.jpg](https://arxiv.org/html/2612.10561v1/fig1.png) — RoboDeliberator agentic cognitive capabilities benchmark overview from the paper.
+- [libero-pro2-overview.jpg](https://arxiv.org/html/2610.24587v1/promain.png) — LIBERO-Pro2.0 perturbation and runtime intervention benchmark overview from the paper.

@@ -13562,5 +13562,53 @@
     "authors": [
       "Yusen Xie"
     ]
+  },
+  "https://x.com/JacklouisP/status/2130329499149451609": {
+    "source": "https://x.com/JacklouisP/status/2130329499149451609",
+    "date": "2026-12-08",
+    "date_source": "https://x.com/JacklouisP/status/2130329499149451609",
+    "authors": [
+      "Jack (@JacklouisP)"
+    ]
+  },
+  "https://x.com/bingao_chen/status/2130295900228784160": {
+    "source": "https://x.com/bingao_chen/status/2130295900228784160",
+    "date": "2026-12-08",
+    "date_source": "https://x.com/bingao_chen/status/2130295900228784160",
+    "authors": [
+      "Bingao Chen"
+    ]
+  },
+  "https://x.com/ShuoYangAIR/status/2129968746865521130": {
+    "source": "https://x.com/ShuoYangAIR/status/2129968746865521130",
+    "date": "2026-12-07",
+    "date_source": "https://x.com/ShuoYangAIR/status/2129968746865521130",
+    "authors": [
+      "Shuo Yang"
+    ]
+  },
+  "https://kevin.substack.com/p/agentic-robotics-is-behind-schedule": {
+    "source": "https://kevin.substack.com/p/agentic-robotics-is-behind-schedule",
+    "date": "2026-12-04",
+    "date_source": "https://x.com/kvablack/status/2128919996499972173",
+    "authors": [
+      "Kevin Black"
+    ]
+  },
+  "https://x.com/MarilynLiu97/status/2128681942363304107": {
+    "source": "https://x.com/MarilynLiu97/status/2128681942363304107",
+    "date": "2026-12-04",
+    "date_source": "https://x.com/MarilynLiu97/status/2128681942363304107",
+    "authors": [
+      "Marilyn Liu"
+    ]
+  },
+  "https://yifank.github.io/post-astra-robotics/": {
+    "source": "https://yifank.github.io/post-astra-robotics/",
+    "date": "2026-11-12",
+    "date_source": "https://yifank.github.io/post-astra-robotics/",
+    "authors": [
+      "Yifan Kang"
+    ]
   }
 }

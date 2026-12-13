@@ -357,7 +357,7 @@ def build():
             if title == 'Papers':
                 listing = f'<div class="paper-list">{listing}</div>'
             table.replace_with(BeautifulSoup(listing, 'html.parser'))
-        if title == 'Learning Resources':
+        if title in ('Learning Resources', 'Blogs'):
             for listing in content.find_all('ul'):
                 listing['class'] = ['learning-list']
                 for item in listing.find_all('li', recursive=False):

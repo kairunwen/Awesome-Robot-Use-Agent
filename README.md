@@ -4,11 +4,11 @@
 
 # Awesome Robot Use Agent (RUA)
 
-[![Awesome](https://img.shields.io/badge/Awesome-List-111111.svg?style=for-the-badge&labelColor=000000&logo=awesomelists&logoColor=white)](https://awesome.re) [![Website](https://img.shields.io/badge/Website-Visit-111111.svg?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=white)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/) [![Resources](https://img.shields.io/badge/Resources-551-111111.svg?style=for-the-badge&labelColor=000000&logo=readthedocs&logoColor=white)](#contents) [![Tools](https://img.shields.io/badge/Tools-36-111111.svg?style=for-the-badge&labelColor=000000&logo=ros&logoColor=white)](#tools--utilities) [![Demo](https://img.shields.io/badge/Demo-61-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](#social-demos)
+[![Awesome](https://img.shields.io/badge/Awesome-List-111111.svg?style=for-the-badge&labelColor=000000&logo=awesomelists&logoColor=white)](https://awesome.re) [![Website](https://img.shields.io/badge/Website-Visit-111111.svg?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=white)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/) [![Resources](https://img.shields.io/badge/Resources-552-111111.svg?style=for-the-badge&labelColor=000000&logo=readthedocs&logoColor=white)](#contents) [![Tools](https://img.shields.io/badge/Tools-36-111111.svg?style=for-the-badge&labelColor=000000&logo=ros&logoColor=white)](#tools--utilities) [![Demo](https://img.shields.io/badge/Demo-61-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](#social-demos)
 <br>
 [![Discord Join](https://img.shields.io/badge/Discord-Join-111111.svg?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white)](https://discord.gg/rpBvfef4b) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-111111.svg?style=for-the-badge&labelColor=000000&logo=git&logoColor=white)](#-contributing) [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg?style=for-the-badge&labelColor=000000)](LICENSE) [![GitHub Stars](https://img.shields.io/github/stars/kairunwen/Awesome-Robot-Use-Agent?style=for-the-badge&label=Stars&labelColor=000000&color=111111&logo=github&logoColor=white)](https://github.com/kairunwen/Awesome-Robot-Use-Agent) [![Kairun Follow](https://img.shields.io/badge/Kairun-Follow-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](https://x.com/KairunWen)
 
-[Articles](#articles) · [Papers](#papers) · [Projects](#projects) · [Benchmarks](#benchmarks-1) · [Social Demos](#social-demos) · [Learning Resources](#learning-resources)
+[Articles](#articles) · [Papers](#papers) · [Projects](#projects) · [Benchmarks](#benchmarks-1) · [Social Demos](#social-demos) · [Learning Resources](#learning-resources) · [Blogs](#blogs)
 
 </div>
 
@@ -36,6 +36,7 @@ A curated collection of articles, papers, open-source projects, community demos,
 - [Datasets](#datasets)
 - [Benchmarks](#benchmarks-1)
 - [Learning Resources](#learning-resources)
+- [Blogs](#blogs)
 - [Related Links](#related-links)
 
 [🤝 Contributing](#-contributing) · [📖 Citation](#citation)
@@ -753,6 +754,14 @@ Tutorials, courses, talks, and interviews for learning about robot-use agents.
 - <a href="https://www.youtube.com/playlist?list=PLSN0qpDfUvTM"><img alt="YouTube" align="texttop" src="https://img.shields.io/badge/YouTube-C75B55?style=flat-square&amp;logo=youtube&amp;logoColor=white"/></a> **[CMU AI Agents 2026: What Are Agents and How Do They Work?](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM)** — Daniel Fried & Graham Neubig · 2026-09-08 · 1h 08m · **Course lecture**. Introduces AI agents and how they work in the opening lecture of CMU’s CS 11-768 course.
 
 - <a href="https://www.youtube.com/watch?v=6YnLB0XbTnI"><img alt="YouTube" align="texttop" src="https://img.shields.io/badge/YouTube-C75B55?style=flat-square&amp;logo=youtube&amp;logoColor=white"/></a> **[Stanford CS329A: Self-Improving AI Agents — Course Overview](https://www.youtube.com/watch?v=6YnLB0XbTnI)** — Stanford Online · 2026-08-03 · 1h 10m · **Course overview**. Introduces Stanford’s curriculum on self-improving AI agents.
+
+---
+
+## Blogs
+
+Technical blogs, field notes, and engineering retrospectives on robot-use agents.
+
+- **[Agentic Robot：Physical AI 最有可能的道路](https://x.com/YusenTheBot/status/2131324410074480797)** — Yusen Xie (YusenTheBot) · 2026-12-11 · **Technical blog (ZH)**. Traces the 2026 evolution of agentic robotics from rule-stitched primitives and runtime Skill Graphs to GPT-6 Astra, rollout-context ICL, and post-trained real-time RUAs (OpenRUA, PEAR, Fast-RUA, FlashRUA), proposing a four-layer closed-loop orchestration architecture and highlighting open bottlenecks in context retrieval, VLA/classical routing, OOD handoff, and unattended resets ([full blog post](https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/)).
 
 ---
 

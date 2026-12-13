@@ -72,7 +72,7 @@ class WebsiteTest(unittest.TestCase):
             ('h4', 'Environment & Sandbox'), ('h4', 'Tools & Utilities'),
             ('h3', 'Social Demos'),
         ])
-        self.assertEqual([h.get_text() for h in page.select('.group-heading h2')], ['Articles', 'Papers', 'Projects', 'Datasets', 'Benchmarks', 'Learning Resources', 'Related Links'])
+        self.assertEqual([h.get_text() for h in page.select('.group-heading h2')], ['Articles', 'Papers', 'Projects', 'Datasets', 'Benchmarks', 'Learning Resources', 'Blogs', 'Related Links'])
         self.assertEqual([h.get_text() for h in page.select('#papers h3')], ['Surveys', 'Methods & Frameworks', 'Dataset Papers', 'Benchmarks'])
         self.assertIsNotNone(page.select_one('#papers h3#benchmarks'))
         self.assertIsNotNone(page.select_one('section#benchmarks-1'))
@@ -85,6 +85,13 @@ class WebsiteTest(unittest.TestCase):
         self.assertTrue(all(img.get('align') == 'texttop' for img in page.select('#learning-resources img[alt="YouTube"]')))
         self.assertLess(source.index('\n## Benchmarks\n'), source.index('\n## Learning Resources\n'))
         self.assertLess(source.index('\n## Learning Resources\n'), source.index('\n## 🤝 Contributing\n'))
+        self.assertLess(source.index('\n## Learning Resources\n'), source.index('\n## Blogs\n'))
+        self.assertLess(source.index('\n## Blogs\n'), source.index('\n## Related Links\n'))
+        self.assertIsNotNone(page.select_one('[data-filter="blogs"]'))
+        self.assertEqual(len(page.select('#blogs .entry')), 1)
+        self.assertEqual([a['href'] for a in page.select('#blogs .entry strong a')], ['https://x.com/YusenTheBot/status/2131324410074480797'])
+        self.assertEqual([e['data-date'] for e in page.select('#blogs .entry')], ['2026-12-11'])
+        self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://jiafei1224.github.io/top10robotlearning2026.github.io/#agentic-robotics"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://github.com/YanjieZe/awesome-agentic-robotics"]'))
         for ident, count in [('articles', 9), ('papers', 312), ('datasets', 5), ('benchmarks-1', 84)]:

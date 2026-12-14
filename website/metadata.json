@@ -13682,5 +13682,60 @@
         "url": ""
       }
     ]
+  },
+  "https://zhangcxlvii.github.io/robot-manipulation-without-visual-tokens/assets/Robot_Manipulation_without_Visual_Tokens_git.pdf": {
+    "source": "https://zhangcxlvii.github.io/robot-manipulation-without-visual-tokens/assets/Robot_Manipulation_without_Visual_Tokens_git.pdf",
+    "date": "2026-12-07",
+    "date_source": "https://zhangcxlvii.github.io/robot-manipulation-without-visual-tokens/",
+    "authors": [
+      "Qikang Zhang",
+      "Haoyi Zhang",
+      "Wenhan Tang",
+      "Heteng Zhang",
+      "Tianzhuo Xu",
+      "Junjie Hu"
+    ],
+    "publication": {
+      "venue": "Preprint",
+      "year": 2026,
+      "source": "https://zhangcxlvii.github.io/robot-manipulation-without-visual-tokens/assets/Robot_Manipulation_without_Visual_Tokens_git.pdf"
+    },
+    "institutions": [
+      {
+        "name": "Chinese University of Hong Kong, Shenzhen",
+        "url": "https://www.cuhk.edu.cn/",
+        "logo": "institutions/dd0e032ae07e.png",
+        "logo_source": "https://www.cuhk.edu.cn/themes/custom/cuhk_ui/favicon.ico"
+      },
+      {
+        "name": "Peking University",
+        "url": "https://www.pku.edu.cn/",
+        "logo": "institutions/b26f74c5b62b.ico",
+        "logo_source": "https://www.pku.edu.cn/favicon.ico"
+      }
+    ]
+  },
+  "https://manyuan97.github.io/spar/paper/SPAR_Technical_Report.pdf": {
+    "source": "https://manyuan97.github.io/spar/paper/SPAR_Technical_Report.pdf",
+    "date": "2026-12-11",
+    "date_source": "https://github.com/manyuan97/spar",
+    "authors": [
+      "Manyuan Zhang",
+      "Pingrui Zhang",
+      "Jinjia Lin",
+      "Guanglu Wan",
+      "Jie Hu"
+    ],
+    "publication": {
+      "venue": "Technical Report",
+      "year": 2026,
+      "source": "https://manyuan97.github.io/spar/paper/SPAR_Technical_Report.pdf"
+    },
+    "institutions": [
+      {
+        "name": "Meituan Robotics",
+        "url": "https://manyuan97.github.io/spar/"
+      }
+    ]
   }
 }

@@ -13618,5 +13618,69 @@
     "authors": [
       "Jingbo Wang"
     ]
+  },
+  "https://arxiv.org/abs/2612.18627": {
+    "source": "https://arxiv.org/abs/2612.18627",
+    "date": "2026-12-11",
+    "date_source": "https://arxiv.org/abs/2612.18627",
+    "authors": [
+      "Yixian Zhang",
+      "Yi Nie",
+      "Zuojun Li",
+      "Huanming Zhang",
+      "Jing Wei",
+      "Zhipeng Hu",
+      "Wenbo Li",
+      "Jiakai Zhou",
+      "Ke Cheng",
+      "Xu Fu",
+      "Zhijun Chen",
+      "Chunyang Zhu",
+      "Xin Xu",
+      "Jiaji Rao",
+      "Xi Luo",
+      "Lei Ke",
+      "Wenhao Tang",
+      "Qiuyi Gu",
+      "Xu Chen",
+      "Rui Ao",
+      "Kangyu Li",
+      "Minhang Huang",
+      "Chao Chen",
+      "Yuzhuo Miao",
+      "Jialin Zhang",
+      "Baodong Wu",
+      "Quanlu Zhang",
+      "Boxun Li",
+      "Wenbo Ding",
+      "Yu Wang",
+      "Feng Gao",
+      "Chao Yu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.18627"
+    },
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "url": "https://www.tsinghua.edu.cn/",
+        "logo": "institutions/896430aee7f5.ico",
+        "logo_source": "https://www.tsinghua.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Striding AI",
+        "url": ""
+      },
+      {
+        "name": "Infinigence AI",
+        "url": "https://www.infinigence.com/"
+      },
+      {
+        "name": "Zhongguancun Academy",
+        "url": ""
+      }
+    ]
   }
 }

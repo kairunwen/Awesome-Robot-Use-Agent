@@ -17996,5 +17996,44 @@
         "logo_source": "https://robodojo-benchmark.com/image.png"
       }
     ]
+  },
+  "https://arxiv.org/abs/2612.10357": {
+    "source": "https://arxiv.org/pdf/2612.10357",
+    "date": "2026-12-07",
+    "date_source": "https://arxiv.org/abs/2612.10357",
+    "authors": [
+      "Honglei Jin",
+      "Haoyang Yu",
+      "Wenshuo Chen",
+      "Haozhe Jia",
+      "Cheng Liu",
+      "Changyuan Wang",
+      "Zhuyu Qian",
+      "Yuan Zhang",
+      "Fei Xu",
+      "Debang Zhang",
+      "Pinhan Fu",
+      "Yutao Yue",
+      "Xianda Guo"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.10357"
+    },
+    "institutions": [
+      {
+        "name": "D-Star Robotics",
+        "url": "https://www.dstarai.com/",
+        "logo": "institutions/e3343de06a60.svg",
+        "logo_source": "https://www.dstarai.com/assets/images/favicon.svg"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "url": "https://hkust-gz.edu.cn/",
+        "logo": "institutions/165d75ecdf16.png",
+        "logo_source": "https://material.hkust-gz.edu.cn/wp-content/uploads/2023/04/cropped-favicon-1-1-192x192.png"
+      }
+    ]
   }
 }

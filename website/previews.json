@@ -1446,5 +1446,9 @@
   "https://arxiv.org/abs/2612.17223": {
     "image": "previews/bbc6d5a54a6d6703.jpg",
     "source": "https://arxiv.org/pdf/2612.17223"
+  },
+  "https://arxiv.org/abs/2612.10357": {
+    "image": "previews/22ea5f7e853ac2bd.jpg",
+    "source": "https://arxiv.org/pdf/2612.10357"
   }
 }

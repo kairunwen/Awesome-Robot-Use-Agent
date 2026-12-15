@@ -2221,6 +2221,12 @@
       "url": "https://openalex.org/W2993086250",
       "title": "ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks",
       "updated_at": "2026-12-15T16:29:49.751323+00:00"
+    },
+    "ARXIV:2612.10357": {
+      "count": 0,
+      "url": "https://openalex.org/W7248775953",
+      "title": "CARIO: Coding Agents for Long-Horizon Mobile Manipulation",
+      "updated_at": "2026-12-15T17:24:14.712347+00:00"
     }
   }
 }

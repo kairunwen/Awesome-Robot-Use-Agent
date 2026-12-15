@@ -116,6 +116,8 @@ kbd { padding: 0 8px; border: 1px solid var(--line); border-radius: 5px; color: 
 .entry-body a { font-weight: 700; }
 .entry-body br { display: none; }
 .entry-body a+a { margin-left: 12px; }
+.project-stars-label { margin-left: 8px; color: var(--muted); font-size: 11px; font-weight: 600; }
+.project-stars { display: inline-flex; align-items: center; margin-left: 6px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 99px; background: var(--paper); color: var(--muted); font-size: 11px; font-weight: 600; line-height: 1.5; font-variant-numeric: tabular-nums; white-space: nowrap; vertical-align: baseline; }
 .reading-notes, .guide { margin-top: 24px; background: #ece1cf; border-radius: 5px; font-size: 12px; }
 .reading-notes { padding: 18px; }
 .reading-notes summary, .guide summary { font-weight: 700; }

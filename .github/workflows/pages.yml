@@ -41,6 +41,10 @@ jobs:
         env:
           GA_SERVICE_ACCOUNT_JSON: ${{ secrets.GA_SERVICE_ACCOUNT_JSON }}
         run: python website/update_views.py
+      - name: Refresh GitHub star counts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python website/update_stars.py
       - name: Refresh citation counts
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}

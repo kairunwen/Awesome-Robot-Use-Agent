@@ -1,9 +1,15 @@
 import re
+import sys
 import json
 import unittest
+from pathlib import Path
 from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
-from build import build, load_source, read_readme, ROOT, OUT
+
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from build import build, github_repo, load_source, read_readme, reading_entry, ROOT, OUT
 
 
 class WebsiteTest(unittest.TestCase):
@@ -106,11 +112,11 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#blogs a[href="https://x.com/kyiiiifan/status/2122389760903659532"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://jiafei1224.github.io/top10robotlearning2026.github.io/#agentic-robotics"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://github.com/YanjieZe/awesome-agentic-robotics"]'))
-        for ident, count in [('articles', 9), ('papers', 315), ('datasets', 5), ('benchmarks-1', 84)]:
+        for ident, count in [('articles', 9), ('papers', 340), ('datasets', 5), ('benchmarks-1', 84)]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())
         disclosures = page.select('#projects details.project-group')
-        self.assertEqual([len(d.select('.entry')) for d in disclosures], [23, 15, 37, 61])
+        self.assertEqual([len(d.select('.entry')) for d in disclosures], [25, 17, 40, 61])
         self.assertEqual([d.has_attr('open') for d in disclosures], [False, False, False, True])
         ruaboard = disclosures[2].find('a', href='https://github.com/Agentic-Intelligence-Lab/ruaboard').find_parent(class_='entry')
         self.assertIn('RUABoard', ruaboard.get_text())
@@ -143,6 +149,36 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('CleanRUA', cleanrua.get_text())
         self.assertIsNotNone(cleanrua.find('a', href='https://agentic-intelligence-lab.org/CleanRUA/'))
         self.assertIsNotNone(cleanrua.find('a', href='https://github.com/Agentic-Intelligence-Lab/CleanRUA/blob/main/docs/evaluation.md'))
+        luban = disclosures[0].find('a', href='https://github.com/Luban-Agents/Luban').find_parent(class_='entry')
+        self.assertIn('Luban', luban.get_text())
+        self.assertIsNotNone(luban.find('a', href='https://liutong-luban-project.netlify.app/'))
+        self.assertIsNotNone(luban.find('a', href='https://github.com/Luban-Agents/Luban/blob/main/docs/README.md'))
+        self.assertEqual(luban.select_one('.project-stars')['data-stars-url'], 'https://img.shields.io/github/stars/Luban-Agents/Luban.json')
+        real2gym = disclosures[2].find('a', href='https://github.com/real2gym/Real2Gym').find_parent(class_='entry')
+        self.assertEqual(
+            [el['data-stars-url'] for el in real2gym.select('.project-stars[data-stars-url]')],
+            ['https://img.shields.io/github/stars/real2gym/Real2Gym.json', 'https://img.shields.io/github/stars/real2gym/R2G_Agent.json'],
+        )
+        self.assertEqual(len(page.select('#projects .project-stars[data-stars-url]')), 83)
+        self.assertFalse(page.select('#projects img[src*="img.shields.io/github/stars/"]'))
+        pirua = disclosures[0].find('a', href='https://github.com/hku-sail/Pi-RUA').find_parent(class_='entry')
+        self.assertIn('Pi-RUA', pirua.get_text())
+        self.assertIsNotNone(pirua.find('a', href='https://hku-sail.github.io/Pi-RUA/'))
+        olympicbench = disclosures[1].find('a', href='https://github.com/AgentExams/OlympicBench').find_parent(class_='entry')
+        self.assertIn('OlympicBench', olympicbench.get_text())
+        self.assertIsNotNone(olympicbench.find('a', href='https://olympicbench.com'))
+        embodied_osworld = disclosures[1].find('a', href='https://github.com/enkerewpo/EmbodiedOSWorld').find_parent(class_='entry')
+        self.assertIn('EmbodiedOSWorld', embodied_osworld.get_text())
+        self.assertIsNotNone(embodied_osworld.find('a', href='https://embodiedos.world/'))
+        ruainfer = disclosures[2].find('a', href='https://github.com/RLinf/RUAInfer').find_parent(class_='entry')
+        self.assertIn('RUAInfer', ruainfer.get_text())
+        self.assertIsNotNone(ruainfer.find('a', href='https://rlinf.github.io/RUAInfer/en/'))
+        rlark = disclosures[2].find('a', href='https://github.com/RLinf/RLark').find_parent(class_='entry')
+        self.assertIn('RLark', rlark.get_text())
+        self.assertIsNotNone(rlark.find('a', href='https://rlark.readthedocs.io/en/latest/'))
+        hitool = disclosures[2].find('a', href='https://github.com/humanoidintelligence/hiTool').find_parent(class_='entry')
+        self.assertIn('hiTool', hitool.get_text())
+        self.assertIsNotNone(hitool.find('a', href='https://pypi.org/project/hitool/'))
         self.assertNotRegex(page.select_one('#projects').get_text(), r'Browse \d+ resources')
         self.assertEqual(len(page.select('#projects .demo-card')), 61)
         self.assertEqual(len(page.select('#benchmarks-1 .reading-cover img')), 83)
@@ -178,21 +214,35 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(dates, sorted(dates, reverse=True))
             self.assertEqual([b.get_text() for b in page.select(f'#{section} [data-reading-sort]')], ['Newest', 'Most stars', 'Most cited'])
         self.assertFalse(page.select('#papers .preview-table'))
-        self.assertEqual(len(page.select('#papers .reading-entry')), 315)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 340)
         lento = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.18627"]').find_parent(class_='reading-entry')
         self.assertIn('Lento 1.0', lento.get_text())
         self.assertIn('Tsinghua University', lento.select_one('.reading-meta').get_text())
         self.assertIsNotNone(lento.select_one('.reading-links a[href="https://lento-1.github.io/"]'))
         self.assertIsNotNone(lento.select_one('.reading-resources a[href="https://github.com/RLinf/RPent"]'))
         self.assertIsNotNone(lento.select_one('.reading-resources a[href="https://huggingface.co/RLinf/Lento-1.0"]'))
-        spar = page.select_one('#papers .reading-entry a[href="https://manyuan97.github.io/spar/paper/SPAR_Technical_Report.pdf"]').find_parent(class_='reading-entry')
+        spar = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.22941"]').find_parent(class_='reading-entry')
         self.assertIn('SPAR: Scaling Native Robot Control in Foundation Models', spar.get_text())
         self.assertIn('Meituan Robotics', spar.select_one('.reading-meta').get_text())
-        self.assertIn('Technical Report 2026', spar.select_one('.reading-publication').get_text())
+        self.assertIn('ArXiv 2026', spar.select_one('.reading-publication').get_text())
         self.assertIsNotNone(spar.select_one('.reading-links a[href="https://manyuan97.github.io/spar/"]'))
         self.assertIsNotNone(spar.select_one('.reading-resources a[href="https://github.com/manyuan97/spar"]'))
         self.assertIsNotNone(spar.select_one('.reading-resources a[href="https://huggingface.co/datasets/manyuan97/SPAR-CPT-RoboDesk"]'))
         self.assertIsNotNone(spar.select_one('.reading-resources a[href="https://huggingface.co/collections/manyuan97/spar"]'))
+        atom_harness = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.22959"]').find_parent(class_='reading-entry')
+        self.assertIn('AtomHarness', atom_harness.get_text())
+        self.assertIsNotNone(atom_harness.select_one('.reading-links a[href="https://bwr-hhh.github.io/AtomHarness/"]'))
+        self.assertIsNotNone(atom_harness.select_one('.reading-resources a[href="https://github.com/BWR-hhh/AtomHarness"]'))
+        turborua = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.21840"]').find_parent(class_='reading-entry')
+        self.assertIn('TurboRUA', turborua.get_text())
+        self.assertIn('Shanghai Jiao Tong University', turborua.select_one('.reading-meta').get_text())
+        self.assertIsNotNone(turborua.select_one('.reading-links a[href="https://littleor.github.io/TurboRUA"]'))
+        self.assertIsNotNone(turborua.select_one('.reading-resources a[href="https://github.com/Littleor/TurboRUA"]'))
+        self.assertIsNotNone(turborua.select_one('.reading-resources a[href="https://huggingface.co/collections/336labs/turborua"]'))
+        star_robo_eval = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.17522"]').find_parent(class_='reading-entry')
+        self.assertIn('starRoboEval', star_robo_eval.get_text())
+        self.assertIsNotNone(star_robo_eval.select_one('.reading-links a[href="https://starvla.github.io/blogs/starRoboEval/"]'))
+        self.assertIsNotNone(star_robo_eval.select_one('.reading-resources a[href="https://github.com/starVLA/starRoboEval"]'))
         svg_manip = page.select_one('#papers .reading-entry a[href="https://zhangcxlvii.github.io/robot-manipulation-without-visual-tokens/assets/Robot_Manipulation_without_Visual_Tokens_git.pdf"]').find_parent(class_='reading-entry')
         self.assertIn('Robot Manipulation without Visual Tokens', svg_manip.get_text())
         self.assertIn('Chinese University of Hong Kong, Shenzhen', svg_manip.select_one('.reading-meta').get_text())
@@ -319,7 +369,7 @@ class WebsiteTest(unittest.TestCase):
             self.assertTrue(row.select_one('td:first-child a img')['alt'])
             self.assertIsNotNone(row.select_one('details.entry-notes summary'))
         tool_tables = [t for t in project_source.select('table') if 'Deployment & evidence' in [h.get_text() for h in t.select('th')]]
-        self.assertEqual(sum(len(t.select('tbody tr')) for t in tool_tables), 37)
+        self.assertEqual(sum(len(t.select('tbody tr')) for t in tool_tables), 40)
         for table in tool_tables:
             self.assertEqual([h.get_text() for h in table.select('th')], ['Resource', 'Role', 'Interface', 'Deployment & evidence', 'Official source'])
             for row in table.select('tbody tr'):
@@ -428,8 +478,54 @@ class WebsiteTest(unittest.TestCase):
         for link in page.select('.reading-resources a[href^="https://github.com/"]'):
             if link.find('span').get_text(strip=True) != 'Code':
                 continue
-            repo = '/'.join(link['href'].split('/')[3:5])
+            repo = github_repo(link['href'])
             self.assertEqual(f'https://img.shields.io/github/stars/{repo}.json', link.select_one('.reading-stars')['data-stars-url'])
+        rle_bench = page.select_one('#benchmarks-1 .reading-entry a[href="https://github.com/RLE-Bench/RLE-Bench"]').find_parent(class_='reading-entry')
+        self.assertEqual(rle_bench.select_one('.reading-stars')['data-stars-url'], 'https://img.shields.io/github/stars/RLE-Bench/RLE-Bench.json')
+        paper_2612_22199 = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.22199"]').find_parent(class_='reading-entry')
+        self.assertEqual([img['alt'] for img in paper_2612_22199.select('.institution-logo img')], ['Tsinghua University', 'Southern University of Science and Technology'])
+        paper_2612_16642 = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.16642"]').find_parent(class_='reading-entry')
+        self.assertEqual([img['alt'] for img in paper_2612_16642.select('.institution-logo img')], ['Tianjin University', 'Northeastern University'])
+        paper_2612_13810 = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.13810"]').find_parent(class_='reading-entry')
+        self.assertEqual([img['alt'] for img in paper_2612_13810.select('.institution-logo img')], ['Tencent Robotics X'])
+        self.assertTrue((OUT / 'stars.json').is_file())
+        stars_data = json.loads((OUT / 'stars.json').read_text())
+        self.assertEqual(stars_data['source'], 'GitHub')
+        self.assertIn('rle-bench/rle-bench', stars_data['repos'])
+        self.assertIn('luban-agents/luban', stars_data['repos'])
+
+    def test_reading_entry_star_normalization_and_logo_fallback(self):
+        links = BeautifulSoup(
+            '<a href="https://rle-bench.github.io/">Project</a>'
+            '<a href="https://github.com/RLE-Bench/RLE-Bench#-news">Code</a>',
+            'html.parser',
+        ).select('a')
+        metadata = {
+            'https://rle-bench.github.io/': {
+                'date': '2026-09-14',
+                'institutions': [
+                    {'name': 'No Logo', 'logo': None, 'url': 'https://example.com/1'},
+                    {'name': 'No URL', 'logo': 'institutions/a.png', 'url': None},
+                    {'name': 'Inst A', 'logo': 'institutions/a.png', 'url': 'https://example.com/a'},
+                    {'name': 'Inst A Dup', 'logo': 'institutions/a.png', 'url': 'https://example.com/a2'},
+                    {'name': 'Inst B', 'logo': 'institutions/b.png', 'url': 'https://example.com/b'},
+                    {'name': 'Inst C', 'logo': 'institutions/c.png', 'url': 'https://example.com/c'},
+                ],
+            }
+        }
+        card = BeautifulSoup(
+            reading_entry('RLE-Bench', 'Desc', '2026-09-14', '', 'benchmarks-1', 0, links, {}, metadata),
+            'html.parser',
+        )
+        self.assertEqual(
+            card.select_one('.reading-stars')['data-stars-url'],
+            'https://img.shields.io/github/stars/RLE-Bench/RLE-Bench.json',
+        )
+        self.assertEqual(
+            [img['alt'] for img in card.select('.institution-logo img')],
+            ['Inst A', 'Inst B'],
+        )
+        self.assertEqual(github_repo('https://github.com/RLE-Bench/RLE-Bench.git?tab=readme#top'), 'RLE-Bench/RLE-Bench')
 
 
 if __name__ == '__main__':

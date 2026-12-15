@@ -3,8 +3,45 @@ const clear = document.querySelector('#clear');
 const groups = [...document.querySelectorAll('.resource-group')];
 const entries = [...document.querySelectorAll('.entry')];
 const starRequests = new Map();
-function loadStars(counter) {
+function starsRepoKey(url) {
+  try {
+    const path = new URL(url).pathname.replace(/^\/+|\/+$/g, '');
+    if (!path.startsWith('github/stars/')) return null;
+    const parts = path.slice('github/stars/'.length).replace(/\.json$/i, '').split('/').filter(Boolean);
+    if (parts.length < 2) return null;
+    return `${parts[0]}/${parts[1].replace(/\.git$/i, '')}`.toLowerCase();
+  } catch {
+    return null;
+  }
+}
+function validStarRecord(record) {
+  return Boolean(
+    record && Number.isSafeInteger(record.count) && record.count >= 0
+    && typeof record.label === 'string' && record.label.trim()
+    && Number.isFinite(Date.parse(record.updated_at))
+  );
+}
+function applySnapshotStars(counter, record) {
+  counter.dataset.count = record.count;
+  counter.textContent = `☆ ${record.label}`;
+  counter.title = `${record.count.toLocaleString('en-US')} GitHub stars · updated ${new Date(record.updated_at).toLocaleString()}`;
+}
+const starsSnapshotPromise = fetch('stars.json')
+  .then(response => {
+    if (!response.ok) throw new Error('Stars snapshot unavailable');
+    return response.json();
+  })
+  .then(data => (data && data.source === 'GitHub' && data.repos && typeof data.repos === 'object' ? data.repos : null))
+  .catch(() => null);
+async function loadStars(counter) {
   const url = counter.dataset.starsUrl;
+  const snapshot = await starsSnapshotPromise;
+  const key = starsRepoKey(url);
+  const cached = snapshot && key ? snapshot[key] : null;
+  if (validStarRecord(cached)) {
+    applySnapshotStars(counter, cached);
+    return;
+  }
   if (!starRequests.has(url)) starRequests.set(url, fetch(url, {signal: AbortSignal.timeout(10000)})
     .then(response => {
       if (!response.ok) throw new Error('Stars unavailable');
@@ -18,13 +55,12 @@ function loadStars(counter) {
       if (!Number.isSafeInteger(count) || count < 0) throw new Error('Invalid star count');
       return {count, label: data.value};
     }).catch(() => null));
-  return starRequests.get(url).then(data => {
-    if (data) {
-      counter.dataset.count = data.count;
-      counter.textContent = `☆ ${data.label}`;
-      counter.title = `${data.label} GitHub stars`;
-    } else counter.title = 'Star count unavailable; open the repository to check';
-  });
+  const data = await starRequests.get(url);
+  if (data) {
+    counter.dataset.count = data.count;
+    counter.textContent = `☆ ${data.label}`;
+    counter.title = `${data.label} GitHub stars`;
+  } else counter.title = 'Star count unavailable; open the repository to check';
 }
 const starObserver = new IntersectionObserver(items => {
   for (const item of items) {
@@ -34,15 +70,29 @@ const starObserver = new IntersectionObserver(items => {
   }
 }, {rootMargin: '200px'});
 document.querySelectorAll('[data-stars-url]').forEach(counter => starObserver.observe(counter));
+starsSnapshotPromise.then(snapshot => {
+  if (!snapshot) return;
+  for (const counter of document.querySelectorAll('[data-stars-url]')) {
+    const key = starsRepoKey(counter.dataset.starsUrl);
+    const record = key ? snapshot[key] : null;
+    if (!validStarRecord(record)) continue;
+    starObserver.unobserve(counter);
+    applySnapshotStars(counter, record);
+  }
+  for (const list of readingLists) if (list.order === 'stars') sortReadingList(list);
+});
 fetch('citations.json')
   .then(response => {
     if (!response.ok) throw new Error('Citations unavailable');
     return response.json();
   })
   .then(data => {
-    const pattern = data.source === 'Google Scholar'
-      ? /^https:\/\/scholar\.google\.com\/scholar\?(?:cluster=\d+|q=[^&#]+)&hl=en$/
-      : data.source === 'Semantic Scholar' ? /^https:\/\/www\.semanticscholar\.org\/paper\/[a-f0-9]{40}$/ : null;
+    const patterns = {
+      'Google Scholar': /^https:\/\/scholar\.google\.com\/scholar\?(?:cluster=\d+|q=[^&#]+)&hl=en$/,
+      'Semantic Scholar': /^https:\/\/www\.semanticscholar\.org\/paper\/[a-f0-9]{40}$/,
+      'OpenAlex': /^https:\/\/openalex\.org\/W\d+$/,
+    };
+    const pattern = patterns[data.source] || null;
     if (!pattern) return;
     for (const counter of document.querySelectorAll('[data-citation-id]')) {
       const record = data.papers?.[counter.dataset.citationId];

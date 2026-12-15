@@ -4,6 +4,7 @@ from html import escape
 import re
 import shutil
 import json
+from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
@@ -11,6 +12,26 @@ ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
 OUT = HERE / 'dist'
 REPO = 'https://github.com/kairunwen/Awesome-Robot-Use-Agent'
+
+
+def github_repo(url):
+    """Return canonical 'owner/repo' from a GitHub or Shields star URL, or None."""
+    parsed = urlsplit(url.strip())
+    host = parsed.netloc.lower()
+    path = parsed.path.strip('/')
+    if host == 'img.shields.io' and path.startswith('github/stars/'):
+        path = path.removeprefix('github/stars/').removesuffix('.json')
+    elif host not in ('github.com', 'www.github.com'):
+        return None
+    parts = [part for part in path.split('/') if part]
+    if len(parts) < 2:
+        return None
+    owner, repo = parts[0], parts[1]
+    if repo.lower().endswith('.git'):
+        repo = repo[:-4]
+    if not owner or not repo:
+        return None
+    return f'{owner}/{repo}'
 
 
 def slug(text):
@@ -206,6 +227,50 @@ def build():
     for details in soup.select('details'):
         if not set(details.get('class', [])) & {'project-group', 'entry-notes'}:
             details.unwrap()
+    for img in list(soup.select('img[src*="img.shields.io/github/stars/"]')):
+        if img.find_parent('table', class_=['layout-paper', 'layout-benchmark']):
+            continue
+        badge_link = img.find_parent('a', href=True)
+        if not badge_link or not badge_link['href'].startswith('https://github.com/'):
+            continue
+        table = img.find_parent('table')
+        cell = img.find_parent('td')
+        if not table or not cell:
+            continue
+        repo = github_repo(badge_link['href']) or github_repo(img.get('src', ''))
+        if not repo:
+            continue
+        badge = soup.new_tag(
+            'span',
+            attrs={
+                'class': 'project-stars',
+                'data-stars-url': f'https://img.shields.io/github/stars/{repo}.json',
+                'title': 'GitHub stars',
+            },
+        )
+        badge.string = '☆ —'
+        alt = img.get('alt', '').strip()
+        prefix = alt[:-len(' stars')].strip() if alt.lower().endswith(' stars') and alt.lower() != 'github stars' else ''
+        only_star_img = not badge_link.get_text(strip=True) and len(badge_link.find_all(recursive=False)) == 1
+        has_sibling_repo_link = any(
+            a is not badge_link and (github_repo(a['href']) or '').lower() == repo.lower()
+            for a in cell.select('a[href]')
+        )
+        if only_star_img and has_sibling_repo_link:
+            if prefix:
+                label_tag = soup.new_tag('span', attrs={'class': 'project-stars-label'})
+                label_tag.string = prefix
+                badge_link.insert_before(label_tag)
+                badge_link.insert_before(' ')
+            badge_link.replace_with(badge)
+        elif only_star_img:
+            img.replace_with(alt or 'GitHub stars')
+            badge_link.insert_after(badge)
+            badge_link.insert_after(' ')
+        else:
+            img.decompose()
+            badge_link.insert_after(badge)
+            badge_link.insert_after(' ')
     for img in soup.select('img'):
         cell = img.find_parent('td')
         table = img.find_parent('table')
@@ -432,8 +497,9 @@ def build():
     (OUT / 'index.html').write_text(template)
     for asset in ('style.css', 'app.js'):
         shutil.copyfile(HERE / asset, OUT / asset)
-    if (HERE / 'citations.json').exists():
-        shutil.copyfile(HERE / 'citations.json', OUT / 'citations.json')
+    for snapshot in ('citations.json', 'stars.json'):
+        if (HERE / snapshot).exists():
+            shutil.copyfile(HERE / snapshot, OUT / snapshot)
     shutil.copytree(ROOT / 'assets' / 'demos', OUT / 'assets' / 'demos', dirs_exist_ok=True)
     shutil.copytree(ROOT / 'assets' / 'previews', OUT / 'assets' / 'previews', dirs_exist_ok=True)
     shutil.copyfile(HERE / 'logo-warm.png', OUT / 'logo.png')
@@ -494,8 +560,9 @@ def reading_entry(name, description, metadata, fields, category, index, links, p
             for url, label in targets:
                 stars = ''
                 if resource == 'Code':
-                    repo = '/'.join(url.removeprefix('https://github.com/').split('/')[:2])
-                    stars = f'<span class="reading-stars" data-stars-url="https://img.shields.io/github/stars/{escape(repo, quote=True)}.json" title="GitHub stars">☆ —</span>'
+                    repo = github_repo(url)
+                    if repo:
+                        stars = f'<span class="reading-stars" data-stars-url="https://img.shields.io/github/stars/{escape(repo, quote=True)}.json" title="GitHub stars">☆ —</span>'
                 if resource == 'Citation':
                     arxiv = re.fullmatch(r'https://arxiv.org/abs/(\d{4}\.\d{4,5})(?:v\d+)?', url)
                     identifier = f' data-citation-id="ARXIV:{arxiv[1]}"' if arxiv else ''
@@ -577,10 +644,16 @@ def reading_entry(name, description, metadata, fields, category, index, links, p
         if label and (label.get_text() in ('Environment', 'Source and context') or not field.dd.get_text(strip=True)):
             field.decompose()
     fields = str(rendered_fields)
-    logos = []
-    for institution in institutions[:2]:
-        if institution.get('logo'):
-            logos.append(f'<a class="institution-logo" href="{escape(institution["url"], quote=True)}" title="{escape(institution["name"], quote=True)}"><img src="{escape(institution["logo"], quote=True)}" alt="{escape(institution["name"], quote=True)}" width="20" height="20" loading="lazy"></a>')
+    logos, seen_logos = [], set()
+    for institution in institutions:
+        logo = institution.get('logo')
+        inst_url = institution.get('url')
+        if not logo or not inst_url or logo in seen_logos:
+            continue
+        seen_logos.add(logo)
+        logos.append(f'<a class="institution-logo" href="{escape(inst_url, quote=True)}" title="{escape(institution["name"], quote=True)}"><img src="{escape(logo, quote=True)}" alt="{escape(institution["name"], quote=True)}" width="20" height="20" loading="lazy"></a>')
+        if len(logos) == 2:
+            break
     for url, label in [(record.get('source'), 'PDF' if re.search(r'/pdf/|\.pdf(?:[?#]|$)', record.get('source', ''), re.I) else 'Source'),
                        (record.get('date_source'), 'Paper' if kind == 'Benchmark' and 'arxiv.org/' in record.get('date_source', '') else 'Source')]:
         if url and url not in seen:

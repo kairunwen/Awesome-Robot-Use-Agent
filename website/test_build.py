@@ -94,8 +94,9 @@ class WebsiteTest(unittest.TestCase):
         self.assertLess(source.index('\n## Learning Resources\n'), source.index('\n## Blogs\n'))
         self.assertLess(source.index('\n## Blogs\n'), source.index('\n## Related Links\n'))
         self.assertIsNotNone(page.select_one('[data-filter="blogs"]'))
-        self.assertEqual(len(page.select('#blogs .entry')), 7)
+        self.assertEqual(len(page.select('#blogs .entry')), 8)
         self.assertEqual([a['href'] for a in page.select('#blogs .entry strong a')], [
+            'https://x.com/YusenTheBot/status/2133100146108006495',
             'https://x.com/YusenTheBot/status/2131324410074480797',
             'https://x.com/JacklouisP/status/2130329499149451609',
             'https://x.com/bingao_chen/status/2130295900228784160',
@@ -105,8 +106,9 @@ class WebsiteTest(unittest.TestCase):
             'https://yifank.github.io/post-astra-robotics/',
         ])
         self.assertEqual([e['data-date'] for e in page.select('#blogs .entry')], [
-            '2026-12-11', '2026-12-08', '2026-12-08', '2026-12-07', '2026-12-04', '2026-12-04', '2026-11-12',
+            '2026-12-16', '2026-12-11', '2026-12-08', '2026-12-08', '2026-12-07', '2026-12-04', '2026-12-04', '2026-11-12',
         ])
+        self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/from-computer-use-to-robot-use/"]'))
         self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/"]'))
         self.assertIsNotNone(page.select_one('#blogs a[href="https://x.com/kvablack/status/2128919996499972173"]'))
         self.assertIsNotNone(page.select_one('#blogs a[href="https://x.com/kyiiiifan/status/2122389760903659532"]'))

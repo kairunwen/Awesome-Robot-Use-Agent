@@ -18043,5 +18043,20 @@
     "authors": [
       "Yusen Xie"
     ]
+  },
+  "https://github.com/cyanseek/RoboShift/blob/v0.2.0/docs/RoboShift.pdf": {
+    "source": "https://github.com/cyanseek/RoboShift",
+    "date": "2026-12-16",
+    "date_source": "https://github.com/cyanseek/RoboShift/releases/tag/v0.1.0",
+    "authors": [
+      "cyanseek"
+    ],
+    "publication": {
+      "venue": "Technical report",
+      "year": 2026,
+      "source": "https://github.com/cyanseek/RoboShift/blob/v0.2.0/docs/RoboShift.pdf",
+      "checked_at": "2026-12-16"
+    },
+    "institutions": []
   }
 }

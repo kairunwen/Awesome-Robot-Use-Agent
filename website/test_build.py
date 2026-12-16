@@ -114,7 +114,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#blogs a[href="https://x.com/kyiiiifan/status/2122389760903659532"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://jiafei1224.github.io/top10robotlearning2026.github.io/#agentic-robotics"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://github.com/YanjieZe/awesome-agentic-robotics"]'))
-        for ident, count in [('articles', 9), ('papers', 341), ('datasets', 5), ('benchmarks-1', 84)]:
+        for ident, count in [('articles', 9), ('papers', 341), ('datasets', 5), ('benchmarks-1', 85)]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())
         disclosures = page.select('#projects details.project-group')
@@ -183,12 +183,16 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(hitool.find('a', href='https://pypi.org/project/hitool/'))
         self.assertNotRegex(page.select_one('#projects').get_text(), r'Browse \d+ resources')
         self.assertEqual(len(page.select('#projects .demo-card')), 61)
-        self.assertEqual(len(page.select('#benchmarks-1 .reading-cover img')), 83)
-        self.assertEqual(len(page.select('#benchmarks-1 .reading-entry')), 84)
+        self.assertEqual(len(page.select('#benchmarks-1 .reading-cover img')), 84)
+        self.assertEqual(len(page.select('#benchmarks-1 .reading-entry')), 85)
         self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://arxiv.org/abs/2612.15352"]'))
         self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://arxiv.org/abs/2610.24587"]'))
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2609.39207"]'))
         self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://robouse.ai/hub/leaderboard/"]'))
+        roboshift = page.select_one('#benchmarks-1 .reading-entry a[href="https://github.com/cyanseek/RoboShift/blob/v0.2.0/docs/RoboShift.pdf"]').find_parent(class_='reading-entry')
+        self.assertEqual(roboshift['data-date'], '2026-12-16')
+        self.assertIsNotNone(roboshift.select_one('.reading-links a[href="https://cyanseek.github.io/RoboShift/"]'))
+        self.assertIsNotNone(roboshift.select_one('.reading-resources a[href="https://github.com/cyanseek/RoboShift"]'))
         self.assertFalse(page.select('#benchmarks-1 .preview-table'))
         benchmark_source = read_readme(source.rsplit('## Benchmarks\n', 1)[1].split('\n## ', 1)[0])
         for index, row in enumerate(benchmark_source.select('tbody tr')):

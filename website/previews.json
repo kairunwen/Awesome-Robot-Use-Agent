@@ -567,7 +567,7 @@
     "image": "previews/agentic-wam.jpg",
     "source": "https://arxiv.org/pdf/2610.30136"
   },
-  "https://luo-yc17.github.io/OmniBrain-0/assets/OmniBrain-0-Technical-Report.pdf": {
+  "https://arxiv.org/abs/2610.36013": {
     "image": "previews/omnibrain-0.jpg",
     "source": "https://luo-yc17.github.io/OmniBrain-0/assets/OmniBrain-0-Technical-Report.pdf"
   },
@@ -1450,5 +1450,261 @@
   "https://arxiv.org/abs/2612.10357": {
     "image": "previews/22ea5f7e853ac2bd.jpg",
     "source": "https://arxiv.org/pdf/2612.10357"
+  },
+  "https://arxiv.org/abs/2612.24939": {
+    "image": "previews/37166cc7478bca78.jpg",
+    "source": "https://arxiv.org/pdf/2612.24939"
+  },
+  "https://arxiv.org/abs/2612.24836": {
+    "image": "previews/e66f4905574e85d2.jpg",
+    "source": "https://arxiv.org/pdf/2612.24836"
+  },
+  "https://arxiv.org/abs/2612.24820": {
+    "image": "previews/8020bac6c039839a.jpg",
+    "source": "https://arxiv.org/pdf/2612.24820"
+  },
+  "https://arxiv.org/abs/2612.24607": {
+    "image": "previews/51498389c2873e99.jpg",
+    "source": "https://arxiv.org/pdf/2612.24607"
+  },
+  "https://arxiv.org/abs/2612.21809": {
+    "image": "previews/206c7382fc2a445b.jpg",
+    "source": "https://arxiv.org/pdf/2612.21809"
+  },
+  "https://arxiv.org/abs/2612.16866": {
+    "image": "previews/ac4af3d637190b9f.jpg",
+    "source": "https://arxiv.org/pdf/2612.16866"
+  },
+  "https://arxiv.org/abs/2612.14682": {
+    "image": "previews/d523efd87b756c69.jpg",
+    "source": "https://arxiv.org/pdf/2612.14682"
+  },
+  "https://arxiv.org/abs/2612.14417": {
+    "image": "previews/a954992a11aec67e.jpg",
+    "source": "https://arxiv.org/pdf/2612.14417"
+  },
+  "https://arxiv.org/abs/2612.14378": {
+    "image": "previews/d9d89eb166cc0963.jpg",
+    "source": "https://arxiv.org/pdf/2612.14378"
+  },
+  "https://arxiv.org/abs/2612.13848": {
+    "image": "previews/1447dd45beedec3b.jpg",
+    "source": "https://arxiv.org/pdf/2612.13848"
+  },
+  "https://arxiv.org/abs/2612.13474": {
+    "image": "previews/9b07d55890bfb151.jpg",
+    "source": "https://arxiv.org/pdf/2612.13474"
+  },
+  "https://arxiv.org/abs/2612.10533": {
+    "image": "previews/eaf4cde71f1e13de.jpg",
+    "source": "https://arxiv.org/pdf/2612.10533"
+  },
+  "https://arxiv.org/abs/2612.10332": {
+    "image": "previews/69c7c8c1538751a1.jpg",
+    "source": "https://arxiv.org/pdf/2612.10332"
+  },
+  "https://arxiv.org/abs/2612.08678": {
+    "image": "previews/335245002913c14b.jpg",
+    "source": "https://arxiv.org/pdf/2612.08678"
+  },
+  "https://arxiv.org/abs/2612.08379": {
+    "image": "previews/1ac0fd8bdbce694e.jpg",
+    "source": "https://arxiv.org/pdf/2612.08379"
+  },
+  "https://arxiv.org/abs/2610.35817": {
+    "image": "previews/81189525ee42bf84.jpg",
+    "source": "https://arxiv.org/pdf/2610.35817"
+  },
+  "https://arxiv.org/abs/2610.27613": {
+    "image": "previews/a2f410ba5f1c6739.jpg",
+    "source": "https://arxiv.org/pdf/2610.27613"
+  },
+  "https://arxiv.org/abs/2610.20474": {
+    "image": "previews/f351b48e981eb372.jpg",
+    "source": "https://arxiv.org/pdf/2610.20474"
+  },
+  "https://arxiv.org/abs/2610.02788": {
+    "image": "previews/4f43b7974dceb6e4.jpg",
+    "source": "https://arxiv.org/pdf/2610.02788"
+  },
+  "https://arxiv.org/abs/2609.37810": {
+    "image": "previews/e1a62ba3b5225ca8.jpg",
+    "source": "https://arxiv.org/pdf/2609.37810"
+  },
+  "https://arxiv.org/abs/2609.37359": {
+    "image": "previews/8b3bc021baf8b27c.jpg",
+    "source": "https://arxiv.org/pdf/2609.37359"
+  },
+  "https://arxiv.org/abs/2609.35432": {
+    "image": "previews/42c490771b59a688.jpg",
+    "source": "https://arxiv.org/pdf/2609.35432"
+  },
+  "https://arxiv.org/abs/2609.32069": {
+    "image": "previews/b3b02937e90b21d4.jpg",
+    "source": "https://arxiv.org/pdf/2609.32069"
+  },
+  "https://arxiv.org/abs/2609.29964": {
+    "image": "previews/7613bd797db7b407.jpg",
+    "source": "https://arxiv.org/pdf/2609.29964"
+  },
+  "https://arxiv.org/abs/2609.31760": {
+    "image": "previews/8afedb8bc87bfd13.jpg",
+    "source": "https://arxiv.org/pdf/2609.31760"
+  },
+  "https://arxiv.org/abs/2609.27612": {
+    "image": "previews/d4244eed905302a2.jpg",
+    "source": "https://arxiv.org/pdf/2609.27612"
+  },
+  "https://arxiv.org/abs/2609.24563": {
+    "image": "previews/7c44d7b2586b7eb5.jpg",
+    "source": "https://arxiv.org/pdf/2609.24563"
+  },
+  "https://arxiv.org/abs/2609.02653": {
+    "image": "previews/a17b1b0138e41ccf.jpg",
+    "source": "https://arxiv.org/pdf/2609.02653"
+  },
+  "https://arxiv.org/abs/2609.01281": {
+    "image": "previews/800b7640bd8fa678.jpg",
+    "source": "https://arxiv.org/pdf/2609.01281"
+  },
+  "https://arxiv.org/abs/2608.30760": {
+    "image": "previews/9fb3f6e41fad0f90.jpg",
+    "source": "https://arxiv.org/pdf/2608.30760"
+  },
+  "https://arxiv.org/abs/2608.29537": {
+    "image": "previews/4a465ddac789bfe7.jpg",
+    "source": "https://arxiv.org/pdf/2608.29537"
+  },
+  "https://arxiv.org/abs/2608.17209": {
+    "image": "previews/80472467e0721276.jpg",
+    "source": "https://arxiv.org/pdf/2608.17209"
+  },
+  "https://arxiv.org/abs/2608.16978": {
+    "image": "previews/b8f86e5471fb357f.jpg",
+    "source": "https://arxiv.org/pdf/2608.16978"
+  },
+  "https://arxiv.org/abs/2608.16889": {
+    "image": "previews/2cfb9e59fffcdf1d.jpg",
+    "source": "https://arxiv.org/pdf/2608.16889"
+  },
+  "https://arxiv.org/abs/2607.19190": {
+    "image": "previews/4ac5f8c55b34c21c.jpg",
+    "source": "https://arxiv.org/pdf/2607.19190"
+  },
+  "https://arxiv.org/abs/2607.12894": {
+    "image": "previews/34170c44d270c2a8.jpg",
+    "source": "https://arxiv.org/pdf/2607.12894"
+  },
+  "https://arxiv.org/abs/2607.11119": {
+    "image": "previews/784b494af957644e.jpg",
+    "source": "https://arxiv.org/pdf/2607.11119"
+  },
+  "https://arxiv.org/abs/2607.10350": {
+    "image": "previews/46f035780cc61e14.jpg",
+    "source": "https://arxiv.org/pdf/2607.10350"
+  },
+  "https://arxiv.org/abs/2607.06256": {
+    "image": "previews/009d1579f6828ba2.jpg",
+    "source": "https://arxiv.org/pdf/2607.06256"
+  },
+  "https://arxiv.org/abs/2607.05377": {
+    "image": "previews/68a5917a70690ed3.jpg",
+    "source": "https://arxiv.org/pdf/2607.05377"
+  },
+  "https://arxiv.org/abs/2606.23565": {
+    "image": "previews/c37cfc18cb62afa2.jpg",
+    "source": "https://arxiv.org/pdf/2606.23565"
+  },
+  "https://arxiv.org/abs/2606.09416": {
+    "image": "previews/7d79463baf6a758e.jpg",
+    "source": "https://arxiv.org/pdf/2606.09416"
+  },
+  "https://arxiv.org/abs/2606.05395": {
+    "image": "previews/69fdf3f48718d846.jpg",
+    "source": "https://arxiv.org/pdf/2606.05395"
+  },
+  "https://arxiv.org/abs/2605.11951": {
+    "image": "previews/da0d0ac424dec885.jpg",
+    "source": "https://arxiv.org/pdf/2605.11951"
+  },
+  "https://arxiv.org/abs/2604.18791": {
+    "image": "previews/007f82b82868dd0d.jpg",
+    "source": "https://arxiv.org/pdf/2604.18791"
+  },
+  "https://arxiv.org/abs/2604.14399": {
+    "image": "previews/3432eabcdfea5eb8.jpg",
+    "source": "https://arxiv.org/pdf/2604.14399"
+  },
+  "https://arxiv.org/abs/2604.10096": {
+    "image": "previews/ec3443b32ea2147e.jpg",
+    "source": "https://arxiv.org/pdf/2604.10096"
+  },
+  "https://arxiv.org/abs/2604.05427": {
+    "image": "previews/8991e02958d4a236.jpg",
+    "source": "https://arxiv.org/pdf/2604.05427"
+  },
+  "https://arxiv.org/abs/2603.26997": {
+    "image": "previews/48f91853eaad5891.jpg",
+    "source": "https://arxiv.org/pdf/2603.26997"
+  },
+  "https://arxiv.org/abs/2603.24060": {
+    "image": "previews/627e4d328175b93b.jpg",
+    "source": "https://arxiv.org/pdf/2603.24060"
+  },
+  "https://arxiv.org/abs/2603.04466": {
+    "image": "previews/cc683cc0856a989a.jpg",
+    "source": "https://arxiv.org/pdf/2603.04466"
+  },
+  "https://arxiv.org/abs/2602.21198": {
+    "image": "previews/1e7eae998786c77c.jpg",
+    "source": "https://arxiv.org/pdf/2602.21198"
+  },
+  "https://arxiv.org/abs/2602.13081": {
+    "image": "previews/0edd463e978de63c.jpg",
+    "source": "https://arxiv.org/pdf/2602.13081"
+  },
+  "https://arxiv.org/abs/2602.01662": {
+    "image": "previews/aff506a98bc0c83c.jpg",
+    "source": "https://arxiv.org/pdf/2602.01662"
+  },
+  "https://arxiv.org/abs/2601.20334": {
+    "image": "previews/ca91d962b1833a2a.jpg",
+    "source": "https://arxiv.org/pdf/2601.20334"
+  },
+  "https://arxiv.org/abs/2612.25122": {
+    "image": "previews/59d35714f15572bf.jpg",
+    "source": "https://arxiv.org/pdf/2612.25122"
+  },
+  "https://arxiv.org/abs/2612.13899": {
+    "image": "previews/2ff91a6ecfcf12ef.jpg",
+    "source": "https://arxiv.org/pdf/2612.13899"
+  },
+  "https://arxiv.org/abs/2611.41757": {
+    "image": "previews/ac41f47b57fbd3d7.jpg",
+    "source": "https://arxiv.org/pdf/2611.41757"
+  },
+  "https://arxiv.org/abs/2610.35385": {
+    "image": "previews/6162f96ecddc8088.jpg",
+    "source": "https://arxiv.org/pdf/2610.35385"
+  },
+  "https://arxiv.org/abs/2610.13021": {
+    "image": "previews/97aa05f1d051eb67.jpg",
+    "source": "https://arxiv.org/pdf/2610.13021"
+  },
+  "https://arxiv.org/abs/2606.18847": {
+    "image": "previews/22975157888d206c.jpg",
+    "source": "https://arxiv.org/pdf/2606.18847"
+  },
+  "https://arxiv.org/abs/2605.20544": {
+    "image": "previews/a3b5c107bb5f92b3.jpg",
+    "source": "https://arxiv.org/pdf/2605.20544"
+  },
+  "https://arxiv.org/abs/2604.18463": {
+    "image": "previews/8b0af7d68789b90c.jpg",
+    "source": "https://arxiv.org/pdf/2604.18463"
+  },
+  "https://arxiv.org/abs/2603.11975": {
+    "image": "previews/22fbfc4fc33bd313.jpg",
+    "source": "https://arxiv.org/pdf/2603.11975"
   }
 }

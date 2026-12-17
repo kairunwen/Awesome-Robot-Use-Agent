@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kairunwen/Awesome-Robot-Use-Agent/main/assets/logo.png" alt="RUA logo: a robotic hand gently petting a happy cat" width="160" />
+<img src="assets/logo.png" alt="RUA logo: a robotic hand gently petting a happy cat" width="160" />
 
 # Awesome Robot Use Agent (RUA)
 

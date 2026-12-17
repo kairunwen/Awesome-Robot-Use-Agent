@@ -204,6 +204,7 @@ footer a { text-decoration: none; }
 #getting-started summary span { display: inline; margin-left: 10px; }
 .guide-visual { width: 100%; max-width: 640px; min-width: 0; margin: 0; justify-self: end; align-self: center; }
 .guide-visual a { display: block; padding: 6px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.guide-figure .guide-visual { max-width: 900px; margin-inline: auto; }
 .guide-visual img { display: block; width: 100%; height: auto; border-radius: 5px; }
 @media (max-width: 800px) {
   #getting-started .guide-content { grid-template-columns: minmax(0, 1fr); gap: 16px; }

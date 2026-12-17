@@ -8,7 +8,7 @@
 <br>
 [![Discord Join](https://img.shields.io/badge/Discord-Join-111111.svg?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white)](https://discord.gg/rpBvfef4b) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-111111.svg?style=for-the-badge&labelColor=000000&logo=git&logoColor=white)](#-contributing) [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg?style=for-the-badge&labelColor=000000)](LICENSE) [![GitHub Stars](https://img.shields.io/github/stars/kairunwen/Awesome-Robot-Use-Agent?style=for-the-badge&label=Stars&labelColor=000000&color=111111&logo=github&logoColor=white)](https://github.com/kairunwen/Awesome-Robot-Use-Agent) [![Kairun Follow](https://img.shields.io/badge/Kairun-Follow-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](https://x.com/KairunWen)
 
-[Articles](#articles) · [Papers](#papers) · [Projects](#projects) · [Benchmarks](#benchmarks-1) · [Social Demos](#social-demos) · [Learning Resources](#learning-resources) · [Blogs](#blogs)
+[Taxonomy](#taxonomy) · [Landscape](#landscape) · [Articles](#articles) · [Papers](#papers) · [Projects](#projects) · [Benchmarks](#benchmarks-1) · [Social Demos](#social-demos) · [Learning Resources](#learning-resources) · [Blogs](#blogs)
 
 </div>
 
@@ -21,6 +21,8 @@ A curated collection of articles, papers, open-source projects, community demos,
 ## Contents
 
 - [Getting started](#getting-started)
+- [Taxonomy](#taxonomy)
+- [Landscape](#landscape)
 - [Articles](#articles)
 - [Papers](#papers)
   - [Surveys](#surveys)
@@ -53,6 +55,22 @@ A curated collection of articles, papers, open-source projects, community demos,
 
 <p align="center" class="guide-visual">
   <a href="https://kairunwen.github.io/Awesome-Robot-Use-Agent/assets/previews/robot-use-overview.png"><img src="https://kairunwen.github.io/Awesome-Robot-Use-Agent/assets/previews/robot-use-overview.png" width="900" alt="Robot-use agent overview: AI agents reason and plan, call robot interfaces, and use feedback to observe, act, and check outcomes in the physical world." /></a>
+</p>
+
+---
+
+## Taxonomy
+
+<p align="center" class="guide-visual">
+  <a href="https://kairunwen.github.io/Awesome-Robot-Use-Agent/assets/previews/rua-taxonomy.png"><img src="https://kairunwen.github.io/Awesome-Robot-Use-Agent/assets/previews/rua-taxonomy.png" width="900" alt="Robot-use agent taxonomy across Execution, Evolution, and Interface" /></a>
+</p>
+
+---
+
+## Landscape
+
+<p align="center" class="guide-visual">
+  <a href="https://kairunwen.github.io/Awesome-Robot-Use-Agent/assets/previews/rua-landscape.png"><img src="https://kairunwen.github.io/Awesome-Robot-Use-Agent/assets/previews/rua-landscape.png" width="900" alt="Robot-use agent landscape from 2022 to 2026" /></a>
 </p>
 
 ---

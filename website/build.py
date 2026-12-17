@@ -322,6 +322,7 @@ def build():
 
     sections, nav, total = [], [], 0
     guide = ''
+    figures = []
     citation = ''
     acknowledgements = ''
     for title, ident, content in groups:
@@ -341,6 +342,13 @@ def build():
                     node.extract()
                 glance.extract()
             guide = str(content)
+            continue
+        if title in ('Taxonomy', 'Landscape'):
+            figures.append(
+                f'<section class="guide guide-figure" id="{ident}"><details open>'
+                f'<summary>{escape(title)}</summary><div class="guide-content">{content}</div>'
+                '</details></section>'
+            )
             continue
         count = 0
         for anchor, kind in [('real-robot-demonstrations', 'real'), ('simulation-demonstrations', 'simulation'), ('perception-and-reconstruction', 'perception')]:
@@ -495,7 +503,7 @@ def build():
         total += count
 
     template = (HERE / 'template.html').read_text()
-    for key, value in {'GUIDE':guide, 'CITATION':citation, 'STAR':str(star_callout), 'ACKNOWLEDGEMENTS':acknowledgements, 'SECTIONS':''.join(sections), 'NAV':''.join(nav), 'TOTAL':str(total), 'REPO':REPO}.items():
+    for key, value in {'GUIDE':guide, 'FIGURES':''.join(figures), 'CITATION':citation, 'STAR':str(star_callout), 'ACKNOWLEDGEMENTS':acknowledgements, 'SECTIONS':''.join(sections), 'NAV':''.join(nav), 'TOTAL':str(total), 'REPO':REPO}.items():
         template = template.replace('{{'+key+'}}', value)
     assert not re.search(r'\{\{[A-Z]+\}\}', template)
     OUT.mkdir(exist_ok=True)

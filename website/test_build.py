@@ -114,7 +114,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#blogs a[href="https://x.com/kyiiiifan/status/2122389760903659532"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://jiafei1224.github.io/top10robotlearning2026.github.io/#agentic-robotics"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://github.com/YanjieZe/awesome-agentic-robotics"]'))
-        for ident, count in [('articles', 9), ('papers', 405), ('datasets', 5), ('benchmarks-1', 85)]:
+        for ident, count in [('articles', 9), ('papers', 406), ('datasets', 5), ('benchmarks-1', 85)]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())
         disclosures = page.select('#projects details.project-group')

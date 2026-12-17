@@ -4,7 +4,7 @@
 
 # Awesome Robot Use Agent (RUA)
 
-[![Awesome](https://img.shields.io/badge/Awesome-List-111111.svg?style=for-the-badge&labelColor=000000&logo=awesomelists&logoColor=white)](https://awesome.re) [![Website](https://img.shields.io/badge/Website-Visit-111111.svg?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=white)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/) [![Resources](https://img.shields.io/badge/Resources-663-111111.svg?style=for-the-badge&labelColor=000000&logo=readthedocs&logoColor=white)](#contents) [![Tools](https://img.shields.io/badge/Tools-40-111111.svg?style=for-the-badge&labelColor=000000&logo=ros&logoColor=white)](#tools--utilities) [![Demo](https://img.shields.io/badge/Demo-61-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](#social-demos)
+[![Awesome](https://img.shields.io/badge/Awesome-List-111111.svg?style=for-the-badge&labelColor=000000&logo=awesomelists&logoColor=white)](https://awesome.re) [![Website](https://img.shields.io/badge/Website-Visit-111111.svg?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=white)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/) [![Resources](https://img.shields.io/badge/Resources-664-111111.svg?style=for-the-badge&labelColor=000000&logo=readthedocs&logoColor=white)](#contents) [![Tools](https://img.shields.io/badge/Tools-40-111111.svg?style=for-the-badge&labelColor=000000&logo=ros&logoColor=white)](#tools--utilities) [![Demo](https://img.shields.io/badge/Demo-62-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](#social-demos)
 <br>
 [![Discord Join](https://img.shields.io/badge/Discord-Join-111111.svg?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white)](https://discord.gg/rpBvfef4b) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-111111.svg?style=for-the-badge&labelColor=000000&logo=git&logoColor=white)](#-contributing) [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg?style=for-the-badge&labelColor=000000)](LICENSE) [![GitHub Stars](https://img.shields.io/github/stars/kairunwen/Awesome-Robot-Use-Agent?style=for-the-badge&label=Stars&labelColor=000000&color=111111&logo=github&logoColor=white)](https://github.com/kairunwen/Awesome-Robot-Use-Agent) [![Kairun Follow](https://img.shields.io/badge/Kairun-Follow-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](https://x.com/KairunWen)
 
@@ -714,9 +714,9 @@ Interfaces and utilities for robot observations, actions, evaluation, execution 
 ### Social Demos
 
 <!-- social-demos:placeholder:start -->
-Selected X / Twitter and RedNote posts about GPT-6 Astra (61 entries across real robots, simulation, and perception & reconstruction; updated through 2026-09-21). To keep this README within GitHub’s 512 KB rendering limit, the full gallery lives in a dedicated page:
+Explore 62 demos of GPT-6 Astra and OpenAI Skydive on real robots, in simulation, and in perception and reconstruction tasks. The gallery includes X / Twitter and RedNote posts through 2026-12-15. It lives on a separate page to keep this README within GitHub’s 512 KB rendering limit.
 
-- **[Browse all 61 Social Demos →](docs/social-demos.md)** ([Real robots](docs/social-demos.md#real-robot-demonstrations) · [Simulation](docs/social-demos.md#simulation-demonstrations) · [Perception & reconstruction](docs/social-demos.md#perception-and-reconstruction))
+- **[Browse all 62 Social Demos →](docs/social-demos.md)** ([Real robots](docs/social-demos.md#real-robot-demonstrations) · [Simulation](docs/social-demos.md#simulation-demonstrations) · [Perception & reconstruction](docs/social-demos.md#perception-and-reconstruction))
 - **[Interactive filterable gallery on the website →](https://kairunwen.github.io/Awesome-Robot-Use-Agent/#social-demos)**
 <!-- social-demos:placeholder:end -->
 

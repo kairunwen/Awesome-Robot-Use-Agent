@@ -52,7 +52,7 @@ A curated collection of articles, papers, open-source projects, community demos,
 - **Watch:** Browse [Social Demos](#social-demos) from X / RedNote, better viewed on the [website](https://kairunwen.github.io/Awesome-Robot-Use-Agent/#social-demos).
 
 <p align="center" class="guide-visual">
-  <a href="assets/previews/robot-use-overview.png"><img src="assets/previews/robot-use-overview.png" width="900" alt="Robot-use agent overview: AI agents reason and plan, call robot interfaces, and use feedback to observe, act, and check outcomes in the physical world." /></a>
+  <a href="https://kairunwen.github.io/Awesome-Robot-Use-Agent/assets/previews/robot-use-overview.png"><img src="https://kairunwen.github.io/Awesome-Robot-Use-Agent/assets/previews/robot-use-overview.png" width="900" alt="Robot-use agent overview: AI agents reason and plan, call robot interfaces, and use feedback to observe, act, and check outcomes in the physical world." /></a>
 </p>
 
 ---

@@ -335,6 +335,11 @@ def build():
                 for node in list(glance.next_siblings):
                     node.extract()
                 glance.extract()
+            # The README uses public URLs, while the packaged site has local copies.
+            pages_base = 'https://kairunwen.github.io/Awesome-Robot-Use-Agent/'
+            for attribute in ('href', 'src'):
+                for node in content.select(f'.guide-visual [{attribute}^="{pages_base}assets/previews/"]'):
+                    node[attribute] = node[attribute].removeprefix(pages_base)
             guide = str(content)
             continue
         count = 0

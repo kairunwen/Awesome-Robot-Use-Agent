@@ -1,4 +1,44 @@
 {
+  "https://doi.org/10.5281/zenodo.25306657": {
+    "date": "2026-12-16",
+    "authors": [
+      "Ruotong Wang"
+    ],
+    "institutions": [
+      {
+        "name": "Rutgers, The State University of New Jersey",
+        "url": "https://www.rutgers.edu/",
+        "logo": "institutions/81eaa0bdb6e1.ico",
+        "logo_source": "https://www.rutgers.edu/themes/custom/rutgers_edu/favicon.ico"
+      }
+    ],
+    "date_source": "https://api.datacite.org/dois/10.5281/zenodo.25306657",
+    "publication": {
+      "venue": "Zenodo preprint",
+      "year": 2026,
+      "source": "https://doi.org/10.5281/zenodo.25306657"
+    }
+  },
+  "https://doi.org/10.5281/zenodo.25214329": {
+    "date": "2026-12-14",
+    "authors": [
+      "Ruotong Wang"
+    ],
+    "institutions": [
+      {
+        "name": "Rutgers, The State University of New Jersey",
+        "url": "https://www.rutgers.edu/",
+        "logo": "institutions/81eaa0bdb6e1.ico",
+        "logo_source": "https://www.rutgers.edu/themes/custom/rutgers_edu/favicon.ico"
+      }
+    ],
+    "date_source": "https://api.datacite.org/dois/10.5281/zenodo.25214329",
+    "publication": {
+      "venue": "Zenodo preprint",
+      "year": 2026,
+      "source": "https://doi.org/10.5281/zenodo.25214329"
+    }
+  },
   "https://web.mit.edu/phillipi/www/writing/robot-use-agents.html": {
     "source": "https://web.mit.edu/phillipi/www/writing/robot-use-agents.html",
     "institutions": [

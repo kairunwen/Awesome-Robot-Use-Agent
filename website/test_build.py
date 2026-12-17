@@ -114,7 +114,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#blogs a[href="https://x.com/kyiiiifan/status/2122389760903659532"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://jiafei1224.github.io/top10robotlearning2026.github.io/#agentic-robotics"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://github.com/YanjieZe/awesome-agentic-robotics"]'))
-        for ident, count in [('articles', 9), ('papers', 405), ('datasets', 5), ('benchmarks-1', 85)]:
+        for ident, count in [('articles', 9), ('papers', 407), ('datasets', 5), ('benchmarks-1', 85)]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())
         disclosures = page.select('#projects details.project-group')
@@ -227,7 +227,7 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(dates, sorted(dates, reverse=True))
             self.assertEqual([b.get_text() for b in page.select(f'#{section} [data-reading-sort]')], ['Newest', 'Most stars', 'Most cited'])
         self.assertFalse(page.select('#papers .preview-table'))
-        self.assertEqual(len(page.select('#papers .reading-entry')), 405)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 407)
         lento = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.18627"]').find_parent(class_='reading-entry')
         self.assertIn('Lento 1.0', lento.get_text())
         self.assertIn('Tsinghua University', lento.select_one('.reading-meta').get_text())

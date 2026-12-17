@@ -61,3 +61,6 @@ Copies of official previews, resized where needed. Animated WebP files retain th
 - [e2rua-overview.jpg](https://arxiv.org/html/2612.10501v1/benchmark-final.png) — e2RUA benchmark and agentic evaluator overview from the paper.
 - [robodeliberator-overview.jpg](https://arxiv.org/html/2612.10561v1/fig1.png) — RoboDeliberator agentic cognitive capabilities benchmark overview from the paper.
 - [libero-pro2-overview.jpg](https://arxiv.org/html/2610.24587v1/promain.png) — LIBERO-Pro2.0 perturbation and runtime intervention benchmark overview from the paper.
+- [partnr-overview.png](https://raw.githubusercontent.com/facebookresearch/partnr-planner/main/docs/cover_fig.png) — Overview image from the official project repository.
+- [alfworld-overview.png](https://raw.githubusercontent.com/alfworld/alfworld/master/media/alfworld_teaser.png) — Overview image from the official project repository.
+- [alfred-overview.png](https://raw.githubusercontent.com/askforalfred/alfred/master/media/instr_teaser.png) — Overview image from the official project repository.

@@ -8,6 +8,7 @@ on:
       - docs/**
       - assets/logo.png
       - assets/contributors.svg
+      - assets/previews/**
       - website/**
       - .github/workflows/pages.yml
   workflow_dispatch:

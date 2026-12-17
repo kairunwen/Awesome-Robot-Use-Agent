@@ -908,7 +908,7 @@ Thanks to all our [contributors](https://github.com/kairunwen/Awesome-Robot-Use-
 
 <div style="display:flex; align-items:center; gap:8px">
   <a href="https://github.com/kairunwen/Awesome-Robot-Use-Agent/graphs/contributors" style="display:block; line-height:0">
-    <img src="assets/contributors.svg" alt="Avatars of all repository contributors" height="70" style="display:block; height:70px; width:auto; max-width:none"/>
+    <img src="https://kairunwen.github.io/Awesome-Robot-Use-Agent/assets/contributors.svg" alt="Avatars of all repository contributors" height="70" style="display:block; height:70px; width:auto; max-width:none"/>
   </a>
 </div>
 

@@ -43,7 +43,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertTrue(demos_path.is_file())
         demos_text = demos_path.read_text()
         demos_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(demos_text), 'html.parser')
-        self.assertEqual(len(demos_dom.select('.demo-gallery-card')), 61)
+        self.assertEqual(len(demos_dom.select('.demo-gallery-card')), 62)
         self.assertNotIn('src="assets/', demos_text)
         self.assertIn('src="../assets/', demos_text)
         self.assertIn('docs/social-demos.md', raw_readme)
@@ -118,7 +118,7 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())
         disclosures = page.select('#projects details.project-group')
-        self.assertEqual([len(d.select('.entry')) for d in disclosures], [25, 18, 40, 61])
+        self.assertEqual([len(d.select('.entry')) for d in disclosures], [25, 18, 40, 62])
         self.assertEqual([d.has_attr('open') for d in disclosures], [False, False, False, True])
         ruaboard = disclosures[2].find('a', href='https://github.com/Agentic-Intelligence-Lab/ruaboard').find_parent(class_='entry')
         self.assertIn('RUABoard', ruaboard.get_text())
@@ -189,7 +189,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('hiTool', hitool.get_text())
         self.assertIsNotNone(hitool.find('a', href='https://pypi.org/project/hitool/'))
         self.assertNotRegex(page.select_one('#projects').get_text(), r'Browse \d+ resources')
-        self.assertEqual(len(page.select('#projects .demo-card')), 61)
+        self.assertEqual(len(page.select('#projects .demo-card')), 62)
         self.assertEqual(len(page.select('#benchmarks-1 .reading-cover img')), 84)
         self.assertEqual(len(page.select('#benchmarks-1 .reading-entry')), 85)
         self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://arxiv.org/abs/2612.15352"]'))
@@ -431,12 +431,16 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(badge.get_text() if badge else None, outcomes.get(post))
             self.assertNotIn('Not specified', card.get_text())
             self.assertIsNone(card.select_one('.layout-outcome'))
-        for post_id in ('2099191606280863951', '2098813770730471827'):
+        for post_id, scene in (
+            ('2132690652102037679', 'real'),
+            ('2099191606280863951', 'simulation'),
+            ('2098813770730471827', 'simulation'),
+        ):
             card = next(c for c in cards if post_id in str(c))
             self.assertIsNotNone(card.select_one('video source[src]'))
             self.assertNotIn('unverified', card.get_text().lower())
             self.assertTrue(card.select_one('.entry-notes').get_text(strip=True))
-            self.assertEqual(card['data-demo'], 'simulation')
+            self.assertEqual(card['data-demo'], scene)
         task_labels = set()
         for card in cards:
             labels = json.loads(card['data-tasks'])
@@ -467,7 +471,7 @@ class WebsiteTest(unittest.TestCase):
                 self.assertTrue(video['aria-label'])
             else:
                 self.assertEqual(card.select_one('img')['loading'], 'lazy')
-        self.assertEqual(len(page.select('.entry[data-demo]')), 61)
+        self.assertEqual(len(page.select('.entry[data-demo]')), 62)
         self.assertEqual({e['data-demo'] for e in page.select('.entry[data-demo]')}, {'real', 'simulation', 'perception'})
         self.assertTrue(page.select('.entry[data-demo][data-code="true"]'))
         self.assertEqual({e['data-demo-intro'] for e in page.select('[data-demo-intro]')}, {'real', 'simulation', 'perception'})

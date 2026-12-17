@@ -227,7 +227,7 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(dates, sorted(dates, reverse=True))
             self.assertEqual([b.get_text() for b in page.select(f'#{section} [data-reading-sort]')], ['Newest', 'Most stars', 'Most cited'])
         self.assertFalse(page.select('#papers .preview-table'))
-        self.assertEqual(len(page.select('#papers .reading-entry')), 405)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 406)
         lento = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.18627"]').find_parent(class_='reading-entry')
         self.assertIn('Lento 1.0', lento.get_text())
         self.assertIn('Tsinghua University', lento.select_one('.reading-meta').get_text())

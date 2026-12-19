@@ -42,8 +42,8 @@ class WebsiteTest(unittest.TestCase):
         details_path = ROOT / 'docs' / 'details.json'
         self.assertTrue(details_path.is_file())
         details_data = json.loads(details_path.read_text(encoding='utf-8'))
-        self.assertGreaterEqual(len(details_data.get('papers', {})), 386)
-        self.assertGreaterEqual(len(details_data.get('benchmarks', {})), 85)
+        self.assertGreaterEqual(len(details_data.get('papers', {})), 427)
+        self.assertGreaterEqual(len(details_data.get('benchmarks', {})), 99)
         self.assertGreaterEqual(len(details_data.get('datasets', {})), 4)
         self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 1)
         demos_path = ROOT / 'docs' / 'social-demos.md'
@@ -121,11 +121,12 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#blogs a[href="https://x.com/kyiiiifan/status/2122389760903659532"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://jiafei1224.github.io/top10robotlearning2026.github.io/#agentic-robotics"]'))
         self.assertIsNotNone(page.select_one('#related-links a[href="https://github.com/YanjieZe/awesome-agentic-robotics"]'))
-        for ident, count in [('articles', 9), ('papers', 407), ('datasets', 5), ('benchmarks-1', 85)]:
+        self.assertIsNotNone(page.select_one('#related-links a[href="https://github.com/LambdaHumanoid/Awesome-skydive-robotics"]'))
+        for ident, count in [('articles', 10), ('papers', 448), ('datasets', 5), ('benchmarks-1', 99)]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count)
         self.assertNotIn('Closed-source multimodal model families', page.select_one('#projects').get_text())
         disclosures = page.select('#projects details.project-group')
-        self.assertEqual([len(d.select('.entry')) for d in disclosures], [25, 18, 40, 62])
+        self.assertEqual([len(d.select('.entry')) for d in disclosures], [31, 19, 41, 62])
         self.assertEqual([d.has_attr('open') for d in disclosures], [False, False, False, True])
         ruaboard = disclosures[2].find('a', href='https://github.com/Agentic-Intelligence-Lab/ruaboard').find_parent(class_='entry')
         self.assertIn('RUABoard', ruaboard.get_text())
@@ -169,7 +170,15 @@ class WebsiteTest(unittest.TestCase):
             [el['data-stars-url'] for el in real2gym.select('.project-stars[data-stars-url]')],
             ['https://img.shields.io/github/stars/real2gym/Real2Gym.json', 'https://img.shields.io/github/stars/real2gym/R2G_Agent.json'],
         )
-        self.assertEqual(len(page.select('#projects .project-stars[data-stars-url]')), 84)
+        self.assertEqual(len(page.select('#projects .project-stars[data-stars-url]')), 92)
+        anydive = disclosures[0].find('a', href='https://github.com/jd-opensource/AnyDive').find_parent(class_='entry')
+        self.assertIn('AnyDive', anydive.get_text())
+        bart = disclosures[0].find('a', href='https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit').find_parent(class_='entry')
+        self.assertIn('BART', bart.get_text())
+        ora = disclosures[0].find('a', href='https://github.com/fast-rua/ORA').find_parent(class_='entry')
+        self.assertIsNotNone(ora.find('a', href='https://fastrua.ai/blog/2026-11-code-mode/'))
+        robotune = disclosures[2].find('a', href='https://github.com/Black-AI-Inc/robotune').find_parent(class_='entry')
+        self.assertIn('robotune', robotune.get_text())
         sage = disclosures[1].find('a', href='https://github.com/NVlabs/sage').find_parent(class_='entry')
         self.assertIn('SAGE', sage.get_text())
         self.assertIsNotNone(sage.find('a', href='https://arxiv.org/abs/2602.10116'))
@@ -197,8 +206,13 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(hitool.find('a', href='https://pypi.org/project/hitool/'))
         self.assertNotRegex(page.select_one('#projects').get_text(), r'Browse \d+ resources')
         self.assertEqual(len(page.select('#projects .demo-card')), 62)
-        self.assertEqual(len(page.select('#benchmarks-1 .reading-cover img')), 84)
-        self.assertEqual(len(page.select('#benchmarks-1 .reading-entry')), 85)
+        self.assertEqual(len(page.select('#benchmarks-1 .reading-cover img')), 98)
+        self.assertEqual(len(page.select('#benchmarks-1 .reading-entry')), 99)
+        self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://arxiv.org/abs/2612.25287"]'))
+        self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://arxiv.org/abs/2612.28817"]'))
+        self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://arxiv.org/abs/2612.29393"]'))
+        self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://vegetabledogzy.github.io/robo-panda/bench.html"]'))
+        self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://embodied-olympics.embodied-first-exam.ai/"]'))
         self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://arxiv.org/abs/2612.15352"]'))
         self.assertIsNotNone(page.select_one('#benchmarks-1 .reading-entry a[href="https://arxiv.org/abs/2610.24587"]'))
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2609.39207"]'))
@@ -235,7 +249,19 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(dates, sorted(dates, reverse=True))
             self.assertEqual([b.get_text() for b in page.select(f'#{section} [data-reading-sort]')], ['Newest', 'Most stars', 'Most cited'])
         self.assertFalse(page.select('#papers .preview-table'))
-        self.assertEqual(len(page.select('#papers .reading-entry')), 407)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 448)
+        worldrua = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.29099"]').find_parent(class_='reading-entry')
+        self.assertIn('HERON-WorldRUA-Preview', worldrua.get_text())
+        nativerua = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.28879"]').find_parent(class_='reading-entry')
+        self.assertIsNotNone(nativerua.select_one('.reading-resources a[href="https://github.com/WZDTHU/NativeRUA"]'))
+        xr_harness = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.26417"]').find_parent(class_='reading-entry')
+        self.assertIsNotNone(xr_harness.select_one('.reading-resources a[href="https://github.com/X-Square-Robot/xr-harness"]'))
+        supersonic = page.select_one('#papers .reading-entry a[href="https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf"]').find_parent(class_='reading-entry')
+        self.assertIn('SuperSONIC', supersonic.get_text())
+        auto_insert = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.22108"]').find_parent(class_='reading-entry')
+        self.assertIsNotNone(auto_insert.select_one('.reading-resources a[href="https://github.com/dexmal/Auto-Insert"]'))
+        robota_rsi = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.13193"]').find_parent(class_='reading-entry')
+        self.assertIsNotNone(robota_rsi.select_one('.reading-resources a[href="https://github.com/robota-ai/robota"]'))
         lento = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.18627"]').find_parent(class_='reading-entry')
         self.assertIn('Lento 1.0', lento.get_text())
         self.assertIn('Tsinghua University', lento.select_one('.reading-meta').get_text())
@@ -316,7 +342,8 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(x_harness.select_one('.reading-links a[href="https://google-research.github.io/x-as-policies/"]'))
         self.assertIsNotNone(x_harness.select_one('.reading-resources a[href="https://github.com/google-research/x-as-policies"]'))
         self.assertIsNotNone(x_harness.select_one('.reading-resources a[href="https://huggingface.co/datasets/yuxianglai117/x-as-policies"]'))
-        self.assertEqual(len(page.select('#articles .reading-entry')), 9)
+        self.assertEqual(len(page.select('#articles .reading-entry')), 10)
+        self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://yliangwu.github.io/agents-for-dexterous-hands/en.html"]'))
         for card in page.select('.reading-entry'):
             link_labels = [a.get_text(strip=True) for a in card.select('.reading-links a')]
             priorities = [{'Paper': 0, 'Report': 1, 'Project': 2, 'PDF': 3}.get(label, 4) for label in link_labels]
@@ -397,7 +424,7 @@ class WebsiteTest(unittest.TestCase):
             self.assertTrue(row.select_one('td:first-child a img')['alt'])
             self.assertIsNotNone(row.select_one('details.entry-notes summary'))
         tool_tables = [t for t in project_source.select('table') if 'Deployment & evidence' in [h.get_text() for h in t.select('th')]]
-        self.assertEqual(sum(len(t.select('tbody tr')) for t in tool_tables), 40)
+        self.assertEqual(sum(len(t.select('tbody tr')) for t in tool_tables), 47)
         for table in tool_tables:
             self.assertEqual([h.get_text() for h in table.select('th')], ['Resource', 'Role', 'Interface', 'Deployment & evidence', 'Official source'])
             for row in table.select('tbody tr'):
@@ -416,7 +443,7 @@ class WebsiteTest(unittest.TestCase):
             'https://arxiv.org/abs/2609.10522',
         ])
         self.assertFalse(page.select('.reading-resource.is-unlisted[href]'))
-        self.assertEqual(len(page.select('#articles .reading-resources')), 9)
+        self.assertEqual(len(page.select('#articles .reading-resources')), 10)
         self.assertNotIn('not independently deployed here', show.select_one('.entry-body').get_text())
         self.assertNotIn('not independently deployed here', show.select_one('.reading-description').get_text())
         source_demos = project_source.select('table:has(th:first-child)')

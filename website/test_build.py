@@ -39,6 +39,13 @@ class WebsiteTest(unittest.TestCase):
         source = load_source()
         raw_readme = (ROOT / 'README.md').read_text()
         self.assertLess(len((ROOT / 'README.md').read_bytes()), 512_000)
+        details_path = ROOT / 'docs' / 'details.json'
+        self.assertTrue(details_path.is_file())
+        details_data = json.loads(details_path.read_text(encoding='utf-8'))
+        self.assertGreaterEqual(len(details_data.get('papers', {})), 386)
+        self.assertGreaterEqual(len(details_data.get('benchmarks', {})), 85)
+        self.assertGreaterEqual(len(details_data.get('datasets', {})), 4)
+        self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 1)
         demos_path = ROOT / 'docs' / 'social-demos.md'
         self.assertTrue(demos_path.is_file())
         demos_text = demos_path.read_text()
@@ -201,7 +208,8 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(roboshift.select_one('.reading-links a[href="https://cyanseek.github.io/RoboShift/"]'))
         self.assertIsNotNone(roboshift.select_one('.reading-resources a[href="https://github.com/cyanseek/RoboShift"]'))
         self.assertFalse(page.select('#benchmarks-1 .preview-table'))
-        benchmark_source = read_readme(source.rsplit('## Benchmarks\n', 1)[1].split('\n## ', 1)[0])
+        badge_defs = '\n'.join(re.findall(r'^\[b[a-z0-9]+\]: .+$', source, re.M))
+        benchmark_source = read_readme(source.rsplit('## Benchmarks\n', 1)[1].split('\n## ', 1)[0] + '\n\n' + badge_defs)
         for index, row in enumerate(benchmark_source.select('tbody tr')):
             card = page.select_one(f'#benchmarks-1-entry-{index}')
             cells = row.find_all('td')

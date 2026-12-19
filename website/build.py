@@ -37,8 +37,53 @@ def github_repo(url):
 def slug(text):
     return re.sub(r'[^\w\- ]', '', text.lower()).replace(' ', '-')
 
-def read_readme(source):
+def load_details():
+    """Load externalized per-entry details notes keyed by section namespace."""
+    path = ROOT / 'docs' / 'details.json'
+    if not path.is_file():
+        return {'papers': {}, 'benchmarks': {}, 'datasets': {}}
+    data = json.loads(path.read_text(encoding='utf-8'))
+    return {
+        'papers': data.get('papers', {}),
+        'benchmarks': data.get('benchmarks', {}),
+        'datasets': data.get('datasets', {}),
+    }
+
+
+def _primary_table_url(anchors):
+    for a in anchors:
+        img = a.find('img')
+        if (img and (img.get('alt') or '').strip() == 'Paper') or a.get_text(' ', strip=True) == 'Paper':
+            return a['href']
+    return anchors[0]['href'] if anchors else None
+
+
+def _hydrate_details_note(soup, cell, entry_val, default_summary):
+    if not entry_val or cell.find('details', recursive=False):
+        return
+    if isinstance(entry_val, dict):
+        summary_text = entry_val.get('summary') or default_summary
+        body = entry_val.get('html', '')
+    else:
+        summary_text = default_summary
+        body = str(entry_val)
+    if not body:
+        return
+    if not re.search(r'<[a-zA-Z][^>]*>', body):
+        body = MarkdownIt('commonmark').renderInline(body)
+    det = soup.new_tag('details', attrs={'class': 'entry-notes'})
+    summary = soup.new_tag('summary')
+    summary.string = summary_text
+    det.append(summary)
+    fragment = BeautifulSoup(body, 'html.parser')
+    for child in list(fragment.contents):
+        det.append(child.extract())
+    cell.append(det)
+
+
+def read_readme(source, details=None):
     """Read compact README tables into the website's catalogue fields."""
+    details_map = load_details() if details is None else details
     soup = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(source), 'html.parser')
     # Keep published README previews available in offline website builds.
     pages_base = 'https://kairunwen.github.io/Awesome-Robot-Use-Agent/'
@@ -90,6 +135,9 @@ def read_readme(source):
                 cells = row.find_all('td', recursive=False)
                 if len(cells) != 3:
                     continue
+                primary = _primary_table_url(cells[1].select('a[href]'))
+                if primary:
+                    _hydrate_details_note(soup, cells[2], details_map.get('papers', {}).get(primary), 'Details & sources')
                 sub = cells[0].find('sub')
                 if sub and 'layout-meta' not in sub.get('class', []):
                     sub['class'] = [*sub.get('class', []), 'layout-meta']
@@ -118,6 +166,9 @@ def read_readme(source):
                 cells = row.find_all('td', recursive=False)
                 if len(cells) != 4:
                     continue
+                primary = _primary_table_url(row.select('a[href]'))
+                if primary:
+                    _hydrate_details_note(soup, cells[3], details_map.get('benchmarks', {}).get(primary), 'Evaluation notes')
                 sub = cells[1].find('sub')
                 if sub and 'layout-meta' not in sub.get('class', []):
                     sub['class'] = [*sub.get('class', []), 'layout-meta']
@@ -144,6 +195,14 @@ def read_readme(source):
                                 box.contents[-1].extract()
                     cells[3].insert(0, linkbar)
                     cells[3].insert(0, desc)
+        elif headers == ['Date', 'Resource', 'Description', 'Links']:
+            for row in table.select('tbody tr'):
+                cells = row.find_all('td', recursive=False)
+                if len(cells) != 4:
+                    continue
+                strong = cells[1].find('strong')
+                name = strong.get_text(' ', strip=True) if strong else cells[1].get_text(' ', strip=True)
+                _hydrate_details_note(soup, cells[2], details_map.get('datasets', {}).get(name), 'Dataset details')
     for table in soup.select('table.layout-paper, table.layout-benchmark'):
         paper = 'layout-paper' in table.get('class', [])
         social = 'layout-social' in table.get('class', [])
@@ -219,8 +278,9 @@ def build():
     metadata_path = HERE / 'metadata.json'
     reading_metadata = json.loads(metadata_path.read_text()) if metadata_path.exists() else {}
     source = load_source()
-    # This invitation belongs in the README; visitors are already on the website.
+    # These invitations belong in the README; visitors are already on the website.
     source = re.sub(r'(, better| Better) viewed on the \[website\]\(https://kairunwen.github.io/Awesome-Robot-Use-Agent/#social-demos\)\.', lambda match: '.' if match[1].startswith(',') else '', source)
+    source = re.sub(r'^> Extended [^\n]+`docs/details\.json`[^\n]+\n\n', '', source, flags=re.M)
     soup = read_readme(source)
     star_callout = soup.find(id="star-callout").extract()
     # Section borders are styled outside collapsible content on the website.
@@ -276,6 +336,45 @@ def build():
             img.decompose()
             badge_link.insert_after(badge)
             badge_link.insert_after(' ')
+    # Synthesize live GitHub star pills for Open-Source project rows whose README links omit inline Shields badges.
+    for group in soup.select('details.project-group'):
+        for table in group.select('table'):
+            if set(table.get('class', [])) & {'layout-paper', 'layout-benchmark'}:
+                continue
+            for row in table.select('tbody tr'):
+                cells = row.find_all('td', recursive=False)
+                if not cells:
+                    continue
+                cell = cells[-1]
+                if cell.select_one('.project-stars'):
+                    continue
+                matched, seen_repos = [], set()
+                for link in cell.select('a[href]'):
+                    repo = github_repo(link['href'])
+                    if not repo or repo.lower() in seen_repos:
+                        continue
+                    if re.search(r'\b(code|sdk|repo(?:sitory)?|github)\b', link.get_text(' ', strip=True), re.I):
+                        seen_repos.add(repo.lower())
+                        matched.append((link, repo))
+                if not matched:
+                    for link in cell.select('a[href]'):
+                        repo = github_repo(link['href'])
+                        if repo and repo.lower() not in seen_repos:
+                            seen_repos.add(repo.lower())
+                            matched.append((link, repo))
+                            break
+                for link, repo in matched:
+                    badge = soup.new_tag(
+                        'span',
+                        attrs={
+                            'class': 'project-stars',
+                            'data-stars-url': f'https://img.shields.io/github/stars/{repo}.json',
+                            'title': 'GitHub stars',
+                        },
+                    )
+                    badge.string = '☆ —'
+                    link.insert_after(badge)
+                    link.insert_after(' ')
     for img in soup.select('img'):
         cell = img.find_parent('td')
         table = img.find_parent('table')

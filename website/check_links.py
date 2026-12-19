@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
-from build import ROOT, load_source
+from build import ROOT, load_details, load_source
 
 
 def check(target):
@@ -41,6 +41,15 @@ def main():
             url = tag[attribute]
             if urlparse(url).scheme in ('http', 'https'):
                 targets[url] = targets.get(url, False) or is_image
+    for section_notes in load_details().values():
+        for entry in section_notes.values():
+            html = entry.get('html', '') if isinstance(entry, dict) else str(entry)
+            frag = BeautifulSoup(html, 'html.parser')
+            for element, attribute, is_image in [('a', 'href', False), ('img', 'src', True)]:
+                for tag in frag.select(f'{element}[{attribute}]'):
+                    url = tag[attribute]
+                    if urlparse(url).scheme in ('http', 'https'):
+                        targets[url] = targets.get(url, False) or is_image
     if args.url:
         targets = {url: targets.get(url, False) for url in args.url}
     with ThreadPoolExecutor(max_workers=6) as pool:

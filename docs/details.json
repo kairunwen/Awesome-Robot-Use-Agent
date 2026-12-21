@@ -405,7 +405,8 @@
     "https://arxiv.org/abs/2612.29296": "Zhejiang University binds scientific/robotic control programs to typed six-tuple executable contracts validated across 1.35M simulated arm replays to prevent cross-session capability loss.",
     "https://arxiv.org/abs/2612.28589": "Wuhan University uses human-in-the-loop recursive improvement to widen humanoid soccer skill coverage without relying on 150+ GPU-hour single-skill retraining or motion-capture priors.",
     "https://arxiv.org/abs/2612.28251": "CASIA uses Astra multimodal spatial reasoning and selective code-world synthesis to convert monocular egocentric human videos into verified multi-embodiment robot demonstrations.",
-    "https://arxiv.org/abs/2606.18363": "<p><strong>Dataset:</strong> Guava-Agent-4B training data contains 1,934 simulated trajectories (including 743 recovery trajectories) with observations, tool calls, execution feedback, and injected-error recovery (<a href=\"https://arxiv.org/html/2606.18363v1#A1\">Construction and filtering</a>).</p>"
+    "https://arxiv.org/abs/2606.18363": "<p><strong>Dataset:</strong> Guava-Agent-4B training data contains 1,934 simulated trajectories (including 743 recovery trajectories) with observations, tool calls, execution feedback, and injected-error recovery (<a href=\"https://arxiv.org/html/2606.18363v1#A1\">Construction and filtering</a>).</p>",
+    "https://arxiv.org/abs/2612.23116": "Evaluated on six manipulation tasks requiring mechanical sequencing, alignment, force amplification, and reach extension; completes all six in simulation (446% throughput gain on Ethernet cable unplugging over stock fingers), cuts median peak stress by 91% via FEM feedback, and demonstrates a synthesized gripper mechanism on physical hardware."
   },
   "benchmarks": {
     "https://github.com/cyanseek/RoboShift/blob/v0.2.0/docs/RoboShift.pdf": "Software connects three separate simulations. A scripted policy that relied on software receipts signed off on all 22 test shifts. It completed 17, and only 3 met the evidence requirements at signing.",
@@ -534,7 +535,8 @@
     "https://arxiv.org/abs/2612.25122": "Playground-Exam protocol uses a 6,000-step budget, freezes versioned experience snapshots, and contrasts Zero-Shot, Direct Practice, and DAG Transfer on EmbodiedEvo and RPent.",
     "https://olympicbench.com": "Simulation-only MuJoCo benchmark (<code>v1.3.0</code>) packaged as Harbor tasks with broadcast replay viewer and public Elo/medal leaderboard (13 v1 scored events); does not establish sim-to-real transfer on physical humanoids. Apache-2.0.",
     "https://embodiedos.world/": "Exposes Python, MCP, shell, gRPC, and ROS 2 interfaces without requiring a GPU and lets coding agents author new scenes/blocks in text files; simulation-only benchmark with ongoing community expansion. Apache-2.0.",
-    "https://thinkopenrobots.com/": "MIT-licensed repository with challenge rules and submission tooling; rankings evaluate against a private test split while the live public page currently displays sample standings while submissions are open."
+    "https://thinkopenrobots.com/": "MIT-licensed repository with challenge rules and submission tooling; rankings evaluate against a private test split while the live public page currently displays sample standings while submissions are open.",
+    "https://arxiv.org/abs/2611.06881": "Runs on the Newton physics engine via RoboSimStudio as well as Isaac Lab Arena across two difficulty tiers and 30 seeded instances per level (374 variants), providing clause-by-clause goal scoring, 33 reusable skills, scripted routines, and Graph-as-Policy baselines."
   },
   "projects": {
     "Robodive": {
@@ -567,7 +569,7 @@
     },
     "Berkeley Agentic Robotics Toolkit (BART)": {
       "summary": "Feedback, setup & limits",
-      "html": "<p><strong>Feedback / workflow:</strong> Agents select appropriate toolkit modules, iterate policies against simulated or physical feedback, and report 48/50 (96%) sequential card-stacking trials on a real dual-arm cell.</p><p><strong>Setup:</strong> Maintained by UC Berkeley AUTOLAB; individual modules carry their own simulator and hardware dependencies.</p><p><strong>Limits:</strong> Marked beta and under active construction; module APIs and documentation may change.</p>"
+      "html": "<p><strong>Feedback / workflow:</strong> Agents select among 7 shipped modules (RoboSimStudio, Graph-as-Policy, open-robot-skills, agentic-self-learning, ARISE Harness, Agentic Data Curation, and VABAR), iterate policies against simulated or physical feedback, and report 48/50 (96%) sequential card-stacking trials on a real dual-arm cell.</p><p><strong>Setup:</strong> Maintained by UC Berkeley AUTOLAB; requires Linux, Python 3.11+, and an NVIDIA Turing+ GPU (CUDA 13 driver); individual modules carry their own simulator and hardware dependencies.</p><p><strong>Limits:</strong> Marked beta and under active construction; ongoing modules (GaP1.5, AW-0, RPG, AGCCD) do not yet ship local folders.</p>"
     },
     "PauliBot": {
       "summary": "Feedback, setup & limits",
@@ -800,6 +802,14 @@
     "robotune": {
       "summary": "Feedback, setup & limits",
       "html": "<p><strong>Feedback / workflow:</strong> Agents run tracking trajectories, inspect measured error metrics, propose bounded parameter updates, and roll back regressions—reportedly cutting real-arm figure-8 tracking error from 7.08 mm to 1.92 mm (−73%).</p><p><strong>Setup:</strong> Built for joint-module arms (default Unitree R1-7A + DEX1-1) with MCP server and Python SDK.</p><p><strong>Limits:</strong> Low-level controller tuning tool rather than a task planner; safe joint torque/velocity limits remain the operator's responsibility.</p>"
+    },
+    "ARISE Harness": {
+      "summary": "Feedback, setup & limits",
+      "html": "<p><strong>Feedback / workflow:</strong> Coding agents write vision-only Graph-as-Policy workflows using calibrated RGB-D and proprioception (static checks block privileged simulator access), refine from development debug reports, and require ≥97% success on held-out scenes.</p><p><strong>Setup:</strong> MIT license; requires Linux, an NVIDIA GPU, uv, and Claude Code (or compatible coding agent) plus per-benchmark setup scripts.</p><p><strong>Limits:</strong> Evaluated on simulated manipulation suites; DexMimicGen, Adroit, and RoboCasa tasks live separately in Agentic Data Curation.</p>"
+    },
+    "open-robot-skills": {
+      "summary": "Feedback, setup & limits",
+      "html": "<p><strong>Feedback / workflow:</strong> Each skill bundle packages SKILL.md guidance, canonical scripts, and typed exit_conditions for GaP workflow routing, while closed-loop VLA policies (e.g., pi05-libero, molmoact-libero) live under policies/.</p><p><strong>Setup:</strong> Apache-2.0; clone beside graph-as-policy or set GAP_SKILLS_PATH for automatic discovery without registration flags.</p><p><strong>Limits:</strong> Model-backed perception/planning tool bundles (e.g., cuRobo, SAM 3) require separate environment installs and gated weights where applicable.</p>"
     }
   }
 }

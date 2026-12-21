@@ -916,11 +916,10 @@
     ],
     "date_source": "https://arxiv.org/abs/2607.05369",
     "publication": {
-      "venue": "arXiv",
+      "venue": "CoRL",
       "year": 2026,
       "source": "https://arxiv.org/abs/2607.05369",
-      "verification_note": "Preprint; acceptance not verified",
-      "checked_at": "2026-09-14"
+      "checked_at": "2026-12-21"
     },
     "taxonomy": {
       "execution": "closed-loop",
@@ -27499,6 +27498,97 @@
     },
     "topics": [
       "code-harness"
+    ]
+  },
+  "https://arxiv.org/abs/2612.23116": {
+    "source": "https://arxiv.org/abs/2612.23116",
+    "date": "2026-12-14",
+    "authors": [
+      "Uksang Yoo",
+      "Anton Kourakin",
+      "Alvin Zhu",
+      "Kaiyuan Chen",
+      "Shuangyu Xie",
+      "Cael Magner",
+      "Ken Goldberg"
+    ],
+    "institutions": [
+      {
+        "name": "UC Berkeley",
+        "url": "https://www.berkeley.edu/",
+        "logo": "institutions/ed145e7420a6.ico",
+        "logo_source": "https://brand.berkeley.edu/favicon.ico"
+      }
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.23116"
+    },
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "code-harness",
+      "manipulation",
+      "self-evolution",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2611.06881": {
+    "source": "https://arxiv.org/abs/2611.06881",
+    "date": "2026-11-04",
+    "authors": [
+      "Shuangyu Xie",
+      "Kaiyuan Chen",
+      "Uksang Yoo",
+      "Xinyue Zhu",
+      "Meadow Shen",
+      "Jaimyn Drake",
+      "Eugen Solowjow",
+      "Lionel Gulich",
+      "Alexander Millane",
+      "Rafael Cathomen",
+      "Tuur Stuyck",
+      "Sangeeta Subramanian",
+      "Yichao Pan",
+      "Bruce McGowan",
+      "Michael Benedict",
+      "Linxi Fan",
+      "Yuke Zhu",
+      "Spencer Huang",
+      "Ken Goldberg"
+    ],
+    "institutions": [
+      {
+        "name": "UC Berkeley",
+        "url": "https://www.berkeley.edu/",
+        "logo": "institutions/ed145e7420a6.ico",
+        "logo_source": "https://brand.berkeley.edu/favicon.ico"
+      },
+      {
+        "name": "NVIDIA",
+        "url": "https://www.nvidia.com/",
+        "logo": "institutions/479f42ca565a.ico",
+        "logo_source": "https://www.nvidia.com/favicon.ico"
+      },
+      {
+        "name": "Siemens",
+        "url": "https://www.siemens.com/",
+        "logo": "institutions/1f35120568f6.png"
+      }
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.06881"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "real2sim-world"
     ]
   }
 }

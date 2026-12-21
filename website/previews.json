@@ -1990,5 +1990,9 @@
   "https://yifank.github.io/post-astra-robotics/": {
     "image": "https://yifank.github.io/post-astra-robotics/media/og.png",
     "source": "https://yifank.github.io/post-astra-robotics/"
+  },
+  "https://arxiv.org/abs/2612.23116": {
+    "image": "previews/agccd-overview.jpg",
+    "source": "https://agentic-design.github.io/"
   }
 }

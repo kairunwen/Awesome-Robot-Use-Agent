@@ -163,9 +163,9 @@
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "berkeleyautomation/berkeley-agentic-robotics-toolkit": {
-      "count": 172,
-      "label": "172",
-      "updated_at": "2026-12-21T08:28:26.644237+00:00"
+      "count": 178,
+      "label": "178",
+      "updated_at": "2026-12-21T14:06:57.618091+00:00"
     },
     "bincequ/roboharness": {
       "count": 578,
@@ -1851,6 +1851,26 @@
       "count": 2,
       "label": "2",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "berkeleyautomation/vabar": {
+      "count": 14,
+      "label": "14",
+      "updated_at": "2026-12-21T14:06:57.618091+00:00"
+    },
+    "graph-robots/open-robot-skills": {
+      "count": 94,
+      "label": "94",
+      "updated_at": "2026-12-21T14:06:57.618091+00:00"
+    },
+    "yolandaxzhu/arise-harness": {
+      "count": 1,
+      "label": "1",
+      "updated_at": "2026-12-21T14:06:57.618091+00:00"
+    },
+    "graph-robots/agentic-self-learning": {
+      "count": 13,
+      "label": "13",
+      "updated_at": "2026-12-21T14:06:57.618091+00:00"
     }
   }
 }

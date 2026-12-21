@@ -1986,5 +1986,9 @@
   "https://arxiv.org/abs/2612.25045": {
     "image": "previews/dff4d1235da7c7dc.jpg",
     "source": "https://arxiv.org/pdf/2612.25045"
+  },
+  "https://yifank.github.io/post-astra-robotics/": {
+    "image": "https://yifank.github.io/post-astra-robotics/media/og.png",
+    "source": "https://yifank.github.io/post-astra-robotics/"
   }
 }

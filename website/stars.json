@@ -1,1856 +1,1856 @@
 {
   "source": "GitHub",
-  "updated_at": "2026-12-21T07:07:32.186276+00:00",
+  "updated_at": "2026-12-21T08:28:26.644237+00:00",
   "repos": {
     "619lyz/skydive-in-robotics": {
       "count": 18,
       "label": "18",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "admire-ljb/aerodive": {
       "count": 14,
       "label": "14",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "aetherlabsai/robotagentbench": {
-      "count": 229,
-      "label": "229",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 230,
+      "label": "230",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "aetherlabsai/video2world": {
       "count": 233,
       "label": "233",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "agent-as-policy-2026/agent-as-policy": {
       "count": 70,
       "label": "70",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "agentexams/olympicbench": {
-      "count": 205,
-      "label": "205",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 206,
+      "label": "206",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "agentic-intelligence-lab/cleanrua": {
       "count": 99,
       "label": "99",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "agentic-intelligence-lab/ruaboard": {
       "count": 5,
       "label": "5",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "agentic-real2sim/agentic_real2sim": {
       "count": 106,
       "label": "106",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "agentic-robot/agentic-robot": {
       "count": 67,
       "label": "67",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "agentic-robotics/agentic-robotics": {
       "count": 24,
       "label": "24",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "agenticros/agenticros": {
       "count": 181,
       "label": "181",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ai-nuts/self-shot-code": {
       "count": 8,
       "label": "8",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "aigeeksgroup/code2rsi": {
       "count": 12,
       "label": "12",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "aim-uofa/roboharness-rl": {
       "count": 34,
       "label": "34",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "air-embodied-brain/embodiskill": {
       "count": 35,
       "label": "35",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "air-embodied-brain/zetta-embodiment": {
       "count": 1348,
       "label": "1.3k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "alayalab/agentassemble": {
       "count": 16,
       "label": "16",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "alexa/teach": {
       "count": 146,
       "label": "146",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "alfworld/alfworld": {
       "count": 934,
       "label": "934",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "alibaba-damo-academy/worldolympiad": {
       "count": 71,
       "label": "71",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "allenai/toyblocks": {
       "count": 70,
       "label": "70",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "allenai/vla-evaluation-harness": {
       "count": 691,
       "label": "691",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "amap-cvlab/abot-claw": {
       "count": 215,
       "label": "215",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "anonymous-report-421/eval-of-gpt-6-astra-as-policy": {
       "count": 687,
       "label": "687",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "apple-aiml-research/ml-flint": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "archeone-ai/roboscript": {
       "count": 447,
       "label": "447",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "arise-initiative/simscale": {
       "count": 132,
       "label": "132",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "askforalfred/alfred": {
       "count": 535,
       "label": "535",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "automatika-robotics/embodied-agents": {
       "count": 83,
       "label": "83",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "avalovelace1/brickwright": {
       "count": 71,
       "label": "71",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "behaviortree/behaviortree.cpp": {
       "count": 4344,
       "label": "4.3k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "berkeleyautomation/berkeley-agentic-robotics-toolkit": {
-      "count": 170,
-      "label": "170",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 172,
+      "label": "172",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "bincequ/roboharness": {
       "count": 578,
       "label": "578",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "black-ai-inc/robotune": {
       "count": 11,
       "label": "11",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "bofangjia/loopengine": {
       "count": 13,
       "label": "13",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "boss-server-ops/liverua": {
       "count": 17,
       "label": "17",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "boxjod/loopros_client": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "bwr-hhh/atomharness": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "by-crux/thinking-faster": {
-      "count": 1,
-      "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 2,
+      "label": "2",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "capgym/cap-x": {
       "count": 981,
       "label": "981",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "cerulion-inc/cerulion": {
-      "count": 147,
-      "label": "147",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 148,
+      "label": "148",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "chonghanqin/awesome-agentic-robots": {
       "count": 249,
       "label": "249",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "chungmin99/pyroki": {
       "count": 1834,
       "label": "1.8k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "cognitiveaisystems/capabilitybench": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "concept-graphs/concept-graphs": {
-      "count": 1006,
+      "count": 1007,
       "label": "1k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "cxcscmu/agentrobocritic": {
       "count": 9,
       "label": "9",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "cyanseek/roboshift": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "cybopal/paulibot": {
-      "count": 191,
-      "label": "191",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 196,
+      "label": "196",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "czg1225/pear-go": {
-      "count": 71,
-      "label": "71",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 72,
+      "label": "72",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "dagroup-pku/pyrua-lean": {
       "count": 568,
       "label": "568",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "daisy-zhang/coenv": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "darwin-agent/harnesspai": {
       "count": 56,
       "label": "56",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "dataarctech/bayesian-rua": {
-      "count": 8,
-      "label": "8",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 9,
+      "label": "9",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "declare-lab/roboquest": {
       "count": 14,
       "label": "14",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "delin1001/roboace": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "dexmal/auto-insert": {
       "count": 22,
       "label": "22",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "dfki-ni/mobipick_labs": {
       "count": 8,
       "label": "8",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "dimensionalos/dimos": {
       "count": 4878,
       "label": "4.9k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "dravenalg/embo-harness": {
       "count": 91,
       "label": "91",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "dreamkeeperhu/pass-critic": {
       "count": 2,
       "label": "2",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "dzj441/libero-agent": {
       "count": 6,
       "label": "6",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "echo-nn/priora": {
       "count": 5,
       "label": "5",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "edem-ai/agentchord": {
       "count": 71,
       "label": "71",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "einsia/embodiedevo": {
       "count": 105,
       "label": "105",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "einsia/robouniverse-10k": {
       "count": 158,
       "label": "158",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "eit-hai/thea": {
       "count": 155,
       "label": "155",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "elvin-yk/roborookie": {
       "count": 16,
       "label": "16",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "embodied-agent-arena/embodied-agent-arena": {
       "count": 122,
       "label": "122",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "embodied-agent-interface/embodied-agent-interface": {
       "count": 307,
       "label": "307",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "embodiedbench/embodiedbench": {
       "count": 370,
       "label": "370",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "embodiedswe/embodiedswe": {
       "count": 206,
       "label": "206",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "embodion/bennufork": {
       "count": 5,
       "label": "5",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "emerge-policy/emerge-harness": {
       "count": 8,
       "label": "8",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "emerge-policy/emerge-icl": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "enkerewpo/embodiedosworld": {
       "count": 10,
       "label": "10",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "esi-bench/esi-bench": {
       "count": 145,
       "label": "145",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "eureka-research/eureka": {
       "count": 3222,
       "label": "3.2k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "eust-w/open-robotics-plugin": {
       "count": 334,
       "label": "334",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "evolvinglmms-lab/the-harness": {
       "count": 237,
       "label": "237",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "execworld/execworld": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "fabiohuebel/bt-agent": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "facebookresearch/partnr-planner": {
       "count": 420,
       "label": "420",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "facebookresearch/sam3": {
-      "count": 12591,
+      "count": 12592,
       "label": "12.6k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "fangyzzz/find": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "fast-rua/making-rua-fast": {
       "count": 42,
       "label": "42",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "fast-rua/ora": {
-      "count": 344,
-      "label": "344",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 346,
+      "label": "346",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "fastharness/fast-harness": {
       "count": 11,
       "label": "11",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "fbddcz/embodied-jev": {
       "count": 346,
       "label": "346",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ffanyt/mibot-rua-preview": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "forall-labs/opencap": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "freddefokue/vase-test": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "freepolaris/skydive4real": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "fudancvl/roboescape": {
       "count": 33,
       "label": "33",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "fvl-repo/touchmem": {
       "count": 3,
       "label": "3",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "gamma-robot/activemoma": {
-      "count": 99,
-      "label": "99",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 100,
+      "label": "100",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "garfield-kh/tinyastral": {
       "count": 22,
       "label": "22",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ghadinehme/robobuilder": {
       "count": 17,
       "label": "17",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "google-deepmind/mujoco_warp": {
-      "count": 1725,
+      "count": 1726,
       "label": "1.7k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "google-deepmind/robotics-antigravity-plugin": {
       "count": 598,
       "label": "598",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "google-research/google-research": {
-      "count": 39848,
+      "count": 39849,
       "label": "39.8k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "google-research/harness2": {
-      "count": 31233,
-      "label": "31.2k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 31314,
+      "label": "31.3k",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "google-research/x-as-policies": {
-      "count": 137,
-      "label": "137",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 138,
+      "label": "138",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "graph-robots/graph-as-policy": {
       "count": 253,
       "label": "253",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "graspnet/anygrasp_sdk": {
       "count": 1080,
       "label": "1.1k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "gym-anything/robotics": {
       "count": 56,
       "label": "56",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hanzhi306/embodiedskill-bench": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "haosulab/mplib": {
       "count": 279,
       "label": "279",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "harbara-ai/manipisa": {
       "count": 3,
       "label": "3",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hdacnw/guava-release": {
       "count": 65,
       "label": "65",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hebbian-robotics/rua": {
-      "count": 185,
-      "label": "185",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 186,
+      "label": "186",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hesd10/trajectory-diagnosis": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hexafuture/embodiedlab": {
       "count": 77,
       "label": "77",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hexafuture/hexashell": {
       "count": 488,
       "label": "488",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hexafuture/skyrua": {
-      "count": 30,
-      "label": "30",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 32,
+      "label": "32",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hjyao00/awesome-agentic-mllms": {
       "count": 221,
       "label": "221",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hku-sail/pi-rua": {
       "count": 12,
       "label": "12",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hku-sail/real2sim_gpt6_astra": {
       "count": 93,
       "label": "93",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "horizonrobotics/embodiedgen": {
       "count": 745,
       "label": "745",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hu-xiao-max/dexgpt": {
       "count": 36,
       "label": "36",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "huangwl18/rekep": {
       "count": 1001,
       "label": "1k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "huangwl18/voxposer": {
       "count": 841,
       "label": "841",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "huggingface/lerobot": {
-      "count": 29607,
+      "count": 29610,
       "label": "29.6k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "huiyang0613/cadre": {
       "count": 3,
       "label": "3",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "humanoidintelligence/hitool": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "hy-liyihan/agentic_rsr": {
       "count": 26,
       "label": "26",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ianhequn/agent-home-robot-hub": {
       "count": 199,
       "label": "199",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "iclworld/iclworld": {
       "count": 17,
       "label": "17",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "idea-research/grounded-sam-2": {
       "count": 3835,
       "label": "3.8k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "infrec-cardinal/rea": {
       "count": 10,
       "label": "10",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "inspatio/inspatio-r2s2r": {
       "count": 351,
       "label": "351",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "insync-robotics/insync": {
       "count": 127,
       "label": "127",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "internrobotics/real": {
       "count": 64,
       "label": "64",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ipplab/robodojo-mirror": {
       "count": 13,
       "label": "13",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "irmvlab/tgl": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "irvlutd/llm_libero": {
       "count": 12,
       "label": "12",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "jackbjed/embodied-astra-robomme": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "jackie-li-0228/glancer": {
       "count": 5,
       "label": "5",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "jairotorregrosa/spinecord": {
       "count": 3,
       "label": "3",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "jasoon-chen/agentmimic": {
       "count": 37,
       "label": "37",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "jd-opensource/anydive": {
-      "count": 679,
-      "label": "679",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 685,
+      "label": "685",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "jia-lab-research/carryon": {
       "count": 9,
       "label": "9",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "jiajindou/superservo": {
       "count": 15,
       "label": "15",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "jianglongye/dexterous-astra": {
       "count": 123,
       "label": "123",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "junhoo-lee/acro": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "kaiknower/roboevo2": {
       "count": 22,
       "label": "22",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "kaname-madoka18/mobilerua": {
       "count": 60,
       "label": "60",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ke7/helix": {
       "count": 42,
       "label": "42",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "kevinxu02/aha-3d": {
-      "count": 693,
-      "label": "693",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 699,
+      "label": "699",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "keviny2007/nearmiss": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "kevinzakka/mink": {
       "count": 1649,
       "label": "1.6k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "kevinzakka/mjbatch": {
       "count": 614,
       "label": "614",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "kyunnilee/apro": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lamda-effml/specrua": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lbaa2022/llmtaskplanning": {
       "count": 94,
       "label": "94",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lcixs/bwm-forge": {
       "count": 843,
       "label": "843",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "leejy2006/plumb": {
       "count": 379,
       "label": "379",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "leesangoh/rethinking-active-perception-code": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "leilegelei1/nav-rua": {
-      "count": 7,
-      "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 8,
+      "label": "8",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lianegalanti/pigey": {
       "count": 83,
       "label": "83",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "libero-pro-team/libero-pro2.0": {
       "count": 33,
       "label": "33",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lifelong-robot-learning/libero": {
-      "count": 2635,
+      "count": 2636,
       "label": "2.6k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lilrodriguez/opd4phyagent": {
       "count": 2,
       "label": "2",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lingwupro/interactvla": {
       "count": 10,
       "label": "10",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "linqi-han/forcelab": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "littleor/turborua": {
       "count": 35,
       "label": "35",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "liuli350/agentrel3d": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lmsdss/skeptic": {
       "count": 9,
       "label": "9",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lose4578/auriga": {
       "count": 52,
       "label": "52",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lpigeon/ros-skill": {
       "count": 27,
       "label": "27",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "luban-agents/luban": {
       "count": 109,
       "label": "109",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lyhkk/codeactionbench": {
       "count": 6,
       "label": "6",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lykycy123/robojev": {
       "count": 64,
       "label": "64",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lzr-s/flying-agent": {
       "count": 5,
       "label": "5",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "lzy-1021/roboharness": {
       "count": 24,
       "label": "24",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "madeagents/venomagent": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "mandizhao/robot-collab": {
       "count": 267,
       "label": "267",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "manyuan97/spar": {
-      "count": 226,
-      "label": "226",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 227,
+      "label": "227",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "matraix-ai/personarobotbench-release": {
       "count": 2,
       "label": "2",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "mikamikasuki/streamingrua": {
       "count": 26,
       "label": "26",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "mikamikasuki/the-peak-attracts-hypocritical-allegiance-while-dusk-witnesses-devout-believers": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "mind2act/mind2act_world": {
       "count": 61,
       "label": "61",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "mirros-lab/embodiverse": {
-      "count": 439,
-      "label": "439",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 442,
+      "label": "442",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "mit-han-lab/pear": {
-      "count": 1450,
-      "label": "1.4k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 1454,
+      "label": "1.5k",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "mll-lab-nu/embodied-first-exam": {
       "count": 378,
       "label": "378",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "mll-lab-nu/embodied-olympics": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "mll-lab-nu/roboarc": {
       "count": 6,
       "label": "6",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "molinx-ai/neso": {
-      "count": 164,
-      "label": "164",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 167,
+      "label": "167",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "motor-mind/motormind-code": {
       "count": 113,
       "label": "113",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "moveit/moveit2": {
       "count": 2169,
       "label": "2.2k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nasa-jpl/rosa": {
       "count": 1711,
       "label": "1.7k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nature21/rapid": {
       "count": 11,
       "label": "11",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nikesong/desk-harness": {
-      "count": 71,
-      "label": "71",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 72,
+      "label": "72",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "no-518/tactile-eta": {
       "count": 32,
       "label": "32",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ntumars/contact-harness": {
       "count": 40,
       "label": "40",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvidia-isaac/video_to_data": {
-      "count": 1337,
+      "count": 1339,
       "label": "1.3k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvidia/skills": {
       "count": 4566,
       "label": "4.6k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/aha": {
       "count": 79,
       "label": "79",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/aspire": {
       "count": 1151,
       "label": "1.2k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/bundlesdf": {
       "count": 1439,
       "label": "1.4k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/contact_graspnet": {
       "count": 560,
       "label": "560",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/curobo": {
-      "count": 2100,
+      "count": 2099,
       "label": "2.1k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/enpire": {
       "count": 401,
       "label": "401",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/foundationpose": {
       "count": 3759,
       "label": "3.8k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/progprompt-vh": {
       "count": 157,
       "label": "157",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/sage": {
-      "count": 461,
-      "label": "461",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 462,
+      "label": "462",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/simfoundry": {
       "count": 565,
       "label": "565",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/spatialclaw": {
-      "count": 506,
-      "label": "506",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 507,
+      "label": "507",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "nvlabs/usdcraft": {
       "count": 364,
       "label": "364",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "omnilink-tech/omnisim": {
       "count": 200,
       "label": "200",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "open-rua/uni-robot-agent": {
-      "count": 749,
-      "label": "749",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 751,
+      "label": "751",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "opendcai/robodive": {
-      "count": 166,
-      "label": "166",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 167,
+      "label": "167",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "opengvlab/rsi-nav": {
       "count": 51,
       "label": "51",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "openmoss/openeta": {
       "count": 243,
       "label": "243",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "openmoss/vlabench": {
       "count": 482,
       "label": "482",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "openrobokit/robokit": {
-      "count": 500,
-      "label": "500",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 499,
+      "label": "499",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "opensensenova/sensenova-roborsi": {
-      "count": 1482,
+      "count": 1483,
       "label": "1.5k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "openvla/openvla": {
       "count": 7431,
       "label": "7.4k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "orangerangeangenge/demo2skill": {
       "count": 65,
       "label": "65",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "orillusion/embodied-skill-rsi": {
       "count": 2,
       "label": "2",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "phy17/robosky": {
       "count": 53,
       "label": "53",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "phyagentos/phyagentos-core": {
-      "count": 3213,
+      "count": 3215,
       "label": "3.2k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "physhow/physhow": {
       "count": 15,
       "label": "15",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "physical-intelligence/openpi": {
-      "count": 15061,
+      "count": 15063,
       "label": "15.1k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "physical-superintelligence-lab/simple": {
       "count": 392,
       "label": "392",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "physicalrsi/cohere": {
       "count": 2,
       "label": "2",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "physicalworldagent/awesome-physicalworldagent": {
       "count": 6,
       "label": "6",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "physrsi-eval/physrsi-eval-code": {
       "count": 3,
       "label": "3",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "pink-kinematics/pink": {
       "count": 889,
       "label": "889",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "pku-value-lab/cogrow": {
       "count": 19,
       "label": "19",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "pku-value-lab/embodiedclbench": {
       "count": 21,
       "label": "21",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "playful-rats/rats": {
       "count": 153,
       "label": "153",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "polyadic-research/roboharness0": {
       "count": 6,
       "label": "6",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "pranalabs/3dscenebench": {
       "count": 48,
       "label": "48",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "pujiayue/homesafe-bench": {
       "count": 10,
       "label": "10",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "purseclab/roboabstention": {
       "count": 2,
       "label": "2",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "qiuboxiang/robocerebra": {
       "count": 80,
       "label": "80",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "qiuqiucave/humanoid-use-agent": {
       "count": 36,
       "label": "36",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "quan-meng/simnetpp": {
       "count": 85,
       "label": "85",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "real-stanford/reflect": {
       "count": 117,
       "label": "117",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "real-to-sim-to-real/rialtopolicylearning": {
       "count": 228,
       "label": "228",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "real2gym/r2g_agent": {
       "count": 6,
       "label": "6",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "real2gym/real2gym": {
       "count": 47,
       "label": "47",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "real2simhub/real2simlab": {
       "count": 53,
       "label": "53",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "real2worlds2real/real2worlds2real": {
-      "count": 373,
-      "label": "373",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 374,
+      "label": "374",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "reflective-test-time-planning/reflective-test-time-planning": {
       "count": 35,
       "label": "35",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "rle-bench/rle-bench": {
       "count": 81,
       "label": "81",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "rlinf/apxinf-robo": {
       "count": 356,
       "label": "356",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "rlinf/rlark": {
       "count": 254,
       "label": "254",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "rlinf/rlinf": {
       "count": 5832,
       "label": "5.8k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "rlinf/rpent": {
       "count": 1966,
       "label": "2k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "rlinf/ruabench": {
-      "count": 89,
-      "label": "89",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 93,
+      "label": "93",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "rlinf/ruainfer": {
       "count": 27,
       "label": "27",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "roban-ai/levels-of-embodied-intelligence": {
       "count": 18,
       "label": "18",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robbinw/demofoundry": {
       "count": 20,
       "label": "20",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robbyant-research/agentic-snowball": {
       "count": 6,
       "label": "6",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robert-gyj/ctrl-world": {
-      "count": 596,
-      "label": "596",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 597,
+      "label": "597",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robiemusketeer/faea-sim": {
       "count": 20,
       "label": "20",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robo-harness/k1": {
       "count": 32,
       "label": "32",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robo-harness/knowinagent-for-robodojo": {
       "count": 14,
       "label": "14",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robo-harness/racap": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "roboagentlab/roboagentlab": {
       "count": 23,
       "label": "23",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "roboarchitect-ai/roboarchitect": {
       "count": 15,
       "label": "15",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robocasa/robocasa": {
       "count": 1924,
       "label": "1.9k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "roboclaw-robotics/roboclaw": {
       "count": 175,
       "label": "175",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robocolosseum/robocolosseum-client": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robocolosseum/robocolosseum-policy-server": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robocurve/inspect-robots": {
       "count": 808,
       "label": "808",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robocurve/stationerybench": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robodk/robodk-agent-skills": {
       "count": 19,
       "label": "19",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robodojo-benchmark/robodojo": {
       "count": 1026,
       "label": "1k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robodyna/robodyna": {
       "count": 8,
       "label": "8",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robofoundry2026/robofoundry": {
       "count": 48,
       "label": "48",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robojongit/thinkopenrobots": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robolive-latent2target/robolive": {
       "count": 18,
       "label": "18",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robolivemem/robolivemem": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "roboparty/skydive-rua": {
-      "count": 23,
-      "label": "23",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 24,
+      "label": "24",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robopro-bench/robopro": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "roboquiz/roboquiz": {
       "count": 476,
       "label": "476",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robosimready/code": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robosimstudio/robosimstudio": {
-      "count": 770,
-      "label": "770",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 771,
+      "label": "771",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robot-agent-exploration/rax": {
       "count": 467,
       "label": "467",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robot-hint/hint": {
       "count": 26,
       "label": "26",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robota-ai/robota": {
-      "count": 202,
-      "label": "202",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 205,
+      "label": "205",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robotecai/rai": {
       "count": 643,
       "label": "643",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "roboterax/fast-rua": {
-      "count": 904,
-      "label": "904",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 908,
+      "label": "908",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robotmcp/ros-mcp-server": {
       "count": 1602,
       "label": "1.6k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robotuse-team/robotuse": {
       "count": 9,
       "label": "9",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robotworldai/robotworld": {
       "count": 60,
       "label": "60",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "robovalue-benchmark/robovalue": {
-      "count": 19,
-      "label": "19",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 20,
+      "label": "20",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "roboverify/roboverify": {
       "count": 17,
       "label": "17",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ros-controls/ros2_control": {
       "count": 1096,
       "label": "1.1k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ros-navigation/navigation2": {
       "count": 5242,
       "label": "5.2k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "rsi-humanoid-soccer/rsi_humanoid_soccer": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ruckbreasoning/roboharn-evo": {
       "count": 31,
       "label": "31",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "rxjfighting/roam-bench": {
       "count": 23,
       "label": "23",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "sage-physicalai/cortex": {
       "count": 91,
       "label": "91",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "sarapieri/plami": {
       "count": 11,
       "label": "11",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "seohongpark/ocbench": {
       "count": 148,
       "label": "148",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "sgtvincent/emos": {
       "count": 81,
       "label": "81",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "shengqianchen/skydive-humanoid": {
       "count": 42,
       "label": "42",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "shinasshaji/llm-robot-cognition": {
       "count": 2,
       "label": "2",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "showlab/awesome-multimodal-embodied-agent": {
       "count": 273,
       "label": "273",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "showlab/forceharness": {
       "count": 69,
       "label": "69",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "showlab/mrbench": {
       "count": 5,
       "label": "5",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "showlab/ruibench": {
       "count": 23,
       "label": "23",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "showlab/show-harness": {
       "count": 686,
       "label": "686",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "sii-esilab/rac-nav": {
-      "count": 9,
-      "label": "9",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 10,
+      "label": "10",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "sjtu-deepvisionlab/roboinf": {
       "count": 32,
       "label": "32",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "spencerjlsun/ego2robot-sim": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "stacx-lab/kinex": {
       "count": 52,
       "label": "52",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "stanfordvl/behavior-1k": {
       "count": 1833,
       "label": "1.8k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "starvla/starroboeval": {
       "count": 5,
       "label": "5",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "stevenkkxs/sera": {
       "count": 6,
       "label": "6",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "strands-labs/robots": {
       "count": 234,
       "label": "234",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "supersglzc/harbor-rl": {
       "count": 28,
       "label": "28",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "swirl-uk/bigym2": {
       "count": 101,
       "label": "101",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "synsis/streamrua": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "taozhang1004/despite": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "tapeo-ai/robot-daily-exam": {
       "count": 10,
       "label": "10",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "tencent-hunyuan/hy-embodied": {
       "count": 882,
       "label": "882",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "tencent-hunyuan/hy-embodied-apexio-1.0": {
       "count": 35,
       "label": "35",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "tensortron/robot-use": {
       "count": 3,
       "label": "3",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "terminalworld/openrua": {
-      "count": 170,
-      "label": "170",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 171,
+      "label": "171",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "tomsilver/robocode": {
       "count": 35,
       "label": "35",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "trustairlab/lbj-bench": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "tulirous/arc-agi-3d": {
-      "count": 9,
-      "label": "9",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 10,
+      "label": "10",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "umass-embodied-agi/robowits": {
       "count": 11,
       "label": "11",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "ut-amrl/codebotler": {
       "count": 26,
       "label": "26",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "vegetabledogzy/robo-panda": {
       "count": 17,
       "label": "17",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "velythyl/percepttwin": {
       "count": 5,
       "label": "5",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "vicfei/roboharness": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "vt-collab/agentic-tutorial": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "waltstephen/captain": {
       "count": 176,
       "label": "176",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "waltstephen/captain-harness": {
       "count": 16,
       "label": "16",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "weichenfan/leap": {
       "count": 50,
       "label": "50",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "winniechen2002/embodied-playground": {
       "count": 14,
       "label": "14",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "worv-ai/cook-e": {
       "count": 21,
       "label": "21",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "wrioste/arise": {
       "count": 2,
       "label": "2",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "wrong-nebula/forma": {
-      "count": 34465,
-      "label": "34.5k",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 34551,
+      "label": "34.6k",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "wuaodi/spacemind": {
       "count": 22,
       "label": "22",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "wzdthu/nativerua": {
-      "count": 9,
-      "label": "9",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "count": 10,
+      "label": "10",
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "x-square-robot/xr-harness": {
       "count": 68,
       "label": "68",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "xiao-yang25/robot-harness": {
       "count": 63,
       "label": "63",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "xinxinliu-ai/agenticroborl": {
       "count": 89,
       "label": "89",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "xiyuanyang45/flashrobo": {
       "count": 108,
       "label": "108",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "xlang-ai/robowild": {
       "count": 136,
       "label": "136",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "xuyicheng-zju/reweave": {
       "count": 10,
       "label": "10",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "xuyicheng-zju/tarsphere": {
       "count": 37,
       "label": "37",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "xyangzhou/worldleague": {
       "count": 27,
       "label": "27",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "yangning-k/loopvln_code": {
       "count": 4,
       "label": "4",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "yidayang/embodify": {
       "count": 5,
       "label": "5",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "yifank/encore": {
       "count": 7,
       "label": "7",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "yifei632/harnessnav-0": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "yolandaxzhu/agentic-data-curation": {
       "count": 73,
       "label": "73",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "younghyopark/mjfit": {
       "count": 218,
       "label": "218",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "youpengwen/orchestra": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zainzh/reset": {
       "count": 49,
       "label": "49",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zcychar/harness4d": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zefanw/justrua": {
       "count": 27,
       "label": "27",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zerith-zlab/esi": {
       "count": 11,
       "label": "11",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zeyangguan/seek-agentic-robot-manipulation": {
       "count": 11,
       "label": "11",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zgca-hmi-lab/multinav": {
       "count": 3,
       "label": "3",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zhihongcui/reins": {
       "count": 0,
       "label": "0",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zhuoyangliu2005/agentic-wam": {
       "count": 215,
       "label": "215",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zju3dv/supernav": {
       "count": 322,
       "label": "322",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zju4embodiedai/embodiedskills": {
       "count": 247,
       "label": "247",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zqc3117/spotter": {
       "count": 256,
       "label": "256",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zst1406217/vr-robo": {
       "count": 203,
       "label": "203",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "zyt-aim/worldwalker": {
       "count": 2,
       "label": "2",
-      "updated_at": "2026-12-21T07:07:32.186276+00:00"
+      "updated_at": "2026-12-21T08:28:26.644237+00:00"
     }
   }
 }

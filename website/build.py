@@ -13,6 +13,51 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE / 'dist'
 REPO = 'https://github.com/kairunwen/Awesome-Robot-Use-Agent'
 
+TAXONOMY_AXES = [
+    ('execution', 'Execution', [
+        ('build-time', 'Build-Time'),
+        ('open-loop', 'Open-Loop'),
+        ('closed-loop', 'Closed-Loop'),
+        ('governed', 'Governed'),
+    ]),
+    ('evolution', 'Evolution', [
+        ('static', 'Static'),
+        ('adapted', 'Adapted'),
+        ('self-evolving', 'Self-Evolving'),
+    ]),
+    ('interface', 'Interface', [
+        ('code-apis', 'Code & APIs'),
+        ('callable-policies', 'Callable Policies'),
+        ('direct-commands', 'Direct Commands'),
+        ('hybrid', 'Hybrid'),
+    ]),
+]
+
+TOPIC_LABELS = [
+    ('manipulation', 'Manipulation'),
+    ('navigation', 'Navigation'),
+    ('humanoid-dexterous', 'Humanoid & Dexterous'),
+    ('cua-streaming', 'CUA & Streaming'),
+    ('code-harness', 'Code & Harness'),
+    ('self-evolution', 'Self-Evolution'),
+    ('real2sim-world', 'Real2Sim & World'),
+    ('safety-verification', 'Safety & Verification'),
+    ('real-robot', 'Real Robot'),
+    ('vla-steering', 'VLA Steering'),
+]
+TAXONOMY_LABEL_MAP = {
+    axis: dict(values) for axis, _, values in TAXONOMY_AXES
+}
+TOPIC_LABEL_MAP = dict(TOPIC_LABELS)
+
+NON_CODE_GITHUB_LABELS = {
+    'paper', 'data', 'dataset', 'datasets', 'training data', 'scene assets',
+    'results data', 'models', 'model', 'license', 'licensing', 'docs',
+    'documentation', 'leaderboard', 'rules', 'evaluation', 'installation',
+    'architecture', 'postmortem', 'hardware test log', 'protocol', 'demos',
+    'results', 'backends and setup', 'report', 'benchmarks',
+}
+
 
 def github_repo(url):
     """Return canonical 'owner/repo' from a GitHub or Shields star URL, or None."""
@@ -37,15 +82,17 @@ def github_repo(url):
 def slug(text):
     return re.sub(r'[^\w\- ]', '', text.lower()).replace(' ', '-')
 
+
 def load_details():
     """Load externalized per-entry details notes keyed by section namespace."""
     path = ROOT / 'docs' / 'details.json'
     if not path.is_file():
-        return {'papers': {}, 'benchmarks': {}, 'datasets': {}}
+        return {'papers': {}, 'benchmarks': {}, 'projects': {}, 'datasets': {}}
     data = json.loads(path.read_text(encoding='utf-8'))
     return {
         'papers': data.get('papers', {}),
         'benchmarks': data.get('benchmarks', {}),
+        'projects': data.get('projects', {}),
         'datasets': data.get('datasets', {}),
     }
 
@@ -79,6 +126,31 @@ def _hydrate_details_note(soup, cell, entry_val, default_summary):
     for child in list(fragment.contents):
         det.append(child.extract())
     cell.append(det)
+
+
+def _is_code_link(anchor):
+    href = anchor.get('href', '')
+    if not href.startswith('https://github.com/') or not github_repo(href):
+        return False
+    label = anchor.get_text(' ', strip=True).lower()
+    if not label:
+        return False
+    if label in NON_CODE_GITHUB_LABELS:
+        return False
+    if re.search(r'\b(code|sdk|repo(?:sitory)?|framework|environment|library|plugin|skills?|server|client|harness|agent|source|enpire|aspire)\b', label, re.I):
+        return True
+    # Standalone project rows in Open Source link directly to repos with descriptive titles
+    return bool(anchor.find_parent('details', class_='project-group'))
+
+
+def _is_data_link(anchor):
+    href = anchor.get('href', '')
+    label = anchor.get_text(' ', strip=True)
+    if re.search(r'\b(data|datasets?|training data|scene assets|results data)\b', label, re.I):
+        return True
+    if href.startswith('https://huggingface.co/datasets/') and not re.search(r'\.pdf(?:[?#]|$)', href, re.I):
+        return True
+    return False
 
 
 def read_readme(source, details=None):
@@ -203,6 +275,17 @@ def read_readme(source, details=None):
                 strong = cells[1].find('strong')
                 name = strong.get_text(' ', strip=True) if strong else cells[1].get_text(' ', strip=True)
                 _hydrate_details_note(soup, cells[2], details_map.get('datasets', {}).get(name), 'Dataset details')
+        elif table.find_parent('details', class_='project-group') and headers and headers[0] == 'Resource':
+            project_notes = details_map.get('projects', {})
+            target_col = 2 if len(headers) >= 4 else 1
+            for row in table.select('tbody tr'):
+                cells = row.find_all('td', recursive=False)
+                if len(cells) <= target_col:
+                    continue
+                strong = cells[0].find('strong')
+                name = strong.get_text(' ', strip=True) if strong else cells[0].get_text(' ', strip=True)
+                if name in project_notes:
+                    _hydrate_details_note(soup, cells[target_col], project_notes[name], 'Feedback, setup & limits')
     for table in soup.select('table.layout-paper, table.layout-benchmark'):
         paper = 'layout-paper' in table.get('class', [])
         social = 'layout-social' in table.get('class', [])
@@ -253,8 +336,8 @@ def read_readme(source, details=None):
 
 def load_source():
     """Load root README.md with split sections (Social Demos) re-inlined for the website."""
-    readme = (ROOT / 'README.md').read_text()
-    demos_doc = (ROOT / 'docs' / 'social-demos.md').read_text()
+    readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+    demos_doc = (ROOT / 'docs' / 'social-demos.md').read_text(encoding='utf-8')
     _, sep, body = demos_doc.partition('<!-- social-demos:body -->\n')
     assert sep, 'Missing <!-- social-demos:body --> marker in docs/social-demos.md'
     body = body.rstrip('\n')
@@ -272,11 +355,90 @@ def load_source():
     return combined.replace('docs/social-demos.md#', '#')
 
 
+TAXONOMY_CARD_DATA = [
+    (
+        '1', 'execution', 'Execution', 'How does the agent act?', '+ Proactive · always-on stream',
+        [
+            ('build-time', 'Build-Time', 'Offline synthesis; agent exits at deploy', 'Eureka, DrEureka, Text2Reward, RoboCat, RESET, COAP, BennuFork'),
+            ('open-loop', 'Open-Loop', 'One-shot online plan; no outcome loop', 'VoxPoser, LLM+P, SayPlan, LM-Nav, OK-Robot, Instruct2Act'),
+            ('closed-loop', 'Closed-Loop', 'Obs & receipts redirect next call', 'SayCan, Inner Monologue, PaLM-E, NavGPT, Hi Robot, TidyBot, PEAR'),
+            ('governed', 'Governed', 'Explicit gate blocks, halts, or recovers', 'ReKep, AutoRT, REFLECT, KnowNo, LEASH, SpecMotion, Robo-COP'),
+        ],
+    ),
+    (
+        '2', 'evolution', 'Evolution', 'How does it improve across trials?', 'Update loop · Sim/Twin vs. Real',
+        [
+            ('static', 'Static', 'Frozen across trials; state resets clean', 'SayCan, CaP, VoxPoser, LM-Nav, Auriga, OpenRUA'),
+            ('adapted', 'Adapted', 'Fixed SFT/RL, memory, or human edits', 'PaLM-E, Hi Robot, PEAR, Gemini Robotics 1.5, EvoLife'),
+            ('self-evolving', 'Self-Evolving', 'Autonomous edits + regression gate', 'Eureka, DrEureka, GenSim, RESET, SHAPER, Robo-COP'),
+        ],
+    ),
+    (
+        '3', 'interface', 'Interface', 'How does it drive the robot?', 'Action boundary · APIs, skills & poses',
+        [
+            ('code-apis', 'Code & APIs', 'Tool calls, TAMP APIs, Python scripts', 'Code as Policies, ProgPrompt, VoxPoser, RESET, CaPtain, Auriga'),
+            ('callable-policies', 'Callable Policies', 'Routes, conditions, or trains VLA skills', 'SayCan, Hi Robot, PaLM-E, LM-Nav, RoboHarness, RoboClaw'),
+            ('direct-commands', 'Direct Commands', 'Inspectable poses, waypoints, force', 'PEAR, MOKA, PIVOT, RoboPoint, SPAR, SpecMotion, ForceHarness'),
+            ('hybrid', 'Hybrid', 'First-class fusion of code/ctrl + VLAs', 'Gemini Robotics 1.5, RoboOS, Physical Agency, RoboEvo², Zetta'),
+        ],
+    ),
+]
+
+
+def _build_taxonomy_matrix(counts):
+    cards = []
+    for num, axis, title, question, note, items in TAXONOMY_CARD_DATA:
+        note_html = f'<span class="tax-axis-note">{escape(note)}</span>' if note else ''
+        rows = []
+        for val, label, desc, examples in items:
+            n = counts.get((axis, val), 0)
+            rows.append(
+                f'<button type="button" class="tax-row" data-tax-axis="{axis}" data-tax-value="{val}" '
+                f'title="Filter Papers by {escape(title)}: {escape(label)}">'
+                f'<span class="tax-row-head"><strong>{escape(label)}</strong><span class="tax-row-count">{n}</span></span>'
+                f'<span class="tax-row-desc">{escape(desc)}</span>'
+                f'<span class="tax-row-ex">{escape(examples)}</span>'
+                f'</button>'
+            )
+        cards.append(
+            f'<div class="tax-card">'
+            f'<header class="tax-card-head"><span class="tax-axis-num">{num}</span><div><h3>{escape(title)}</h3><p>{escape(question)}</p>{note_html}</div></header>'
+            f'<div class="tax-rows">{"".join(rows)}</div>'
+            f'</div>'
+        )
+    return (
+        f'<div class="tax-grid">{"".join(cards)}</div>'
+        '<div class="tax-footer">'
+        '<p><strong>Scope boundary — Standalone policies:</strong> RT-2, ACT, OpenVLA, π<sub>0.5</sub>, and RoboTTT fall outside RUA scope without an inspectable task-level invocation boundary.</p>'
+        '<a href="assets/previews/rua-taxonomy.png">Open figure PNG ↗</a>'
+        '</div>'
+    )
+
+
+def _build_facet_drawer(scope, include_taxonomy=False):
+    rows = []
+    if include_taxonomy:
+        for axis, axis_label, values in TAXONOMY_AXES:
+            chips = ''.join(
+                f'<button type="button" class="facet-chip" data-facet-scope="{scope}" data-facet-axis="{axis}" data-facet-value="{val}" aria-pressed="false">'
+                f'{escape(label)} <span class="facet-chip-count">0</span></button>'
+                for val, label in values
+            )
+            rows.append(f'<div class="facet-row"><span class="facet-label">{escape(axis_label)}</span><div class="facet-chips" role="group" aria-label="{escape(axis_label)}">{chips}</div></div>')
+    topic_chips = ''.join(
+        f'<button type="button" class="facet-chip" data-facet-scope="{scope}" data-facet-axis="topics" data-facet-value="{val}" aria-pressed="false">'
+        f'{escape(label)} <span class="facet-chip-count">0</span></button>'
+        for val, label in TOPIC_LABELS
+    )
+    rows.append(f'<div class="facet-row"><span class="facet-label">Topics</span><div class="facet-chips" role="group" aria-label="Topics">{topic_chips}</div></div>')
+    return f'<div class="facet-drawer" id="{scope}-facets" hidden>{"".join(rows)}</div>'
+
+
 def build():
     previews_path = HERE / 'previews.json'
-    previews = json.loads(previews_path.read_text()) if previews_path.exists() else {}
+    previews = json.loads(previews_path.read_text(encoding='utf-8')) if previews_path.exists() else {}
     metadata_path = HERE / 'metadata.json'
-    reading_metadata = json.loads(metadata_path.read_text()) if metadata_path.exists() else {}
+    reading_metadata = json.loads(metadata_path.read_text(encoding='utf-8')) if metadata_path.exists() else {}
     source = load_source()
     # These invitations belong in the README; visitors are already on the website.
     source = re.sub(r'(, better| Better) viewed on the \[website\]\(https://kairunwen.github.io/Awesome-Robot-Use-Agent/#social-demos\)\.', lambda match: '.' if match[1].startswith(',') else '', source)
@@ -396,7 +558,12 @@ def build():
     # The template provides the citation anchor.
     for anchor in soup.select('a#citation'):
         anchor.decompose()
-    heading_ids = set()
+    # Reserve explicit <a id="..."> legacy anchors so headings never collide with them.
+    reserved_ids = {
+        tag['id'] for tag in soup.select('[id]')
+        if tag.name not in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6')
+    }
+    heading_ids = set(reserved_ids)
     for heading in soup.select('h1,h2,h3,h4,h5,h6'):
         base = slug(heading.get_text())
         ident = base
@@ -434,7 +601,6 @@ def build():
             acknowledgements = str(content)
             continue
         if title == 'Getting started':
-            # The catalogue supplies its own counts and navigation.
             glance = content.find(id='at-a-glance')
             if glance:
                 for node in list(glance.next_siblings):
@@ -442,10 +608,28 @@ def build():
                 glance.extract()
             guide = str(content)
             continue
-        if title in ('Taxonomy', 'Landscape'):
+        if title == 'Taxonomy':
+            tax_counts = {}
+            for rec in reading_metadata.values():
+                tax = rec.get('taxonomy')
+                if not tax:
+                    continue
+                for axis in ('execution', 'evolution', 'interface'):
+                    val = tax.get(axis)
+                    if val:
+                        tax_counts[(axis, val)] = tax_counts.get((axis, val), 0) + 1
             figures.append(
                 f'<section class="guide guide-figure" id="{ident}"><details open>'
-                f'<summary>{escape(title)}</summary><div class="guide-content">{content}</div>'
+                f'<summary>Taxonomy <span>3-axis framework · click any category to filter papers</span></summary>'
+                f'<div class="guide-content">{_build_taxonomy_matrix(tax_counts)}</div>'
+                '</details></section>'
+            )
+            continue
+        if title == 'Landscape':
+            figures.append(
+                f'<section class="guide guide-figure" id="{ident}"><details>'
+                f'<summary>Landscape <span>2022–2026 systems map · click to expand</span></summary>'
+                f'<div class="guide-content">{content}</div>'
                 '</details></section>'
             )
             continue
@@ -489,7 +673,8 @@ def build():
                         fields = f'<div><dt>Environment</dt><dd>{environment.decode_contents()}</dd></div><div><dt>Description &amp; evidence</dt><dd>{description_cell.decode_contents()}</dd></div>'
                         card = reading_entry(name, abstract.get_text(' ', strip=True), year.get_text(' ', strip=True), fields, ident, count, links, covers, reading_metadata)
                         card = BeautifulSoup(card, 'html.parser')
-                        card.select_one('.reading-cover')['href'] = preview.find('a', href=True)['href']
+                        preview_anchor = preview.find('a', href=True)
+                        card.select_one('.reading-cover')['href'] = preview_anchor['href'] if preview_anchor else primary
                         cards.append(str(card))
                         count += 1
                     table.replace_with(BeautifulSoup(''.join(cards), 'html.parser'))
@@ -506,6 +691,13 @@ def build():
                     count += 1
                 table.wrap(content.new_tag('div', attrs={'class': 'preview-scroll', 'tabindex': '0', 'role': 'region', 'aria-label': f'{title} previews'}))
                 continue
+            # Determine paper subsection from nearest preceding H3
+            paper_sub = ''
+            if title == 'Papers':
+                prev_h3 = table.find_previous('h3')
+                if prev_h3:
+                    h3_txt = prev_h3.get_text(' ', strip=True).lower()
+                    paper_sub = 'surveys' if 'survey' in h3_txt else 'methods'
             rows = []
             for row in table.select('tbody tr'):
                 cells = row.find_all('td', recursive=False)
@@ -515,18 +707,29 @@ def build():
                 primary = cells[name_index]
                 strong = primary.find('strong')
                 name = strong.get_text(' ', strip=True) if strong else primary.get_text(' ', strip=True)
-                description_index = labels.index('Mechanism / release notes') if 'Mechanism / release notes' in labels else name_index+1
+                if 'Mechanism / release notes' in labels:
+                    description_index = labels.index('Mechanism / release notes')
+                elif 'Capability & integration boundary' in labels:
+                    description_index = labels.index('Capability & integration boundary')
+                else:
+                    description_index = name_index + 1
                 abstract = BeautifulSoup(cells[description_index].decode_contents(), 'html.parser')
                 for note in abstract.select('details.entry-notes'):
                     note.decompose()
                 description = abstract.get_text(' ', strip=True)
-                date = cells[0].get_text(strip=True) if has_date else ''
-                fields = ''.join(f'<div><dt>{escape(label)}</dt><dd>{cell.decode_contents()}</dd></div>' for label, cell in zip(labels, cells) if cell is not primary and label != 'Date')
+                date = cells[0].get_text(strip=True) if has_date else (
+                    cells[labels.index('Layer')].get_text(strip=True) if 'Layer' in labels else ''
+                )
+                fields = ''.join(
+                    f'<div><dt>{escape(label)}</dt><dd>{cell.decode_contents()}</dd></div>'
+                    for label, cell in zip(labels, cells)
+                    if cell is not primary and label != 'Date'
+                )
                 project = ''.join(str(a) for a in primary.find_all('a'))
                 if project:
                     fields = f'<div><dt>Related links</dt><dd>{project}</dd></div>' + fields
                 if title == 'Papers':
-                    rows.append(reading_entry(name, description, date, fields, ident, count, row.select('a[href]'), previews, reading_metadata))
+                    rows.append(reading_entry(name, description, date, fields, ident, count, row.select('a[href]'), previews, reading_metadata, subsection=paper_sub))
                 else:
                     rows.append(entry(name, description, date, fields, ident, count))
                 count += 1
@@ -534,7 +737,7 @@ def build():
             if title == 'Papers':
                 listing = f'<div class="paper-list">{listing}</div>'
             table.replace_with(BeautifulSoup(listing, 'html.parser'))
-        if title in ('Learning Resources', 'Blogs'):
+        if title in ('Learning Resources', 'Blogs', 'Related Links'):
             for listing in content.find_all('ul'):
                 listing['class'] = ['learning-list']
                 for item in listing.find_all('li', recursive=False):
@@ -545,7 +748,7 @@ def build():
                     item['id'] = f'{ident}-entry-{count}'
                     item['data-date'] = reading_metadata.get(link['href'], {}).get('date', '')
                     count += 1
-        if title == 'Articles':
+        if title in ('Articles', 'Articles & Blogs'):
             for listing in list(content.find_all('ul')):
                 rows = []
                 for item in listing.find_all('li', recursive=False):
@@ -561,20 +764,38 @@ def build():
                     count += 1
                 listing.replace_with(BeautifulSoup(''.join(rows), 'html.parser'))
         demo_heading = content.find(id='social-demos')
-        if demo_heading:
+        if ident == 'social-demos' or demo_heading:
             tasks = sorted({task for card in content.select('.demo-card') for task in json.loads(card['data-tasks'])})
             task_options = ''.join(f'<option value="{escape(task, quote=True)}">{escape(task)}</option>' for task in tasks)
             for navigation in content.select('p:has(> a[href="#real-robot-demonstrations"]):has(> a[href="#simulation-demonstrations"])'):
                 navigation.decompose()  # The website provides demo filter buttons above.
-            demo_heading.insert_after(BeautifulSoup('''<div class="demo-toolbar" hidden>
+            toolbar_html = '''<div class="demo-toolbar" hidden>
 <div class="demo-tabs" role="group" aria-label="Demo scenes">
 <button type="button" data-demo-kind="demos" aria-pressed="true">All demos <span class="demo-tab-count">0</span></button>
 <button type="button" data-demo-kind="real" aria-pressed="false">Real robots <span class="demo-tab-count">0</span></button>
 <button type="button" data-demo-kind="simulation" aria-pressed="false">Simulation <span class="demo-tab-count">0</span></button>
 <button type="button" data-demo-kind="perception" aria-pressed="false">Perception &amp; reconstruction <span class="demo-tab-count">0</span></button>
-</div><label class="demo-task-filter">Task <select id="demo-task"><option value="all">All tasks</option>TASK_OPTIONS</select></label><span id="demo-count" role="status" aria-live="polite"></span></div>'''.replace('TASK_OPTIONS', task_options), 'html.parser'))
+</div><div class="demo-controls-right"><label class="demo-task-filter">Task <select id="demo-task"><option value="all">All tasks</option>TASK_OPTIONS</select></label><label class="demo-order-filter" title="Sort dates within each demo group">Order <select id="demo-order"><option value="curated">Curated</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label><span id="demo-count" role="status" aria-live="polite"></span></div></div>'''.replace('TASK_OPTIONS', task_options)
+            toolbar_soup = BeautifulSoup(toolbar_html, 'html.parser')
+            if demo_heading:
+                demo_heading.insert_after(toolbar_soup)
+            else:
+                content.insert(0, toolbar_soup)
+        if ident == 'open-source':
+            oss_toolbar = BeautifulSoup('''<div class="oss-toolbar" hidden>
+<div class="paper-sort" role="group" aria-label="Sort open source">
+<button type="button" data-oss-sort="curated" aria-pressed="true">Curated</button>
+<button type="button" data-oss-sort="stars" aria-pressed="false">Most stars</button>
+</div><span class="reading-sort-status" id="oss-sort-status" role="status" aria-live="polite"></span></div>''', 'html.parser')
+            first_group = content.select_one('details.project-group')
+            if first_group:
+                first_group.insert_before(oss_toolbar)
+            else:
+                content.insert(0, oss_toolbar)
         for item in content.select('.entry'):
-            item['data-code'] = str(any(re.search(r'\bcode\b', a.get_text(), re.I) and a.get('href', '').startswith('https://github.com/') for a in item.select('a[href]'))).lower()
+            anchors = item.select('a[href]')
+            item['data-code'] = str(any(_is_code_link(a) for a in anchors)).lower()
+            item['data-has-data'] = str(any(_is_data_link(a) for a in anchors)).lower()
         # Comparison guidance remains available without competing with resources.
         comparison = content.find(id='how-to-compare-systems')
         if comparison:
@@ -590,23 +811,40 @@ def build():
             for card in cards:
                 card.extract()
             cards.sort(key=lambda card: (card['data-date'] + '-01-01')[:10] if card['data-date'] else '', reverse=True)
+            if title == 'Papers':
+                n_surveys = sum(1 for c in cards if c.get('data-subsection') == 'surveys')
+                n_methods = sum(1 for c in cards if c.get('data-subsection') == 'methods')
+                sub_controls = (
+                    f'<div class="paper-subtabs" role="group" aria-label="Paper subsections">'
+                    f'<button type="button" data-paper-sub="all" aria-pressed="true">All <span class="subtab-count">{len(cards)}</span></button>'
+                    f'<button type="button" data-paper-sub="surveys" aria-pressed="false">Surveys <span class="subtab-count">{n_surveys}</span></button>'
+                    f'<button type="button" data-paper-sub="methods" aria-pressed="false">Methods <span class="subtab-count">{n_methods}</span></button>'
+                    f'</div>'
+                )
+                facet_btn = '<button type="button" class="facet-toggle" data-facet-toggle="paper" aria-expanded="false" aria-controls="paper-facets">Taxonomy &amp; Topics <span class="facet-active-badge" hidden>0</span></button>'
+                facet_drawer = _build_facet_drawer('paper', include_taxonomy=True)
+            else:
+                sub_controls = ''
+                facet_btn = '<button type="button" class="facet-toggle" data-facet-toggle="benchmark" aria-expanded="false" aria-controls="benchmark-facets">Topics <span class="facet-active-badge" hidden>0</span></button>'
+                facet_drawer = _build_facet_drawer('benchmark', include_taxonomy=False)
             content = f'''<div class="paper-toolbar" hidden>
-<div class="paper-sort" role="group" aria-label="Sort {title.lower()}">
+<div class="paper-toolbar-row">{sub_controls}<div class="paper-sort" role="group" aria-label="Sort {title.lower()}">
 <button type="button" data-reading-sort="newest" aria-pressed="true">Newest</button>
 <button type="button" data-reading-sort="stars" aria-pressed="false">Most stars</button>
 <button type="button" data-reading-sort="citations" aria-pressed="false">Most cited</button>
-</div><span class="reading-sort-status" id="{prefix}-sort-status" role="status" aria-live="polite"></span></div>
+</div>{facet_btn}<span class="reading-sort-status" id="{prefix}-sort-status" role="status" aria-live="polite"></span></div>
+{facet_drawer}</div>
 <div class="reading-outline" hidden>{content}</div><div class="reading-sorted" id="{prefix}-sorted">{''.join(map(str, cards))}</div>'''
         sections.append(f'<section class="resource-group" id="{ident}" data-category="{ident}"><header class="group-heading"><h2>{escape(title)}</h2><span>{count:02d}</span></header>{content}</section>')
         nav.append(f'<button type="button" data-filter="{ident}" aria-pressed="false"><span>{escape(title)}</span><span>{count}</span></button>')
         total += count
 
-    template = (HERE / 'template.html').read_text()
+    template = (HERE / 'template.html').read_text(encoding='utf-8')
     for key, value in {'GUIDE':guide, 'FIGURES':''.join(figures), 'CITATION':citation, 'STAR':str(star_callout), 'ACKNOWLEDGEMENTS':acknowledgements, 'SECTIONS':''.join(sections), 'NAV':''.join(nav), 'TOTAL':str(total), 'REPO':REPO}.items():
         template = template.replace('{{'+key+'}}', value)
     assert not re.search(r'\{\{[A-Z]+\}\}', template)
     OUT.mkdir(exist_ok=True)
-    (OUT / 'index.html').write_text(template)
+    (OUT / 'index.html').write_text(template, encoding='utf-8')
     for asset in ('style.css', 'app.js'):
         shutil.copyfile(HERE / asset, OUT / asset)
     for snapshot in ('citations.json', 'stars.json'):
@@ -624,11 +862,13 @@ def build():
     return total
 
 
-def reading_entry(name, description, metadata, fields, category, index, links, previews, reading_metadata):
+def reading_entry(name, description, metadata, fields, category, index, links, previews, reading_metadata, subsection=''):
     primary = next((a['href'] for a in links if a.get_text(strip=True) == 'Paper'), links[0]['href'] if links else '#papers')
     cover = previews.get(primary)
     record = reading_metadata.get(primary, {})
-    kind = 'Article' if category == 'articles' else 'Benchmark' if category == 'benchmarks-1' else 'Paper'
+    is_article = category in ('articles', 'articles--blogs')
+    is_benchmark = category in ('benchmarks', 'benchmarks-1')
+    kind = 'Article' if is_article else 'Benchmark' if is_benchmark else 'Paper'
     media = f'<span class="reading-cover-text"><span>{kind}</span><strong>{escape(name)}</strong><span>Robot Use Agent collection</span></span>'
     if cover:
         media += f'<img src="{escape(cover["image"], quote=True)}" alt="{escape(name, quote=True)} — {"first page" if kind == "Paper" else "official preview" if kind == "Benchmark" else "official cover"}" loading="lazy" decoding="async">'
@@ -730,7 +970,7 @@ def reading_entry(name, description, metadata, fields, category, index, links, p
         remainder = metadata.replace(date, '').strip(' ·') if date else metadata
         if remainder and not (kind == 'Benchmark' and '(' in metadata):
             meta.append(escape(remainder))
-    elif category == 'articles':
+    elif is_article:
         meta.append(escape(metadata.split(' · ')[-1]))
     if kind == 'Benchmark' and '(' in metadata:
         meta.append(escape(metadata))
@@ -749,6 +989,26 @@ def reading_entry(name, description, metadata, fields, category, index, links, p
             label += " · ⭐" if metadata.endswith("⭐") else ""
             publication_html = escape(label)
         fields = f'<div class="reading-publication"><dt>Publication</dt><dd>{publication_html}</dd></div>' + fields
+    # Taxonomy & Topics attributes and detail pills
+    extra_attrs = []
+    if subsection:
+        extra_attrs.append(f'data-subsection="{escape(subsection, quote=True)}"')
+    taxonomy = record.get('taxonomy') if kind == 'Paper' and subsection != 'surveys' else None
+    topics = record.get('topics') or []
+    if taxonomy:
+        tax_pills = []
+        for axis in ('execution', 'evolution', 'interface'):
+            val = taxonomy.get(axis)
+            if val:
+                extra_attrs.append(f'data-{axis}="{escape(val, quote=True)}"')
+                lbl = TAXONOMY_LABEL_MAP.get(axis, {}).get(val, val)
+                tax_pills.append(f'<span class="taxonomy-pill">{escape(lbl)}</span>')
+        if tax_pills:
+            fields += f'<div class="reading-taxonomy"><dt>Taxonomy</dt><dd>{"".join(tax_pills)}</dd></div>'
+    if topics and kind in ('Paper', 'Benchmark'):
+        extra_attrs.append(f'data-topics="{escape(json.dumps(topics), quote=True)}"')
+        topic_pills = ''.join(f'<span class="taxonomy-pill taxonomy-pill-topic">{escape(TOPIC_LABEL_MAP.get(t, t))}</span>' for t in topics)
+        fields += f'<div class="reading-topics"><dt>Topics</dt><dd>{topic_pills}</dd></div>'
     environment = detail_fields.find('dt', string='Environment')
     environment_html = f'<p class="reading-meta reading-environment"><strong>Environment:</strong> {environment.find_next_sibling("dd").decode_contents()}</p>' if environment else ''
     # Environment is already visible; retain only additional context in Details.
@@ -775,7 +1035,8 @@ def reading_entry(name, description, metadata, fields, category, index, links, p
             seen.add(url)
     sources.sort(key=lambda item: {'Paper': 0, 'Report': 1, 'Project': 2, 'PDF': 3}.get(item[0], 4))
     cover_accessibility = f'aria-label="Preview for {escape(name, quote=True)}"' if kind == 'Benchmark' else 'tabindex="-1" aria-hidden="true"'
-    return f'''<article class="entry reading-entry" id="{category}-entry-{index}" data-date="{escape(date, quote=True)}">
+    attr_str = (' ' + ' '.join(extra_attrs)) if extra_attrs else ''
+    return f'''<article class="entry reading-entry" id="{category}-entry-{index}" data-date="{escape(date, quote=True)}"{attr_str}>
 <a class="reading-cover reading-cover-{category}" href="{escape(primary, quote=True)}" {cover_accessibility}>{media}</a>
 <div class="reading-content"><h4 class="reading-title"><a href="{escape(primary, quote=True)}">{escape(name)}</a>{' ' + ''.join(logos) if logos else ''}</h4>
 <p class="reading-meta">{' · '.join(meta) if meta else kind}</p>

@@ -28,7 +28,7 @@ function applySnapshotStars(counter, record) {
 }
 const starsSnapshotPromise = fetch('stars.json')
   .then(response => {
-    if (!response.ok) throw new Error('Stars snapshot unavailable');
+    if (!response.ok) throw new Error('Stars unavailable');
     return response.json();
   })
   .then(data => (data && data.source === 'GitHub' && data.repos && typeof data.repos === 'object' ? data.repos : null))
@@ -80,6 +80,7 @@ starsSnapshotPromise.then(snapshot => {
     applySnapshotStars(counter, record);
   }
   for (const list of readingLists) if (list.order === 'stars') sortReadingList(list);
+  if (ossOrder === 'stars') sortOpenSource();
 });
 fetch('citations.json')
   .then(response => {
@@ -116,10 +117,11 @@ for (const image of document.querySelectorAll('.reading-cover img')) {
 }
 const filters = [...document.querySelectorAll('[data-filter]')];
 const text = new Map(entries.map(entry => [entry, entry.textContent.toLowerCase()]));
-const demoFilter = document.querySelector('#demo-filter');
-const demoTask = document.querySelector('#demo-task');
 const tasks = new Map(entries.map(entry => [entry, JSON.parse(entry.dataset.tasks || '[]')]));
+const entryTopics = new Map(entries.map(entry => [entry, JSON.parse(entry.dataset.topics || '[]')]));
 const codeFilter = document.querySelector('#code-filter');
+const dataFilter = document.querySelector('#data-filter');
+const demoTask = document.querySelector('#demo-task');
 const demoOrder = document.querySelector('#demo-order');
 const demoTables = [...document.querySelectorAll('.demo-grid')].map(body => ({body, rows: [...body.children]}));
 document.querySelector('#discovery-tools').hidden = false;
@@ -135,12 +137,25 @@ for (const video of videos) {
   video.addEventListener('error', showError);
   video.querySelector('source').addEventListener('error', showError);
 }
-let category = 'all';
 
-const readingLists = ['papers', 'benchmarks-1'].map(id => {
+let category = 'all';
+let demoKind = 'all'; // 'all' | 'demos' | 'real' | 'simulation' | 'perception'
+let paperSub = 'all'; // 'all' | 'surveys' | 'methods'
+const paperFacets = {execution: null, evolution: null, interface: null, topics: new Set()};
+const benchmarkFacets = {topics: new Set()};
+
+const readingLists = ['papers', 'benchmarks'].map(id => {
   const section = document.getElementById(id);
   section.querySelector('.paper-toolbar').hidden = false;
-  return {section, body: section.querySelector('.reading-sorted'), rows: [...section.querySelectorAll('.reading-entry')], order: 'newest', loading: false};
+  return {
+    id,
+    scope: id === 'papers' ? 'paper' : 'benchmark',
+    section,
+    body: section.querySelector('.reading-sorted'),
+    rows: [...section.querySelectorAll('.reading-entry')],
+    order: 'newest',
+    loading: false,
+  };
 });
 function readingValue(row, order) {
   if (order === 'newest') {
@@ -149,13 +164,13 @@ function readingValue(row, order) {
     return Number.isFinite(value) ? value : -1;
   }
   const counters = row.querySelectorAll(order === 'stars' ? '.reading-stars[data-count]' : '.reading-citations[data-count]');
-  // Multiple code repositories: rank by the largest star count, not their sum.
   return Math.max(-1, ...[...counters].map(counter => Number(counter.dataset.count)));
 }
 function sortReadingList(list) {
-  // Stable ties preserve release order; unavailable values rank last.
   list.body.append(...[...list.rows].sort((a, b) => readingValue(b, list.order) - readingValue(a, list.order)));
-  for (const button of list.section.querySelectorAll('[data-reading-sort]')) button.setAttribute('aria-pressed', String(button.dataset.readingSort === list.order));
+  for (const button of list.section.querySelectorAll('[data-reading-sort]')) {
+    button.setAttribute('aria-pressed', String(button.dataset.readingSort === list.order));
+  }
   list.section.querySelector('.reading-sort-status').textContent = list.order === 'stars' && list.loading ? 'Loading stars…' : '';
 }
 for (const list of readingLists) {
@@ -172,7 +187,135 @@ for (const list of readingLists) {
   sortReadingList(list);
 }
 
+// Open Source star sorting per project-group
+const ossSection = document.getElementById('open-source');
+const ossToolbar = ossSection ? ossSection.querySelector('.oss-toolbar') : null;
+if (ossToolbar) ossToolbar.hidden = false;
+const ossGroups = ossSection ? [...ossSection.querySelectorAll('details.project-group')].map(group => ({
+  group,
+  rows: [...group.querySelectorAll(':scope > details.entry')],
+})) : [];
+let ossOrder = 'curated';
+let ossLoading = false;
+function ossStars(row) {
+  const counters = row.querySelectorAll('.project-stars[data-count]');
+  return Math.max(-1, ...[...counters].map(c => Number(c.dataset.count)));
+}
+function sortOpenSource() {
+  if (!ossSection) return;
+  for (const {group, rows} of ossGroups) {
+    const ordered = ossOrder === 'curated' ? rows : [...rows].sort((a, b) => ossStars(b) - ossStars(a));
+    for (const row of ordered) group.append(row);
+    if (ossOrder === 'stars') group.open = true;
+  }
+  for (const btn of ossSection.querySelectorAll('[data-oss-sort]')) {
+    btn.setAttribute('aria-pressed', String(btn.dataset.ossSort === ossOrder));
+  }
+  const status = document.querySelector('#oss-sort-status');
+  if (status) status.textContent = ossOrder === 'stars' && ossLoading ? 'Loading stars…' : '';
+}
+if (ossSection) {
+  for (const btn of ossSection.querySelectorAll('[data-oss-sort]')) {
+    btn.addEventListener('click', async () => {
+      ossOrder = btn.dataset.ossSort;
+      if (ossOrder === 'stars') {
+        ossLoading = true;
+        sortOpenSource(); update();
+        await Promise.all(ossGroups.flatMap(g => g.rows).flatMap(row => [...row.querySelectorAll('[data-stars-url]')]).map(loadStars));
+        ossLoading = false;
+      }
+      sortOpenSource(); update();
+    });
+  }
+}
+
+// Paper subsection tabs & taxonomy/topic facet toggles
+const paperSubButtons = [...document.querySelectorAll('[data-paper-sub]')];
+for (const btn of paperSubButtons) {
+  btn.addEventListener('click', () => {
+    paperSub = btn.dataset.paperSub;
+    if (paperSub === 'surveys') {
+      paperFacets.execution = null;
+      paperFacets.evolution = null;
+      paperFacets.interface = null;
+    }
+    update();
+  });
+}
+for (const toggle of document.querySelectorAll('[data-facet-toggle]')) {
+  toggle.addEventListener('click', () => {
+    const drawer = document.getElementById(toggle.getAttribute('aria-controls'));
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    drawer.hidden = expanded;
+  });
+}
+for (const row of document.querySelectorAll('.tax-row[data-tax-axis]')) {
+  row.addEventListener('click', () => {
+    const {taxAxis, taxValue} = row.dataset;
+    resetFilters();
+    category = 'papers';
+    paperSub = 'methods';
+    paperFacets[taxAxis] = taxValue;
+    const toggle = document.querySelector('[data-facet-toggle="paper"]');
+    const drawer = document.getElementById('paper-facets');
+    if (toggle && drawer) {
+      toggle.setAttribute('aria-expanded', 'true');
+      drawer.hidden = false;
+    }
+    update();
+    document.getElementById('papers')?.scrollIntoView({block: 'start'});
+  });
+}
+const facetChips = [...document.querySelectorAll('.facet-chip')];
+for (const chip of facetChips) {
+  chip.addEventListener('click', () => {
+    const {facetScope, facetAxis, facetValue} = chip.dataset;
+    if (facetScope === 'paper') {
+      if (facetAxis === 'topics') {
+        if (paperFacets.topics.has(facetValue)) paperFacets.topics.delete(facetValue);
+        else paperFacets.topics.add(facetValue);
+      } else {
+        paperFacets[facetAxis] = paperFacets[facetAxis] === facetValue ? null : facetValue;
+        if (paperFacets[facetAxis] && paperSub === 'surveys') paperSub = 'methods';
+      }
+    } else if (facetScope === 'benchmark') {
+      if (benchmarkFacets.topics.has(facetValue)) benchmarkFacets.topics.delete(facetValue);
+      else benchmarkFacets.topics.add(facetValue);
+    }
+    update();
+  });
+}
+
+function paperActiveFacetCount() {
+  return Number(Boolean(paperFacets.execution)) + Number(Boolean(paperFacets.evolution))
+    + Number(Boolean(paperFacets.interface)) + paperFacets.topics.size;
+}
+function benchmarkActiveFacetCount() {
+  return benchmarkFacets.topics.size;
+}
+
+function matchesPaperFacets(entry, omitAxis = null) {
+  if (paperSub !== 'all' && entry.dataset.subsection !== paperSub) return false;
+  if (omitAxis !== 'execution' && paperFacets.execution && entry.dataset.execution !== paperFacets.execution) return false;
+  if (omitAxis !== 'evolution' && paperFacets.evolution && entry.dataset.evolution !== paperFacets.evolution) return false;
+  if (omitAxis !== 'interface' && paperFacets.interface && entry.dataset.interface !== paperFacets.interface) return false;
+  if (omitAxis !== 'topics' && paperFacets.topics.size) {
+    const t = entryTopics.get(entry);
+    for (const req of paperFacets.topics) if (!t.includes(req)) return false;
+  }
+  return true;
+}
+function matchesBenchmarkFacets(entry, omitTopics = false) {
+  if (!omitTopics && benchmarkFacets.topics.size) {
+    const t = entryTopics.get(entry);
+    for (const req of benchmarkFacets.topics) if (!t.includes(req)) return false;
+  }
+  return true;
+}
+
 function sortDemos() {
+  if (!demoOrder) return;
   for (const {body, rows} of demoTables) {
     const sorted = [...rows];
     sorted.sort((a, b) => Number(b.dataset.demoPinned === 'true') - Number(a.dataset.demoPinned === 'true')
@@ -180,27 +323,63 @@ function sortDemos() {
     for (const row of sorted) body.append(row);
   }
 }
+
 function resetFilters() {
-  demoTask.value = 'all';
-  category = 'all'; search.value = ''; demoFilter.value = 'all'; codeFilter.checked = false; demoOrder.value = 'curated'; sortDemos(); for (const list of readingLists) { list.order = 'newest'; sortReadingList(list); }
+  if (demoTask) demoTask.value = 'all';
+  if (demoOrder) demoOrder.value = 'curated';
+  category = 'all';
+  demoKind = 'all';
+  paperSub = 'all';
+  paperFacets.execution = null;
+  paperFacets.evolution = null;
+  paperFacets.interface = null;
+  paperFacets.topics.clear();
+  benchmarkFacets.topics.clear();
+  search.value = '';
+  codeFilter.checked = false;
+  if (dataFilter) dataFilter.checked = false;
+  ossOrder = 'curated';
+  sortOpenSource();
+  sortDemos();
+  for (const list of readingLists) {
+    list.order = 'newest';
+    sortReadingList(list);
+  }
 }
 
 function update() {
   const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   let count = 0;
   const demoCounts = {demos: 0, real: 0, simulation: 0, perception: 0};
+  const paperSubCounts = {all: 0, surveys: 0, methods: 0};
+  const matchesGlobal = entry => terms.every(term => text.get(entry).includes(term))
+    && (!codeFilter.checked || entry.dataset.code === 'true')
+    && (!dataFilter || !dataFilter.checked || entry.dataset.hasData === 'true');
+
+  const demoTaskVal = demoTask ? demoTask.value : 'all';
+
   for (const group of groups) {
     let matches = 0;
+    const cat = group.dataset.category;
     for (const entry of group.querySelectorAll('.entry')) {
-      const matchesContext = terms.every(term => text.get(entry).includes(term))
-        && (demoTask.value === 'all' || tasks.get(entry).includes(demoTask.value))
-        && (!codeFilter.checked || entry.dataset.code === 'true');
-      if (entry.dataset.demo && matchesContext) {
+      const globalOk = matchesGlobal(entry);
+      if (cat === 'papers' && globalOk && demoKind === 'all' && demoTaskVal === 'all') {
+        // Count subsection totals under current search/code/data filters
+        paperSubCounts.all++;
+        if (entry.dataset.subsection === 'surveys') paperSubCounts.surveys++;
+        if (entry.dataset.subsection === 'methods') paperSubCounts.methods++;
+      }
+      const taskOk = demoTaskVal === 'all' || tasks.get(entry).includes(demoTaskVal);
+      if (entry.dataset.demo && globalOk && taskOk) {
         demoCounts.demos++;
         demoCounts[entry.dataset.demo]++;
       }
-      entry.hidden = !(category === 'all' || category === group.dataset.category) || !matchesContext
-        || (demoFilter.value !== 'all' && !(demoFilter.value === 'demos' ? entry.dataset.demo : entry.dataset.demo === demoFilter.value));
+      let sectionOk = true;
+      if (cat === 'papers') sectionOk = matchesPaperFacets(entry);
+      else if (cat === 'benchmarks') sectionOk = matchesBenchmarkFacets(entry);
+      const demoOk = demoKind === 'all' || (demoKind === 'demos' ? Boolean(entry.dataset.demo) : entry.dataset.demo === demoKind);
+      const catOk = category === 'all' || category === cat;
+      entry.hidden = !catOk || !globalOk || !taskOk || !demoOk || !sectionOk;
       if (!entry.hidden) matches++;
       else entry.querySelector('video')?.pause();
     }
@@ -208,49 +387,115 @@ function update() {
     for (const intro of group.querySelectorAll('[data-demo-intro]')) intro.hidden = !group.querySelector(`.entry[data-demo="${intro.dataset.demoIntro}"]:not([hidden])`);
     for (const disclosure of group.querySelectorAll('.project-group')) {
       disclosure.hidden = !disclosure.querySelector('.entry:not([hidden])');
-      if ((terms.length || demoFilter.value !== 'all' || demoTask.value !== 'all' || codeFilter.checked) && !disclosure.hidden) disclosure.open = true;
+      if ((terms.length || demoKind !== 'all' || demoTaskVal !== 'all' || codeFilter.checked || (dataFilter && dataFilter.checked)) && !disclosure.hidden) {
+        disclosure.open = true;
+      }
     }
-    const emptyCategory = !group.querySelector('.entry') && (category === 'all' || category === group.dataset.category)
-      && terms.length === 0 && demoFilter.value === 'all' && demoTask.value === 'all' && !codeFilter.checked;
+    const emptyCategory = !group.querySelector('.entry') && (category === 'all' || category === cat)
+      && terms.length === 0 && demoKind === 'all' && demoTaskVal === 'all' && !codeFilter.checked && (!dataFilter || !dataFilter.checked);
     group.hidden = matches === 0 && !emptyCategory;
     group.querySelector('.group-heading > span').textContent = String(matches).padStart(2, '0');
     count += matches;
   }
+
+  // Update paper subsection counts & pressed states
+  for (const btn of paperSubButtons) {
+    btn.setAttribute('aria-pressed', String(btn.dataset.paperSub === paperSub));
+    const badge = btn.querySelector('.subtab-count');
+    if (badge) badge.textContent = paperSubCounts[btn.dataset.paperSub] ?? 0;
+  }
+
+  // Update facet chip counts & pressed states
+  const paperEntries = readingLists.find(l => l.id === 'papers')?.rows || [];
+  const benchEntries = readingLists.find(l => l.id === 'benchmarks')?.rows || [];
+  for (const chip of facetChips) {
+    const {facetScope, facetAxis, facetValue} = chip.dataset;
+    let active = false;
+    let chipCount = 0;
+    if (facetScope === 'paper') {
+      active = facetAxis === 'topics' ? paperFacets.topics.has(facetValue) : paperFacets[facetAxis] === facetValue;
+      for (const e of paperEntries) {
+        if (!matchesGlobal(e) || !matchesPaperFacets(e, facetAxis)) continue;
+        if (facetAxis === 'topics') {
+          if (entryTopics.get(e).includes(facetValue)) chipCount++;
+        } else if (e.dataset[facetAxis] === facetValue) {
+          chipCount++;
+        }
+      }
+    } else if (facetScope === 'benchmark') {
+      active = benchmarkFacets.topics.has(facetValue);
+      for (const e of benchEntries) {
+        if (!matchesGlobal(e) || !matchesBenchmarkFacets(e, true)) continue;
+        if (entryTopics.get(e).includes(facetValue)) chipCount++;
+      }
+    }
+    chip.setAttribute('aria-pressed', String(active));
+    const cnt = chip.querySelector('.facet-chip-count');
+    if (cnt) cnt.textContent = chipCount;
+  }
+
+  // Update active facet count badges on toggle buttons
+  for (const [scope, n] of [['paper', paperActiveFacetCount()], ['benchmark', benchmarkActiveFacetCount()]]) {
+    const btn = document.querySelector(`[data-facet-toggle="${scope}"]`);
+    if (!btn) continue;
+    const badge = btn.querySelector('.facet-active-badge');
+    if (badge) {
+      badge.textContent = String(n);
+      badge.hidden = n === 0;
+    }
+  }
+
+  // Update Social Demos toolbar
   for (const button of demoTabs) {
-    button.setAttribute('aria-pressed', String(button.dataset.demoKind === (demoFilter.value === 'all' ? 'demos' : demoFilter.value)));
+    button.setAttribute('aria-pressed', String(button.dataset.demoKind === (demoKind === 'all' ? 'demos' : demoKind)));
     button.querySelector('.demo-tab-count').textContent = demoCounts[button.dataset.demoKind];
   }
   const demoCount = document.querySelectorAll('.demo-card:not([hidden])').length;
   if (demoToolbar) {
-    demoToolbar.hidden = category !== 'all' && category !== 'projects';
+    demoToolbar.hidden = category !== 'all' && category !== 'social-demos';
     document.querySelector('#demo-count').textContent = `${demoCount} demos`;
   }
+
   const selected = filters.find(button => button.dataset.filter === category);
   for (const button of filters) button.setAttribute('aria-pressed', String(button === selected));
   document.querySelector('#result-count').textContent = `${count} ${count === 1 ? 'entry' : 'entries'} · ${category === 'all' ? 'all categories' : selected.firstElementChild.textContent}`;
   document.querySelector('#empty').hidden = count !== 0 || groups.some(group => !group.hidden);
-  clear.hidden = category === 'all' && terms.length === 0 && demoFilter.value === 'all' && demoTask.value === 'all' && !codeFilter.checked && demoOrder.value === 'curated' && readingLists.every(list => list.order === 'newest');
-  document.querySelector('#resource-list').classList.toggle('is-filtering', terms.length > 0 || demoFilter.value !== 'all' || demoTask.value !== 'all' || codeFilter.checked);
+  const hasFilters = category !== 'all' || terms.length > 0 || demoKind !== 'all' || demoTaskVal !== 'all'
+    || codeFilter.checked || Boolean(dataFilter && dataFilter.checked)
+    || (demoOrder && demoOrder.value !== 'curated')
+    || paperSub !== 'all' || paperActiveFacetCount() > 0 || benchmarkActiveFacetCount() > 0
+    || ossOrder !== 'curated'
+    || readingLists.some(list => list.order !== 'newest');
+  clear.hidden = !hasFilters;
+  document.querySelector('#resource-list').classList.toggle(
+    'is-filtering',
+    terms.length > 0 || demoKind !== 'all' || demoTaskVal !== 'all' || codeFilter.checked || Boolean(dataFilter && dataFilter.checked)
+      || paperSub !== 'all' || paperActiveFacetCount() > 0 || benchmarkActiveFacetCount() > 0
+  );
 }
 
 for (const button of demoTabs) button.addEventListener('click', () => {
-  category = 'all';
-  demoFilter.value = button.dataset.demoKind;
+  if (category !== 'all' && category !== 'social-demos') category = 'social-demos';
+  demoKind = button.dataset.demoKind;
   update();
 });
 for (const disclosure of document.querySelectorAll('.project-group')) disclosure.addEventListener('toggle', () => {
   if (!disclosure.open) for (const video of disclosure.querySelectorAll('video')) video.pause();
 });
 search.addEventListener('input', update);
-demoTask.addEventListener('change', () => {
-  category = 'all';
-  if (demoFilter.value === 'all') demoFilter.value = 'demos';
+if (demoTask) demoTask.addEventListener('change', () => {
+  if (category !== 'all' && category !== 'social-demos') category = 'social-demos';
+  if (demoKind === 'all') demoKind = 'demos';
   update();
 });
-for (const control of [demoFilter, codeFilter]) control.addEventListener('change', update);
-demoOrder.addEventListener('change', () => { sortDemos(); update(); });
+for (const control of [codeFilter, dataFilter].filter(Boolean)) control.addEventListener('change', update);
+if (demoOrder) demoOrder.addEventListener('change', () => { sortDemos(); update(); });
 for (const button of filters) button.addEventListener('click', () => {
   category = button.dataset.filter;
+  if (category !== 'all' && category !== 'social-demos') {
+    demoKind = 'all';
+    if (demoTask) demoTask.value = 'all';
+  }
   update();
   document.querySelector('.catalogue-heading').scrollIntoView({block:'start'});
 });
@@ -264,6 +509,23 @@ document.addEventListener('keydown', event => {
 function revealAnchor() {
   let anchor;
   try { anchor = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+  if (!anchor) return;
+  if (anchor === 'surveys') {
+    resetFilters();
+    category = 'papers';
+    paperSub = 'surveys';
+    update();
+    document.getElementById('papers')?.scrollIntoView({block: 'start'});
+    return;
+  }
+  if (anchor === 'methods--frameworks' || anchor === 'models--frameworks') {
+    resetFilters();
+    category = 'papers';
+    paperSub = 'methods';
+    update();
+    document.getElementById('papers')?.scrollIntoView({block: 'start'});
+    return;
+  }
   const target = document.getElementById(anchor);
   if (!target) return;
   if (target.closest('.resource-group') && !clear.hidden) {

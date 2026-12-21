@@ -107,8 +107,10 @@ def refresh():
         manifest.pop(stale_spar, None)
 
     jobs = {}
-    for title in ('Articles', 'Papers'):
-        heading = next(h for h in soup.select('h2') if h.get_text() == title)
+    for title in ('Articles & Blogs', 'Articles', 'Papers'):
+        heading = next((h for h in soup.select('h2') if h.get_text() == title), None)
+        if not heading:
+            continue
         for node in heading.next_siblings:
             if getattr(node, 'name', None) == 'h2':
                 break
@@ -119,7 +121,7 @@ def refresh():
                 links = item.select('a[href]')
                 source = next((a['href'] for a in links if is_paper_link(a)), None) if title == 'Papers' else (links[0]['href'] if links else None)
                 if source:
-                    jobs[source] = title
+                    jobs[source] = 'Papers' if title == 'Papers' else 'Articles'
     (HERE / 'previews').mkdir(exist_ok=True)
 
     def cover(job):

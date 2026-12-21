@@ -42,9 +42,8 @@
   <div class="catalogue-controls">
   <div class="search-tools"><label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Search resources</span><input id="search" type="search" placeholder="Search papers, tools, authors, or tasks…" autocomplete="off"><kbd>/</kbd></label><button id="clear" type="button" hidden>Clear filters</button></div>
   <div class="discovery-tools" id="discovery-tools" hidden>
-    <label>Show <select id="demo-filter"><option value="all">All resources</option><option value="demos">All demos</option><option value="real">Real robot demos</option><option value="simulation">Simulation demos</option><option value="perception">Perception &amp; reconstruction</option></select></label>
     <label><input id="code-filter" type="checkbox"> Code linked</label>
-    <label title="Sort dates within each demo group">Demo order <select id="demo-order"><option value="curated">Curated</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label>
+    <label><input id="data-filter" type="checkbox"> Has Data</label>
   </div>
   </div>
   <div class="result-line"><p id="result-count" role="status" aria-live="polite">{{TOTAL}} entries · all categories</p></div>

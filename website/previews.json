@@ -1994,5 +1994,21 @@
   "https://arxiv.org/abs/2612.23116": {
     "image": "previews/agccd-overview.jpg",
     "source": "https://agentic-design.github.io/"
+  },
+  "https://arxiv.org/abs/2610.12424": {
+    "image": "previews/1f80a235a3457f87.jpg",
+    "source": "https://arxiv.org/pdf/2610.12424"
+  },
+  "https://arxiv.org/abs/2610.10787": {
+    "image": "previews/30427144a96a0595.jpg",
+    "source": "https://arxiv.org/pdf/2610.10787"
+  },
+  "https://arxiv.org/abs/2609.15195": {
+    "image": "previews/bdb27523c4347a2c.jpg",
+    "source": "https://arxiv.org/pdf/2609.15195"
+  },
+  "https://arxiv.org/abs/2605.13119": {
+    "image": "previews/78479b1ffc62af42.jpg",
+    "source": "https://arxiv.org/pdf/2605.13119"
   }
 }

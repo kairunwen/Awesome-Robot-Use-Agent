@@ -2683,6 +2683,30 @@
       "url": "https://openalex.org/W2993086250",
       "title": "ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks",
       "updated_at": "2026-12-16T23:30:58.686627+00:00"
+    },
+    "ARXIV:2610.12424": {
+      "count": 29,
+      "url": "https://openalex.org/W7221188059",
+      "title": "RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments",
+      "updated_at": "2026-12-22T06:50:00+00:00"
+    },
+    "ARXIV:2610.10787": {
+      "count": 18,
+      "url": "https://openalex.org/W7221113299",
+      "title": "NavGPT-3: Harnessing Context in a Hierarchical Navigation Runtime",
+      "updated_at": "2026-12-22T06:50:00+00:00"
+    },
+    "ARXIV:2609.15195": {
+      "count": 33,
+      "url": "https://openalex.org/W7213293145",
+      "title": "HarnessVLN: Unifying Training-Free Embodied Navigation through an Agent Harness",
+      "updated_at": "2026-12-22T06:50:00+00:00"
+    },
+    "ARXIV:2605.13119": {
+      "count": 34,
+      "url": "https://openalex.org/W7161145657",
+      "title": "Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models",
+      "updated_at": "2026-12-22T06:50:00+00:00"
     }
   }
 }

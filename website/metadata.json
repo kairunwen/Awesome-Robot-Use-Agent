@@ -26389,6 +26389,57 @@
     ],
     "institutions": []
   },
+  "https://arxiv.org/abs/2612.35146": {
+    "source": "https://arxiv.org/abs/2612.35146",
+    "date": "2026-12-21",
+    "date_source": "https://arxiv.org/abs/2612.35146",
+    "authors": [
+      "Chubin Zhang",
+      "Zhibin Wang",
+      "He Zhu",
+      "Xingrui Yu",
+      "Yikai Zhao",
+      "Yuhan Chen",
+      "Bo An",
+      "Lingkai Kong"
+    ],
+    "institutions": [
+      {
+        "name": "The University of Hong Kong",
+        "logo": "institutions/d8645ef2ec72.png"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "logo": "institutions/e6e97fc8806a.png"
+      },
+      {
+        "name": "Peking University",
+        "logo": "institutions/b26f74c5b62b.ico"
+      },
+      {
+        "name": "A*STAR, Singapore",
+        "logo": "institutions/feb00849d4b4.ico"
+      },
+      {
+        "name": "Sun Yat-sen University",
+        "logo": "institutions/b51657fb0009.ico"
+      }
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.35146"
+    },
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "direct-commands"
+    },
+    "topics": [
+      "manipulation",
+      "real-robot"
+    ]
+  },
   "https://arxiv.org/abs/2612.31359": {
     "date": "2026-12-18",
     "authors": [

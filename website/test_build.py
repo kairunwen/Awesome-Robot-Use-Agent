@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 748)
+        self.assertEqual(total, 749)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -72,7 +72,7 @@ class WebsiteTest(unittest.TestCase):
         details_path = ROOT / 'docs' / 'details.json'
         self.assertTrue(details_path.is_file())
         details_data = json.loads(details_path.read_text(encoding='utf-8'))
-        self.assertGreaterEqual(len(details_data.get('papers', {})), 406)
+        self.assertGreaterEqual(len(details_data.get('papers', {})), 407)
         self.assertGreaterEqual(len(details_data.get('benchmarks', {})), 127)
         self.assertGreaterEqual(len(details_data.get('projects', {})), 66)
         self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 1)
@@ -140,7 +140,7 @@ class WebsiteTest(unittest.TestCase):
         # Exact section entry counts
         for ident, count in [
             ('articles', 11),
-            ('papers', 423),
+            ('papers', 424),
             ('open-source', 97),
             ('benchmarks', 128),
             ('social-demos', 62),
@@ -264,11 +264,11 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 423)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 424)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 17)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 406)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 406)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 423)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 407)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 407)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 424)
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.23116"]'))
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2611.40331"]'))
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2606.07723"]'))

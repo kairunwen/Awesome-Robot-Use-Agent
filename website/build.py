@@ -545,6 +545,7 @@ def build():
         is_youtube_badge = img.get('alt') == 'YouTube' and badge_link and badge_link['href'].startswith((
             'https://www.youtube.com/watch?v=',
             'https://www.youtube.com/playlist?list=',
+            'https://www.youtube.com/@',
         ))
         if not is_preview and not img.find_parent(class_="guide-visual") and not is_youtube_badge:
             img.decompose()  # Keep resource previews, the guide illustration, and YouTube badges.

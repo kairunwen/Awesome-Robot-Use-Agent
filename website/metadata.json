@@ -27590,5 +27590,31 @@
       "code-harness",
       "real2sim-world"
     ]
+  },
+  "https://www.youtube.com/@RUASeminar": {
+    "source": "https://rua-seminar.github.io/",
+    "date": "2026-12-16",
+    "date_source": "https://rua-seminar.github.io/",
+    "authors": [
+      "Jun Gao",
+      "Yuanbo Yang",
+      "Siyi Chen",
+      "Zhaoning Wang",
+      "Quanquan Peng",
+      "Zhuoyuan Wu"
+    ]
+  },
+  "https://rua-seminar.github.io/": {
+    "source": "https://rua-seminar.github.io/",
+    "date": "2026-12-16",
+    "date_source": "https://rua-seminar.github.io/",
+    "authors": [
+      "Jun Gao",
+      "Yuanbo Yang",
+      "Siyi Chen",
+      "Zhaoning Wang",
+      "Quanquan Peng",
+      "Zhuoyuan Wu"
+    ]
   }
 }

@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 742)
+        self.assertEqual(total, 743)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -144,7 +144,7 @@ class WebsiteTest(unittest.TestCase):
             ('open-source', 96),
             ('benchmarks', 128),
             ('social-demos', 62),
-            ('learning-resources', 7),
+            ('learning-resources', 8),
             ('blogs', 8),
             ('related-links', 11),
         ]:
@@ -171,8 +171,9 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/"]'))
 
         # Learning Resources & Related Links invariants
-        self.assertEqual(len(page.select('#learning-resources img[alt="YouTube"]')), 6)
+        self.assertEqual(len(page.select('#learning-resources img[alt="YouTube"]')), 7)
         self.assertEqual([a['href'] for a in page.select('#learning-resources .entry strong a')], [
+            'https://rua-seminar.github.io/',
             'https://wangjingbo1219.github.io/agentic_robotics_lecture/',
             'https://www.youtube.com/watch?v=SuZwqlS-weA',
             'https://www.youtube.com/watch?v=Hco-tpjsEuc',
@@ -182,7 +183,7 @@ class WebsiteTest(unittest.TestCase):
             'https://www.youtube.com/watch?v=6YnLB0XbTnI',
         ])
         self.assertEqual([e['data-date'] for e in page.select('#learning-resources .entry')], [
-            '2026-12-08', '2026-11-12', '2026-10-10', '2025-02-08', '2026-09-23', '2026-09-08', '2026-08-03',
+            '2026-12-16', '2026-12-08', '2026-11-12', '2026-10-10', '2025-02-08', '2026-09-23', '2026-09-08', '2026-08-03',
         ])
         self.assertTrue(all(item.find('a', href=True).find('img', alt='YouTube') for item in page.select('#learning-resources .entry') if 'youtube.com' in item.select_one('strong a')['href']))
         self.assertTrue(all(img.get('align') == 'texttop' for img in page.select('#learning-resources img[alt="YouTube"]')))

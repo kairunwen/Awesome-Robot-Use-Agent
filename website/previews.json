@@ -1994,5 +1994,21 @@
   "https://arxiv.org/abs/2612.23116": {
     "image": "previews/agccd-overview.jpg",
     "source": "https://agentic-design.github.io/"
+  },
+  "https://research.nvidia.com/labs/srl/projects/astranomy/": {
+    "image": "previews/astranomy-overview.jpg",
+    "source": "https://research.nvidia.com/labs/srl/projects/astranomy/"
+  },
+  "https://arxiv.org/abs/2611.40331": {
+    "image": "previews/pixel-code-policy-overview.jpg",
+    "source": "https://jianghanxiao.github.io/pixel-code-policy/"
+  },
+  "https://arxiv.org/abs/2606.07723": {
+    "image": "previews/volo-overview.jpg",
+    "source": "https://chicychen.github.io/VoLo/"
+  },
+  "https://arxiv.org/abs/2512.04069": {
+    "image": "previews/spacetools-overview.jpg",
+    "source": "https://spacetools.github.io/"
   }
 }

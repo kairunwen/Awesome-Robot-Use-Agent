@@ -27616,5 +27616,162 @@
       "Quanquan Peng",
       "Zhuoyuan Wu"
     ]
+  },
+  "https://research.nvidia.com/labs/srl/projects/astranomy/": {
+    "source": "https://research.nvidia.com/labs/srl/projects/astranomy/",
+    "date": "2026-10-14",
+    "date_source": "https://research.nvidia.com/labs/srl/projects/astranomy/",
+    "authors": [
+      "Jenai Xuning Yang",
+      "Ashna Khetan",
+      "Shun Zhang"
+    ],
+    "institutions": [
+      {
+        "name": "NVIDIA",
+        "url": "https://www.nvidia.com/",
+        "logo": "institutions/479f42ca565a.ico",
+        "logo_source": "https://www.nvidia.com/favicon.ico"
+      }
+    ],
+    "publication": {
+      "venue": "CoRL 2026 LBR",
+      "year": 2026,
+      "source": "https://research.nvidia.com/labs/srl/projects/astranomy/"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness"
+    ]
+  },
+  "https://arxiv.org/abs/2611.40331": {
+    "source": "https://arxiv.org/abs/2611.40331",
+    "date": "2026-11-30",
+    "authors": [
+      "Hanxiao Jiang",
+      "Chenhao Hong",
+      "Qinxi Yu",
+      "Yuwen Gong",
+      "Shenlong Wang",
+      "Yunzhu Li"
+    ],
+    "institutions": [
+      {
+        "name": "Columbia University",
+        "url": "https://www.columbia.edu/",
+        "logo": "institutions/2284f72d6e68.png",
+        "logo_source": "https://www.google.com/s2/favicons?domain=www.columbia.edu&sz=64"
+      },
+      {
+        "name": "University of Illinois Urbana-Champaign",
+        "url": "https://illinois.edu/",
+        "logo": "institutions/e3872bf6ec49.ico",
+        "logo_source": "https://cdn.brand.illinois.edu/favicon.ico"
+      }
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.40331"
+    },
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "code-harness",
+      "manipulation",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2606.07723": {
+    "source": "https://arxiv.org/abs/2606.07723",
+    "date": "2026-06-05",
+    "authors": [
+      "Siyi Chen",
+      "Hugo Hadfield",
+      "Alex Zook",
+      "Mikaela Angelina Uy",
+      "Chan Hee Song",
+      "Erwin Coumans",
+      "Xuning Yang",
+      "Faisal Ladhak",
+      "Qing Qu",
+      "Stan Birchfield",
+      "Jonathan Tremblay",
+      "Valts Blukis"
+    ],
+    "institutions": [
+      {
+        "name": "NVIDIA",
+        "url": "https://www.nvidia.com/",
+        "logo": "institutions/479f42ca565a.ico",
+        "logo_source": "https://www.nvidia.com/favicon.ico"
+      },
+      {
+        "name": "University of Michigan",
+        "url": "https://umich.edu/",
+        "logo": "institutions/b6622ce10e35.png"
+      }
+    ],
+    "publication": {
+      "venue": "CoRL",
+      "year": 2026,
+      "source": "https://chicychen.github.io/VoLo/"
+    },
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "static",
+      "interface": "hybrid"
+    },
+    "topics": [
+      "manipulation",
+      "vla-steering",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2512.04069": {
+    "source": "https://arxiv.org/abs/2512.04069",
+    "date": "2025-12-03",
+    "authors": [
+      "Siyi Chen",
+      "Mikaela Angelina Uy",
+      "Chan Hee Song",
+      "Faisal Ladhak",
+      "Adithyavairavan Murali",
+      "Qing Qu",
+      "Stan Birchfield",
+      "Valts Blukis",
+      "Jonathan Tremblay"
+    ],
+    "institutions": [
+      {
+        "name": "University of Michigan",
+        "url": "https://umich.edu/",
+        "logo": "institutions/b6622ce10e35.png"
+      },
+      {
+        "name": "NVIDIA",
+        "url": "https://www.nvidia.com/",
+        "logo": "institutions/479f42ca565a.ico",
+        "logo_source": "https://www.nvidia.com/favicon.ico"
+      }
+    ],
+    "publication": {
+      "venue": "CVPR",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2512.04069"
+    },
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "real-robot"
+    ]
   }
 }

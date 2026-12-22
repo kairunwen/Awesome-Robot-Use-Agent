@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 743)
+        self.assertEqual(total, 748)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -109,7 +109,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Header badges reflect exact Tier 2 totals
         self.assertIn(f'/badge/Resources-{total}-', source)
-        self.assertIn('/badge/Open_Source-96-', source)
+        self.assertIn('/badge/Open_Source-97-', source)
         self.assertIn(f'/badge/Demo-{len(page.select(".entry[data-demo]"))}-', source)
 
         # Top-level MECE H2 groups & nav buttons
@@ -139,9 +139,9 @@ class WebsiteTest(unittest.TestCase):
 
         # Exact section entry counts
         for ident, count in [
-            ('articles', 10),
-            ('papers', 420),
-            ('open-source', 96),
+            ('articles', 11),
+            ('papers', 423),
+            ('open-source', 97),
             ('benchmarks', 128),
             ('social-demos', 62),
             ('learning-resources', 8),
@@ -151,9 +151,10 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(len(page.select(f'#{ident} .entry')), count, ident)
 
         # Articles rendered as reading entries; Blogs restored between Learning Resources and Related Links
-        self.assertEqual(len(page.select('#articles .reading-entry')), 10)
-        self.assertEqual(len(page.select('#articles .reading-resources')), 10)
+        self.assertEqual(len(page.select('#articles .reading-entry')), 11)
+        self.assertEqual(len(page.select('#articles .reading-resources')), 11)
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://yliangwu.github.io/agents-for-dexterous-hands/en.html"]'))
+        self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://research.nvidia.com/labs/srl/projects/astranomy/"]'))
         self.assertEqual([a['href'] for a in page.select('#blogs .entry strong a')], [
             'https://x.com/YusenTheBot/status/2133100146108006495',
             'https://x.com/YusenTheBot/status/2131324410074480797',
@@ -209,12 +210,12 @@ class WebsiteTest(unittest.TestCase):
             'Evaluation & Observability Tooling',
             'Perception, Planning & Control Primitives',
         ])
-        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [38, 12, 19, 4, 23])
+        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [38, 13, 19, 4, 23])
         self.assertEqual([d.has_attr('open') for d in oss_disclosures], [False, False, False, False, False])
         self.assertEqual([b.get_text() for b in page.select('#open-source [data-oss-sort]')], ['Curated', 'Most stars'])
-        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 97)
+        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 98)
         self.assertFalse(page.select('#open-source img[src*="img.shields.io/github/stars/"]'))
-        self.assertEqual(len(page.select('#open-source details.entry-notes')), 68)
+        self.assertEqual(len(page.select('#open-source details.entry-notes')), 69)
 
         # AgenticROS preserves paragraph structure inside hydrated .entry-notes
         agenticros = page.find('span', class_='entry-title', string='AgenticROS').find_parent('details', class_='entry')
@@ -235,6 +236,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/YolandaXZhu/ARISE-harness'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/humanoidintelligence/hiTool'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/graph-robots/open-robot-skills'))
+        self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/openrobokit/roboskills'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/google-deepmind/robotics-antigravity-plugin'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/YidaYang/embodify'))
         self.assertIsNotNone(oss_disclosures[2].find('a', href='https://github.com/google-deepmind/mujoco_warp'))
@@ -262,12 +264,15 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 420)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 423)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 17)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 403)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 403)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 420)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 406)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 406)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 423)
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.23116"]'))
+        self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2611.40331"]'))
+        self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2606.07723"]'))
+        self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2512.04069"]'))
         self.assertEqual([b['data-paper-sub'] for b in page.select('#papers [data-paper-sub]')], ['all', 'surveys', 'methods'])
         self.assertIsNotNone(page.select_one('#paper-facets'))
         self.assertIsNotNone(page.select_one('#benchmark-facets'))

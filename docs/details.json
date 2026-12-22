@@ -406,7 +406,10 @@
     "https://arxiv.org/abs/2612.28589": "Wuhan University uses human-in-the-loop recursive improvement to widen humanoid soccer skill coverage without relying on 150+ GPU-hour single-skill retraining or motion-capture priors.",
     "https://arxiv.org/abs/2612.28251": "CASIA uses Astra multimodal spatial reasoning and selective code-world synthesis to convert monocular egocentric human videos into verified multi-embodiment robot demonstrations.",
     "https://arxiv.org/abs/2606.18363": "<p><strong>Dataset:</strong> Guava-Agent-4B training data contains 1,934 simulated trajectories (including 743 recovery trajectories) with observations, tool calls, execution feedback, and injected-error recovery (<a href=\"https://arxiv.org/html/2606.18363v1#A1\">Construction and filtering</a>).</p>",
-    "https://arxiv.org/abs/2612.23116": "Evaluated on six manipulation tasks requiring mechanical sequencing, alignment, force amplification, and reach extension; completes all six in simulation (446% throughput gain on Ethernet cable unplugging over stock fingers), cuts median peak stress by 91% via FEM feedback, and demonstrates a synthesized gripper mechanism on physical hardware."
+    "https://arxiv.org/abs/2612.23116": "Evaluated on six manipulation tasks requiring mechanical sequencing, alignment, force amplification, and reach extension; completes all six in simulation (446% throughput gain on Ethernet cable unplugging over stock fingers), cuts median peak stress by 91% via FEM feedback, and demonstrates a synthesized gripper mechanism on physical hardware.",
+    "https://arxiv.org/abs/2611.40331": "Discovered policies have a median length of 320 lines using only NumPy, OpenCV, and SciPy, achieving 78.24% average success across all 50 RoboTwin 2.0 tasks (vs. 70.66% for co-trained π0.5) and outperforming neural baselines across 15 real-world tasks at under 19 ms/call on CPU.",
+    "https://arxiv.org/abs/2606.07723": "Introduces Physical Orchestration where timing of tool calls and mid-rollout VLA/WAM interruption matters in a non-pausing world; paired with the RoboVoLo benchmark evaluating common sense, memory/state tracking, complex references, and world knowledge with failure-mode diagnostics.",
+    "https://arxiv.org/abs/2512.04069": "Two-phase DIRL combines demonstrations from single-tool RL specialists and multi-tool frontier traces before continued multi-tool RL exploration, yielding +12% over SFT and +16% over RL on RoboSpatial-Home alongside BLINK, BOP-ASK, and real 7-DOF robot tool execution."
   },
   "benchmarks": {
     "https://github.com/cyanseek/RoboShift/blob/v0.2.0/docs/RoboShift.pdf": "Software connects three separate simulations. A scripted policy that relied on software receipts signed off on all 22 test shifts. It completed 17, and only 3 met the evidence requirements at signing.",
@@ -810,6 +813,10 @@
     "open-robot-skills": {
       "summary": "Feedback, setup & limits",
       "html": "<p><strong>Feedback / workflow:</strong> Each skill bundle packages SKILL.md guidance, canonical scripts, and typed exit_conditions for GaP workflow routing, while closed-loop VLA policies (e.g., pi05-libero, molmoact-libero) live under policies/.</p><p><strong>Setup:</strong> Apache-2.0; clone beside graph-as-policy or set GAP_SKILLS_PATH for automatic discovery without registration flags.</p><p><strong>Limits:</strong> Model-backed perception/planning tool bundles (e.g., cuRobo, SAM 3) require separate environment installs and gated weights where applicable.</p>"
+    },
+    "RoboSkills": {
+      "summary": "Feedback, setup & limits",
+      "html": "<p><strong>Feedback / workflow:</strong> Provides five modular agent workflows (Auto Research, Agent as Policy, Agentic Simulation, Real2Sim, and Motion Generation) designed to reach comparable performance at a fraction of typical coding-agent token cost (e.g., $0.09–$0.16 runs with DeepSeek on RoboDojo and DexYCB).</p><p><strong>Setup:</strong> MIT license; Python 3.10+ maintained by the OpenRoboKit team; individual workflows require their corresponding simulator/rendering backends.</p><p><strong>Limits:</strong> Motion Generation runs purely kinematically without physics simulation; Agentic Simulation workflows assume privileged simulator state.</p>"
     }
   }
 }

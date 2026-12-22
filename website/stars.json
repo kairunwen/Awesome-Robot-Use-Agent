@@ -62,6 +62,11 @@
       "label": "181",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "agibotgeneral/harnessvln": {
+      "count": 32,
+      "label": "32",
+      "updated_at": "2026-12-22T06:50:00+00:00"
+    },
     "ai-nuts/self-shot-code": {
       "count": 8,
       "label": "8",
@@ -167,6 +172,11 @@
       "label": "178",
       "updated_at": "2026-12-21T14:06:57.618091+00:00"
     },
+    "berkeleyautomation/vabar": {
+      "count": 14,
+      "label": "14",
+      "updated_at": "2026-12-21T14:06:57.618091+00:00"
+    },
     "bincequ/roboharness": {
       "count": 578,
       "label": "578",
@@ -226,6 +236,11 @@
       "count": 0,
       "label": "0",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "compass-field/compass": {
+      "count": 7,
+      "label": "7",
+      "updated_at": "2026-12-22T07:20:00+00:00"
     },
     "concept-graphs/concept-graphs": {
       "count": 1007,
@@ -517,10 +532,20 @@
       "label": "138",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "graph-robots/agentic-self-learning": {
+      "count": 13,
+      "label": "13",
+      "updated_at": "2026-12-21T14:06:57.618091+00:00"
+    },
     "graph-robots/graph-as-policy": {
       "count": 253,
       "label": "253",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "graph-robots/open-robot-skills": {
+      "count": 94,
+      "label": "94",
+      "updated_at": "2026-12-21T14:06:57.618091+00:00"
     },
     "graspnet/anygrasp_sdk": {
       "count": 1080,
@@ -717,6 +742,11 @@
       "label": "18",
       "updated_at": "2026-12-21T14:22:00+00:00"
     },
+    "jianghanxiao/pixelcodepolicy": {
+      "count": 114,
+      "label": "114",
+      "updated_at": "2026-12-22T09:39:09.236438+00:00"
+    },
     "jianglongye/dexterous-astra": {
       "count": 123,
       "label": "123",
@@ -726,6 +756,11 @@
       "count": 1,
       "label": "1",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "kaiknower/mobiagent": {
+      "count": 20,
+      "label": "20",
+      "updated_at": "2026-12-22T07:20:00+00:00"
     },
     "kaiknower/roboevo2": {
       "count": 22,
@@ -897,6 +932,11 @@
       "label": "2",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "metacognitionai/navgpt-3": {
+      "count": 134,
+      "label": "134",
+      "updated_at": "2026-12-22T06:50:00+00:00"
+    },
     "mikamikasuki/streamingrua": {
       "count": 26,
       "label": "26",
@@ -972,6 +1012,11 @@
       "label": "32",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "nssmd/roborsi": {
+      "count": 187,
+      "label": "187",
+      "updated_at": "2026-12-22T06:50:00+00:00"
+    },
     "ntumars/contact-harness": {
       "count": 40,
       "label": "40",
@@ -1027,6 +1072,16 @@
       "label": "157",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "nvlabs/robolab": {
+      "count": 689,
+      "label": "689",
+      "updated_at": "2026-12-22T09:39:09.236438+00:00"
+    },
+    "nvlabs/robovolo": {
+      "count": 36,
+      "label": "36",
+      "updated_at": "2026-12-22T09:39:09.236438+00:00"
+    },
     "nvlabs/sage": {
       "count": 462,
       "label": "462",
@@ -1046,6 +1101,11 @@
       "count": 364,
       "label": "364",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "nvlabs/voloagent": {
+      "count": 89,
+      "label": "89",
+      "updated_at": "2026-12-22T09:39:09.236438+00:00"
     },
     "omnilink-tech/omnisim": {
       "count": 200,
@@ -1082,6 +1142,11 @@
       "label": "499",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "openrobokit/roboskills": {
+      "count": 218,
+      "label": "218",
+      "updated_at": "2026-12-22T09:39:09.236438+00:00"
+    },
     "opensensenova/sensenova-roborsi": {
       "count": 1483,
       "label": "1.5k",
@@ -1101,6 +1166,11 @@
       "count": 2,
       "label": "2",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "penn-pal-lab/maestro": {
+      "count": 20,
+      "label": "20",
+      "updated_at": "2026-12-22T07:20:00+00:00"
     },
     "phy17/robosky": {
       "count": 53,
@@ -1547,6 +1617,11 @@
       "label": "32",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "spacetools/spacetools": {
+      "count": 49,
+      "label": "49",
+      "updated_at": "2026-12-22T09:39:09.236438+00:00"
+    },
     "spencerjlsun/ego2robot-sim": {
       "count": 1,
       "label": "1",
@@ -1777,6 +1852,11 @@
       "label": "73",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "yolandaxzhu/arise-harness": {
+      "count": 1,
+      "label": "1",
+      "updated_at": "2026-12-21T14:06:57.618091+00:00"
+    },
     "younghyopark/mjfit": {
       "count": 218,
       "label": "218",
@@ -1851,56 +1931,6 @@
       "count": 2,
       "label": "2",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
-    },
-    "berkeleyautomation/vabar": {
-      "count": 14,
-      "label": "14",
-      "updated_at": "2026-12-21T14:06:57.618091+00:00"
-    },
-    "graph-robots/open-robot-skills": {
-      "count": 94,
-      "label": "94",
-      "updated_at": "2026-12-21T14:06:57.618091+00:00"
-    },
-    "yolandaxzhu/arise-harness": {
-      "count": 1,
-      "label": "1",
-      "updated_at": "2026-12-21T14:06:57.618091+00:00"
-    },
-    "graph-robots/agentic-self-learning": {
-      "count": 13,
-      "label": "13",
-      "updated_at": "2026-12-21T14:06:57.618091+00:00"
-    },
-    "jianghanxiao/pixelcodepolicy": {
-      "count": 114,
-      "label": "114",
-      "updated_at": "2026-12-22T09:39:09.236438+00:00"
-    },
-    "nvlabs/voloagent": {
-      "count": 89,
-      "label": "89",
-      "updated_at": "2026-12-22T09:39:09.236438+00:00"
-    },
-    "nvlabs/robovolo": {
-      "count": 36,
-      "label": "36",
-      "updated_at": "2026-12-22T09:39:09.236438+00:00"
-    },
-    "spacetools/spacetools": {
-      "count": 49,
-      "label": "49",
-      "updated_at": "2026-12-22T09:39:09.236438+00:00"
-    },
-    "openrobokit/roboskills": {
-      "count": 218,
-      "label": "218",
-      "updated_at": "2026-12-22T09:39:09.236438+00:00"
-    },
-    "nvlabs/robolab": {
-      "count": 689,
-      "label": "689",
-      "updated_at": "2026-12-22T09:39:09.236438+00:00"
     }
   }
 }

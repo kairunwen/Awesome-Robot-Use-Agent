@@ -2014,5 +2014,41 @@
   "https://arxiv.org/abs/2512.04069": {
     "image": "previews/spacetools-overview.jpg",
     "source": "https://spacetools.github.io/"
+  },
+  "https://arxiv.org/abs/2610.12424": {
+    "image": "previews/1f80a235a3457f87.jpg",
+    "source": "https://arxiv.org/pdf/2610.12424"
+  },
+  "https://arxiv.org/abs/2610.10787": {
+    "image": "previews/30427144a96a0595.jpg",
+    "source": "https://arxiv.org/pdf/2610.10787"
+  },
+  "https://arxiv.org/abs/2609.15195": {
+    "image": "previews/bdb27523c4347a2c.jpg",
+    "source": "https://arxiv.org/pdf/2609.15195"
+  },
+  "https://arxiv.org/abs/2605.13119": {
+    "image": "previews/78479b1ffc62af42.jpg",
+    "source": "https://arxiv.org/pdf/2605.13119"
+  },
+  "https://arxiv.org/abs/2612.12919": {
+    "image": "previews/e8ce84c14f9fb14b.jpg",
+    "source": "https://arxiv.org/pdf/2612.12919"
+  },
+  "https://arxiv.org/abs/2611.37941": {
+    "image": "previews/1b25073c9596f5a1.jpg",
+    "source": "https://arxiv.org/pdf/2611.37941"
+  },
+  "https://arxiv.org/abs/2610.03476": {
+    "image": "previews/2f6b7d918ad11de6.jpg",
+    "source": "https://arxiv.org/pdf/2610.03476"
+  },
+  "https://arxiv.org/abs/2609.15976": {
+    "image": "previews/a2cd47ffa67f7fc0.jpg",
+    "source": "https://arxiv.org/pdf/2609.15976"
+  },
+  "https://arxiv.org/abs/2511.00917": {
+    "image": "previews/4631b9329e4c240d.jpg",
+    "source": "https://arxiv.org/pdf/2511.00917"
   }
 }

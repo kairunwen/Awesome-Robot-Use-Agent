@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 759)
+        self.assertEqual(total, 760)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -145,7 +145,7 @@ class WebsiteTest(unittest.TestCase):
             ('benchmarks', 128),
             ('social-demos', 63),
             ('learning-resources', 8),
-            ('blogs', 8),
+            ('blogs', 9),
             ('related-links', 11),
         ]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count, ident)
@@ -156,6 +156,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://yliangwu.github.io/agents-for-dexterous-hands/en.html"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://research.nvidia.com/labs/srl/projects/astranomy/"]'))
         self.assertEqual([a['href'] for a in page.select('#blogs .entry strong a')], [
+            'https://kairunwen.github.io/blog/reset-2026.html',
             'https://x.com/YusenTheBot/status/2133100146108006495',
             'https://x.com/YusenTheBot/status/2131324410074480797',
             'https://x.com/JacklouisP/status/2130329499149451609',
@@ -166,7 +167,7 @@ class WebsiteTest(unittest.TestCase):
             'https://yifank.github.io/post-astra-robotics/',
         ])
         self.assertEqual([e['data-date'] for e in page.select('#blogs .entry')], [
-            '2026-12-16', '2026-12-11', '2026-12-08', '2026-12-08', '2026-12-07', '2026-12-04', '2026-12-04', '2026-11-12',
+            '2026-12-22', '2026-12-16', '2026-12-11', '2026-12-08', '2026-12-08', '2026-12-07', '2026-12-04', '2026-12-04', '2026-11-12',
         ])
         self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/from-computer-use-to-robot-use/"]'))
         self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/"]'))

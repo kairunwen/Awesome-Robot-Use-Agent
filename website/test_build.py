@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 746)
+        self.assertEqual(total, 751)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -140,7 +140,7 @@ class WebsiteTest(unittest.TestCase):
         # Exact section entry counts
         for ident, count in [
             ('articles', 10),
-            ('papers', 424),
+            ('papers', 429),
             ('open-source', 96),
             ('benchmarks', 128),
             ('social-demos', 62),
@@ -261,30 +261,44 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 424)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 429)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 17)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 407)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 407)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 424)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 412)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 412)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 429)
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.23116"]'))
-        for landscape_paper, expected_taxonomy in (
+        for added_paper, expected_taxonomy in (
+            ('https://arxiv.org/abs/2612.12919', ('governed', 'static', 'callable-policies')),     # PreFlight
+            ('https://arxiv.org/abs/2611.37941', ('governed', 'static', 'hybrid')),                # COMPASS
             ('https://arxiv.org/abs/2610.12424', ('governed', 'self-evolving', 'code-apis')),      # RoboRSI
             ('https://arxiv.org/abs/2610.10787', ('governed', 'adapted', 'hybrid')),               # NavGPT-3
+            ('https://arxiv.org/abs/2610.03476', ('governed', 'self-evolving', 'callable-policies')),     # MobiAgent
+            ('https://arxiv.org/abs/2609.15976', ('closed-loop', 'adapted', 'code-apis')),         # MessyMem
             ('https://arxiv.org/abs/2609.15195', ('governed', 'static', 'code-apis')),             # HarnessVLN
             ('https://arxiv.org/abs/2605.13119', ('closed-loop', 'adapted', 'callable-policies')), # VLAs-as-Tools
+            ('https://arxiv.org/abs/2511.00917', ('closed-loop', 'static', 'code-apis')),          # MAESTRO
         ):
-            paper_link = page.select_one(f'#papers .reading-entry a[href="{landscape_paper}"]')
-            self.assertIsNotNone(paper_link, landscape_paper)
+            paper_link = page.select_one(f'#papers .reading-entry a[href="{added_paper}"]')
+            self.assertIsNotNone(paper_link, added_paper)
             card = paper_link.find_parent(class_='reading-entry')
             self.assertEqual(
                 (card['data-execution'], card['data-evolution'], card['data-interface']),
                 expected_taxonomy,
-                landscape_paper,
+                added_paper,
             )
         navgpt3 = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2610.10787"]').find_parent(class_='reading-entry')
         self.assertEqual(navgpt3['data-has-data'], 'true')
         self.assertIsNotNone(navgpt3.find('a', href='https://huggingface.co/datasets/ZGZzz/NavGPT-3-website-media/tree/main/evaluation'))
         self.assertIsNotNone(navgpt3.find('a', href='https://huggingface.co/Metacognition-AI'))
+        mobiagent = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2610.03476"]').find_parent(class_='reading-entry')
+        self.assertIsNotNone(mobiagent.find('a', href='https://huggingface.co/Liukaikai/MobiAgent'))
+        for corl_paper in (
+            'https://arxiv.org/abs/2610.03476',
+            'https://arxiv.org/abs/2609.15976',
+            'https://arxiv.org/abs/2511.00917',
+        ):
+            corl_card = page.select_one(f'#papers .reading-entry a[href="{corl_paper}"]').find_parent(class_='reading-entry')
+            self.assertEqual(corl_card.select_one('.reading-publication dd').get_text(), 'CoRL 2026', corl_paper)
         self.assertEqual([b['data-paper-sub'] for b in page.select('#papers [data-paper-sub]')], ['all', 'surveys', 'methods'])
         self.assertIsNotNone(page.select_one('#paper-facets'))
         self.assertIsNotNone(page.select_one('#benchmark-facets'))

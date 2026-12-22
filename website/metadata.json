@@ -27816,5 +27816,214 @@
       "vla-steering",
       "real-robot"
     ]
+  },
+  "https://arxiv.org/abs/2612.12919": {
+    "source": "https://arxiv.org/abs/2612.12919",
+    "date": "2026-12-08",
+    "date_source": "https://arxiv.org/abs/2612.12919",
+    "authors": [
+      "Dongting Li",
+      "Zipeng Ye",
+      "Yuchen Xie"
+    ],
+    "institutions": [
+      {
+        "name": "Meituan",
+        "url": "https://www.meituan.com/",
+        "logo": "institutions/044381bb40da.ico",
+        "logo_source": "https://s3plus.meituan.net/v1/mss_e2821d7f0cfe4ac1bf9202ecf9590e67/cdn-prod/file:1040877d/favicon-mt.ico"
+      },
+      {
+        "name": "Tsinghua University",
+        "url": "https://www.tsinghua.edu.cn/",
+        "logo": "institutions/896430aee7f5.ico",
+        "logo_source": "https://www.tsinghua.edu.cn/favicon.ico"
+      }
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.12919"
+    },
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "static",
+      "interface": "callable-policies"
+    },
+    "topics": [
+      "manipulation",
+      "vla-steering",
+      "safety-verification"
+    ]
+  },
+  "https://arxiv.org/abs/2611.37941": {
+    "source": "https://arxiv.org/abs/2611.37941",
+    "date": "2026-11-27",
+    "date_source": "https://arxiv.org/abs/2611.37941",
+    "authors": [
+      "Xiaoshen Han",
+      "Jiahang Cao",
+      "Xinghang Li",
+      "Tao Kong",
+      "Hang Lai",
+      "Weinan Zhang"
+    ],
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "url": "https://www.sjtu.edu.cn/",
+        "logo": "institutions/18ff21907047.png",
+        "logo_source": "https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png"
+      },
+      {
+        "name": "Xiaomi Robotics",
+        "url": "https://www.mi.com/",
+        "logo": "institutions/534dd41608e4.ico",
+        "logo_source": "https://s01.mifile.cn/favicon.ico"
+      }
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2611.37941"
+    },
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "static",
+      "interface": "hybrid"
+    },
+    "topics": [
+      "manipulation",
+      "vla-steering",
+      "humanoid-dexterous",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2610.03476": {
+    "source": "https://arxiv.org/abs/2610.03476",
+    "date": "2026-10-02",
+    "date_source": "https://arxiv.org/abs/2610.03476",
+    "authors": [
+      "Chenzhi Liu",
+      "Yue Zhang",
+      "Jiehong Lin",
+      "Jianan Wang",
+      "Bo Wang",
+      "Zhongrui Wang",
+      "Xiaojuan Qi"
+    ],
+    "institutions": [
+      {
+        "name": "The University of Hong Kong",
+        "url": "https://www.hku.hk/",
+        "logo": "institutions/d8645ef2ec72.png",
+        "logo_source": "https://www.hku.hk/etc.clientlibs/hkucms/clientlibs/clientlib-site/resources/icon-192x192.png"
+      },
+      {
+        "name": "Astribot"
+      },
+      {
+        "name": "Southern University of Science and Technology",
+        "url": "https://www.sustech.edu.cn/",
+        "logo": "institutions/452a0126d456.ico",
+        "logo_source": "https://www.sustech.edu.cn/static/images/favicon.ico"
+      }
+    ],
+    "publication": {
+      "venue": "CoRL",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2610.03476"
+    },
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "self-evolving",
+      "interface": "callable-policies"
+    },
+    "topics": [
+      "manipulation",
+      "navigation",
+      "self-evolution",
+      "vla-steering",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2609.15976": {
+    "source": "https://arxiv.org/abs/2609.15976",
+    "date": "2026-09-14",
+    "date_source": "https://arxiv.org/abs/2609.15976",
+    "authors": [
+      "Anuva Banwasi",
+      "William Muckelroy III",
+      "Priya Sundaresan",
+      "Linfeng Zhao",
+      "Jeannette Bohg",
+      "Cherie Ho"
+    ],
+    "institutions": [
+      {
+        "name": "Stanford University",
+        "url": "https://www.stanford.edu/",
+        "logo": "institutions/eccb970ba1ac.ico",
+        "logo_source": "https://www.stanford.edu/favicon.ico?favicon.1h-97ahdncqw4.ico?dpl=e0307e29a4bd0658de805e4bf8025919a41623ccc5ec3da1d44b234ab20d3abc366161336638666139306335393630303039373562383736"
+      }
+    ],
+    "publication": {
+      "venue": "CoRL",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2609.15976"
+    },
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "navigation",
+      "real2sim-world",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2511.00917": {
+    "source": "https://arxiv.org/abs/2511.00917",
+    "date": "2025-11-02",
+    "date_source": "https://arxiv.org/abs/2511.00917",
+    "authors": [
+      "Junyao Shi",
+      "Rujia Yang",
+      "Kaitian Chao",
+      "Selina Bingqing Wan",
+      "Yifei Shao",
+      "Jiahui Lei",
+      "Jianing Qian",
+      "Long Le",
+      "Pratik Chaudhari",
+      "Kostas Daniilidis",
+      "Chuan Wen",
+      "Dinesh Jayaraman"
+    ],
+    "institutions": [
+      {
+        "name": "University of Pennsylvania",
+        "url": "https://www.upenn.edu/",
+        "logo": "institutions/49a8e9efe60f.png",
+        "logo_source": "https://www.google.com/s2/favicons?domain=www.upenn.edu&sz=64"
+      }
+    ],
+    "publication": {
+      "venue": "CoRL",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2511.00917"
+    },
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "static",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "real-robot"
+    ]
   }
 }

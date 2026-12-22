@@ -1886,6 +1886,21 @@
       "count": 187,
       "label": "187",
       "updated_at": "2026-12-22T06:50:00+00:00"
+    },
+    "compass-field/compass": {
+      "count": 7,
+      "label": "7",
+      "updated_at": "2026-12-22T07:20:00+00:00"
+    },
+    "kaiknower/mobiagent": {
+      "count": 20,
+      "label": "20",
+      "updated_at": "2026-12-22T07:20:00+00:00"
+    },
+    "penn-pal-lab/maestro": {
+      "count": 20,
+      "label": "20",
+      "updated_at": "2026-12-22T07:20:00+00:00"
     }
   }
 }

@@ -2707,6 +2707,36 @@
       "url": "https://openalex.org/W7161145657",
       "title": "Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models",
       "updated_at": "2026-12-22T06:50:00+00:00"
+    },
+    "ARXIV:2612.12919": {
+      "count": 1,
+      "url": "https://openalex.org/W7250123352",
+      "title": "PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies",
+      "updated_at": "2026-12-22T07:20:00+00:00"
+    },
+    "ARXIV:2611.37941": {
+      "count": 1,
+      "url": "https://openalex.org/W7241601559",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "updated_at": "2026-12-22T07:20:00+00:00"
+    },
+    "ARXIV:2610.03476": {
+      "count": 8,
+      "url": "https://openalex.org/W7220437059",
+      "title": "MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation",
+      "updated_at": "2026-12-22T07:20:00+00:00"
+    },
+    "ARXIV:2609.15976": {
+      "count": 13,
+      "url": "https://openalex.org/W7213263714",
+      "title": "MessyMem: Learning-from-Doing Memory for Mobile Manipulation",
+      "updated_at": "2026-12-22T07:20:00+00:00"
+    },
+    "ARXIV:2511.00917": {
+      "count": 22,
+      "url": "https://openalex.org/W4416433219",
+      "title": "MAESTRO: Orchestrating Robotics Modules with Coding Agents for Zero-Shot Generalist Robots",
+      "updated_at": "2026-12-22T07:20:00+00:00"
     }
   }
 }

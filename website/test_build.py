@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 749)
+        self.assertEqual(total, 750)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -82,7 +82,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertTrue(demos_path.is_file())
         demos_text = demos_path.read_text(encoding='utf-8')
         demos_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(demos_text), 'html.parser')
-        self.assertEqual(len(demos_dom.select('.demo-gallery-card')), 62)
+        self.assertEqual(len(demos_dom.select('.demo-gallery-card')), 63)
         self.assertNotIn('src="assets/', demos_text)
         self.assertIn('src="../assets/', demos_text)
         self.assertIn('docs/social-demos.md', raw_readme)
@@ -143,7 +143,7 @@ class WebsiteTest(unittest.TestCase):
             ('papers', 424),
             ('open-source', 97),
             ('benchmarks', 128),
-            ('social-demos', 62),
+            ('social-demos', 63),
             ('learning-resources', 8),
             ('blogs', 8),
             ('related-links', 11),
@@ -400,7 +400,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#social-demos #demo-order'))
         self.assertIsNotNone(page.select_one('#social-demos #demo-task'))
         cards = page.select('#social-demos .demo-card')
-        self.assertEqual(len(cards), 62)
+        self.assertEqual(len(cards), 63)
         self.assertEqual(len(page.select('.demo-grid')), 3)
         self.assertEqual({e['data-demo'] for e in page.select('.entry[data-demo]')}, {'real', 'simulation', 'perception'})
         self.assertEqual({e['data-demo-intro'] for e in page.select('[data-demo-intro]')}, {'real', 'simulation', 'perception'})

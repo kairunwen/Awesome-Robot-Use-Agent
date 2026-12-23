@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 763)
+        self.assertEqual(total, 791)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -109,7 +109,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Header badges reflect exact Tier 2 totals
         self.assertIn(f'/badge/Resources-{total}-', source)
-        self.assertIn('/badge/Open_Source-99-', source)
+        self.assertIn('/badge/Open_Source-103-', source)
         self.assertIn(f'/badge/Demo-{len(page.select(".entry[data-demo]"))}-', source)
 
         # Top-level MECE H2 groups & nav buttons
@@ -140,9 +140,9 @@ class WebsiteTest(unittest.TestCase):
         # Exact section entry counts
         for ident, count in [
             ('articles', 11),
-            ('papers', 433),
-            ('open-source', 99),
-            ('benchmarks', 129),
+            ('papers', 451),
+            ('open-source', 103),
+            ('benchmarks', 135),
             ('social-demos', 63),
             ('learning-resources', 8),
             ('blogs', 9),
@@ -211,12 +211,12 @@ class WebsiteTest(unittest.TestCase):
             'Evaluation & Observability Tooling',
             'Perception, Planning & Control Primitives',
         ])
-        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [38, 14, 20, 4, 23])
+        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [40, 15, 21, 4, 23])
         self.assertEqual([d.has_attr('open') for d in oss_disclosures], [False, False, False, False, False])
         self.assertEqual([b.get_text() for b in page.select('#open-source [data-oss-sort]')], ['Curated', 'Most stars'])
-        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 100)
+        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 104)
         self.assertFalse(page.select('#open-source img[src*="img.shields.io/github/stars/"]'))
-        self.assertEqual(len(page.select('#open-source details.entry-notes')), 71)
+        self.assertEqual(len(page.select('#open-source details.entry-notes')), 75)
 
         # AgenticROS preserves paragraph structure inside hydrated .entry-notes
         agenticros = page.find('span', class_='entry-title', string='AgenticROS').find_parent('details', class_='entry')
@@ -227,8 +227,13 @@ class WebsiteTest(unittest.TestCase):
             self.assertNotIn(removed_name, oss_text)
         self.assertIsNone(page.select_one('#open-source a[href="https://github.com/stacx-lab/kinex"]'))
         self.assertIsNone(page.select_one('#open-source a[href="https://github.com/KevinXu02/aha-3d"]'))
+        self.assertIsNone(page.select_one('#open-source a[href="https://github.com/boss-server-ops/LiveRUA"]'))
 
         # Spot-check key Open Source entries across all 5 groups
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/autonomous-ai/physical-ai'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/eust-w/opengeniemaster'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/wendylabsinc/WendyOS'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/Corebrum/corebrum-synapse'))
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/OpenDCAI/Robodive'))
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/Agentic-Intelligence-Lab/CleanRUA'))
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/Luban-Agents/Luban'))
@@ -240,7 +245,9 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/openrobokit/roboskills'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/google-deepmind/robotics-antigravity-plugin'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/YidaYang/embodify'))
+        self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/Extelligence-ai/bagel'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/wise-vision/ros2_mcp'))
+        self.assertIsNotNone(oss_disclosures[2].find('a', href='https://github.com/embodied-ai-nexus/Eden'))
         self.assertIsNotNone(oss_disclosures[2].find('a', href='https://github.com/google-deepmind/mujoco_warp'))
         self.assertIsNotNone(oss_disclosures[2].find('a', href='https://github.com/NVlabs/sage'))
         self.assertIsNotNone(oss_disclosures[2].find('a', href='https://github.com/real2gym/Real2Gym'))
@@ -267,11 +274,26 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 433)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 17)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 416)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 416)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 433)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 451)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 18)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 433)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 433)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 451)
+        for new_paper in (
+            'https://arxiv.org/abs/2612.33998',  # Where Thought Meets the World (Survey)
+            'https://arxiv.org/abs/2612.37232',  # StreamingRUA
+            'https://arxiv.org/abs/2612.37035',  # TouchICL
+            'https://arxiv.org/abs/2612.36946',  # VSAP
+            'https://arxiv.org/abs/2612.36461',  # FlashRobo
+            'https://arxiv.org/abs/2612.36391',  # ForceDuplex
+            'https://arxiv.org/abs/2612.36163',  # HomeBody
+            'https://arxiv.org/abs/2612.36158',  # LongRua-Mech
+            'https://arxiv.org/abs/2612.35514',  # SIMON
+            'https://arxiv.org/abs/2612.35204',  # HoloAgent-1
+            'https://arxiv.org/abs/2612.34811',  # LiveRUA
+            'https://arxiv.org/abs/2612.33800',  # PRIME
+        ):
+            self.assertIsNotNone(page.select_one(f'#papers .reading-entry a[href="{new_paper}"]'), new_paper)
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.35146"]'))
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.23116"]'))
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2611.40331"]'))
@@ -333,11 +355,20 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('Show-Harness Data', show_harness.select_one('.reading-details').get_text())
         self.assertIn('GUMI demonstration collection', show_harness.get_text())
 
-        # Benchmarks unified SSOT (129 entries, 128 covers, all 17+3 migrated + VABAR + RUA-Arena present)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 129)
-        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 128)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 129)
-        self.assertIsNotNone(page.select_one('#benchmarks .reading-entry a[href="https://arxiv.org/abs/2612.37516"]'))
+        # Benchmarks unified SSOT (135 entries, 134 covers, including RUA-Arena + Talk2Switch + BoTBench + Embodied Studio + RoboNemesis + RoamBench + EmbodiGrade)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 135)
+        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 134)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 135)
+        for new_bench in (
+            'https://arxiv.org/abs/2612.37516',  # RUA-Arena
+            'https://arxiv.org/abs/2612.37610',  # Speak, Plan, Switch
+            'https://arxiv.org/abs/2612.37604',  # Body-of-Thought
+            'https://arxiv.org/abs/2612.36406',  # RoamBench
+            'https://arxiv.org/abs/2612.35259',  # RoboNemesis
+            'https://arxiv.org/abs/2612.34004',  # EmbodiGrade
+            'https://arxiv.org/abs/2612.33569',  # Embodied Studio
+        ):
+            self.assertIsNotNone(page.select_one(f'#benchmarks .reading-entry a[href="{new_bench}"]'), new_bench)
         self.assertIsNotNone(page.select_one('#benchmarks .reading-entry a[href="https://arxiv.org/abs/2611.06881"]'))
         self.assertFalse(page.select('#benchmarks .preview-table'))
         for migrated_href in (

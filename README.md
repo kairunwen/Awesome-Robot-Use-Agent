@@ -673,6 +673,7 @@ Standalone agent harnesses, skills, MCP servers, simulators, evaluation tooling,
 |**agent-home-robot-hub**|Sensor-onboarding skill and Embodied Feedback Harness for ROS 2 home-robot observation pipelines|Agent Skill (`SKILL.md`) with observation contract and Python JSONL metadata validator|[Project](https://ianhequn.github.io/agent-home-robot-hub/skills/sensor-onboarding/?lang=en) · [Code](https://github.com/ianhequn/agent-home-robot-hub)|
 |**spinecord**|Local MCP runtime connecting model clients to LEGO EV3 and simulated twins|Bounded moves, stop conditions, and robot state over MCP|[Code](https://github.com/JairoTorregrosa/spinecord) · [Hardware test log](https://github.com/JairoTorregrosa/spinecord/blob/main/docs/hardware-log.md)|
 |**Embodify**|Robot MCP server and skills for existing general-purpose agents|MCP observation and motion tools; local or remote simulator backends|[Code](https://github.com/YidaYang/embodify) · [Backends and setup](https://github.com/YidaYang/embodify#backends) · [License](https://github.com/YidaYang/embodify/blob/main/LICENSE)|
+|**itwalks**|Agent skill that designs small legged robots and finds out in simulation whether they walk and which hobby servos they need|`SKILL.md` with a Python CLI over MuJoCo; reads JSON, URDF, or MJCF and exports a 3D page, report, and Arduino sketch (simulation only so far)|[Project](https://abdumutalipabay0.github.io/itwalks/) · [Code](https://github.com/abdumutalipabay0/itwalks)|
 
 </details>
 

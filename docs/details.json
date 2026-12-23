@@ -831,6 +831,10 @@
     "Any4LeRobot": {
       "summary": "Feedback, setup & limits",
       "html": "<p><strong>Feedback / workflow:</strong> Data-preparation utility suite converting Open X-Embodiment, AgiBot-World, RoboMIND, LIBERO, and RoboCasa into LeRobotDataset formats (v1.6 ↔ v2.0 ↔ v2.1 ↔ v3.0) or exporting LeRobot back to RLDS, plus a Generic Converter for custom datasets.</p><p><strong>Setup:</strong> MIT license; modular per-converter Python scripts compatible with LeRobotDataset v3.0.</p><p><strong>Limits:</strong> Data conversion and versioning toolkit only—agent orchestration, policy training, and robot control must be supplied separately; some planned tutorial/MultiLeRobotDataset items remain in progress.</p>"
+    },
+    "ROS2 MCP": {
+      "summary": "Feedback, setup & limits",
+      "html": "<p><strong>Feedback / workflow:</strong> Connects MCP clients directly to ROS 2 Humble and Jazzy graphs via <code>rclpy</code> (without rosbridge), exposing 24 tools for topic/service/action discovery, single- and multi-topic pub/sub, full action lifecycles (goal, result, feedback, status, cancel), and PNG rendering of camera images, occupancy-grid maps, and point-cloud bird's-eye views.</p><p><strong>Setup:</strong> MPL-2.0 license; runs via Docker (<code>wisevision/ros2_mcp</code>) or <code>uvx</code> on a ROS 2 environment over stdio, Streamable HTTP, or SSE, with an optional fail-closed read-only mode (<code>ROS2_MCP_READONLY=1</code>).</p><p><strong>Limits:</strong> ROS 2 only (no ROS 1); dedicated node, parameter, and TF tools and Streamable HTTP authentication remain roadmap items; task planning and outcome verification depend on the connected agent.</p>"
     }
   }
 }

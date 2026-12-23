@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 762)
+        self.assertEqual(total, 763)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -142,7 +142,7 @@ class WebsiteTest(unittest.TestCase):
             ('articles', 11),
             ('papers', 433),
             ('open-source', 99),
-            ('benchmarks', 128),
+            ('benchmarks', 129),
             ('social-demos', 63),
             ('learning-resources', 8),
             ('blogs', 9),
@@ -333,10 +333,11 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('Show-Harness Data', show_harness.select_one('.reading-details').get_text())
         self.assertIn('GUMI demonstration collection', show_harness.get_text())
 
-        # Benchmarks unified SSOT (128 entries, 127 covers, all 17+3 migrated + VABAR present)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 128)
-        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 127)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 128)
+        # Benchmarks unified SSOT (129 entries, 128 covers, all 17+3 migrated + VABAR + RUA-Arena present)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 129)
+        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 128)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 129)
+        self.assertIsNotNone(page.select_one('#benchmarks .reading-entry a[href="https://arxiv.org/abs/2612.37516"]'))
         self.assertIsNotNone(page.select_one('#benchmarks .reading-entry a[href="https://arxiv.org/abs/2611.06881"]'))
         self.assertFalse(page.select('#benchmarks .preview-table'))
         for migrated_href in (

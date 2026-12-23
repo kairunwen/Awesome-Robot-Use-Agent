@@ -28267,5 +28267,75 @@
     "authors": [
       "Kairun Wen"
     ]
+  },
+  "https://arxiv.org/abs/2612.37516": {
+    "source": "https://arxiv.org/abs/2612.37516",
+    "date": "2026-12-22",
+    "date_source": "https://arxiv.org/abs/2612.37516",
+    "authors": [
+      "Xingwu Zhang",
+      "Jingyi Zhang",
+      "Yuxi Wei",
+      "Fan Feng",
+      "Duanyang Du",
+      "Changxu Wei",
+      "Zhiyu Zheng",
+      "Dongzhou Cheng",
+      "Xiaojuan Qi",
+      "Jiangning Zhang",
+      "Jiaxing Huang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.37516"
+    },
+    "institutions": [
+      {
+        "name": "The Hong Kong Polytechnic University",
+        "url": "https://www.polyu.edu.hk/",
+        "logo": "institutions/2611.10748.ico",
+        "logo_source": "https://www.polyu.edu.hk/-/media/department/home/setting/favicon.ico?rev=3645ae56c1674f7ba7ff351ec16123df&hash=362CCC9C57A3CEBB5D28EEA507E98503"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "url": "https://www.ntu.edu.sg/",
+        "logo": "institutions/e6e97fc8806a.png",
+        "logo_source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/favicon.png"
+      },
+      {
+        "name": "The University of Hong Kong",
+        "url": "https://www.hku.hk/",
+        "logo": "institutions/d8645ef2ec72.png",
+        "logo_source": "https://www.hku.hk/etc.clientlibs/hkucms/clientlibs/clientlib-site/resources/icon-192x192.png"
+      },
+      {
+        "name": "The Chinese University of Hong Kong",
+        "url": "https://www.cuhk.edu.hk/",
+        "logo": "institutions/019914e9f09f.ico",
+        "logo_source": "https://www.cuhk.edu.hk/favicon.ico"
+      },
+      {
+        "name": "University of Aberdeen",
+        "url": "https://www.abdn.ac.uk/"
+      },
+      {
+        "name": "Shanghai Innovation Institute",
+        "url": "https://www.sii.edu.cn/",
+        "logo": "institutions/bed28e8b6550.ico",
+        "logo_source": "https://www.sii.edu.cn/_upload/tpl/00/09/9/template9/favicon.ico"
+      },
+      {
+        "name": "Zhejiang University",
+        "url": "https://www.zju.edu.cn/",
+        "logo": "institutions/0ee75557079d.ico",
+        "logo_source": "https://www.zju.edu.cn/_upload/tpl/0b/bf/3007/template3007/favicon.ico"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "self-evolution",
+      "code-harness"
+    ]
   }
 }

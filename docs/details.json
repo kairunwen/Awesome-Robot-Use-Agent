@@ -827,6 +827,10 @@
     "RoboSkills": {
       "summary": "Feedback, setup & limits",
       "html": "<p><strong>Feedback / workflow:</strong> Provides five modular agent workflows (Auto Research, Agent as Policy, Agentic Simulation, Real2Sim, and Motion Generation) designed to reach comparable performance at a fraction of typical coding-agent token cost (e.g., $0.09–$0.16 runs with DeepSeek on RoboDojo and DexYCB).</p><p><strong>Setup:</strong> MIT license; Python 3.10+ maintained by the OpenRoboKit team; individual workflows require their corresponding simulator/rendering backends.</p><p><strong>Limits:</strong> Motion Generation runs purely kinematically without physics simulation; Agentic Simulation workflows assume privileged simulator state.</p>"
+    },
+    "Any4LeRobot": {
+      "summary": "Feedback, setup & limits",
+      "html": "<p><strong>Feedback / workflow:</strong> Data-preparation utility suite converting Open X-Embodiment, AgiBot-World, RoboMIND, LIBERO, and RoboCasa into LeRobotDataset formats (v1.6 ↔ v2.0 ↔ v2.1 ↔ v3.0) or exporting LeRobot back to RLDS, plus a Generic Converter for custom datasets.</p><p><strong>Setup:</strong> MIT license; modular per-converter Python scripts compatible with LeRobotDataset v3.0.</p><p><strong>Limits:</strong> Data conversion and versioning toolkit only—agent orchestration, policy training, and robot control must be supplied separately; some planned tutorial/MultiLeRobotDataset items remain in progress.</p>"
     }
   }
 }

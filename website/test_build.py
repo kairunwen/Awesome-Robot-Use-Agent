@@ -109,7 +109,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Header badges reflect exact Tier 2 totals
         self.assertIn(f'/badge/Resources-{total}-', source)
-        self.assertIn('/badge/Open_Source-104-', source)
+        self.assertIn('/badge/Open_Source-107-', source)
         self.assertIn(f'/badge/Demo-{len(page.select(".entry[data-demo]"))}-', source)
 
         # Top-level MECE H2 groups & nav buttons
@@ -141,8 +141,8 @@ class WebsiteTest(unittest.TestCase):
         for ident, count in [
             ('articles', 11),
             ('papers', 453),
-            ('open-source', 104),
-            ('benchmarks', 136),
+            ('open-source', 107),
+            ('benchmarks', 133),
             ('social-demos', 63),
             ('learning-resources', 8),
             ('blogs', 9),
@@ -211,19 +211,19 @@ class WebsiteTest(unittest.TestCase):
             'Evaluation & Observability Tooling',
             'Perception, Planning & Control Primitives',
         ])
-        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [40, 16, 21, 4, 23])
+        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [40, 16, 21, 7, 23])
         self.assertEqual([d.has_attr('open') for d in oss_disclosures], [False, False, False, False, False])
         self.assertEqual([b.get_text() for b in page.select('#open-source [data-oss-sort]')], ['Curated', 'Most stars'])
-        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 105)
+        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 108)
         self.assertFalse(page.select('#open-source img[src*="img.shields.io/github/stars/"]'))
-        self.assertEqual(len(page.select('#open-source details.entry-notes')), 76)
+        self.assertEqual(len(page.select('#open-source details.entry-notes')), 79)
 
         # AgenticROS preserves paragraph structure inside hydrated .entry-notes
         agenticros = page.find('span', class_='entry-title', string='AgenticROS').find_parent('details', class_='entry')
         self.assertEqual(len(agenticros.select('.entry-notes p')), 3)
-        # Deduped papers (Kinex, AHa-3D) and migrated benchmarks (OlympicBench, EmbodiedOSWorld, Inkling) no longer duplicated in Open Source
+        # Deduped papers (Kinex, AHa-3D) and migrated benchmarks (OlympicBench, EmbodiedOSWorld) no longer duplicated in Open Source
         oss_text = page.select_one('#open-source').get_text()
-        for removed_name in ('OlympicBench', 'EmbodiedOSWorld', 'Inkling Robotics Leaderboard'):
+        for removed_name in ('OlympicBench', 'EmbodiedOSWorld'):
             self.assertNotIn(removed_name, oss_text)
         self.assertIsNone(page.select_one('#open-source a[href="https://github.com/stacx-lab/kinex"]'))
         self.assertIsNone(page.select_one('#open-source a[href="https://github.com/KevinXu02/aha-3d"]'))
@@ -260,6 +260,9 @@ class WebsiteTest(unittest.TestCase):
             [el['data-stars-url'] for el in real2gym.select('.project-stars[data-stars-url]')],
             ['https://img.shields.io/github/stars/real2gym/Real2Gym.json', 'https://img.shields.io/github/stars/real2gym/R2G_Agent.json'],
         )
+        self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/Littleor/RUA-Leaderboards'))
+        self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/benchflow-ai/robouse'))
+        self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/robojongit/thinkopenrobots'))
         self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/Agentic-Intelligence-Lab/ruaboard'))
         self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/robocurve/inspect-robots'))
         self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/allenai/vla-evaluation-harness'))
@@ -358,12 +361,11 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('Show-Harness Data', show_harness.select_one('.reading-details').get_text())
         self.assertIn('GUMI demonstration collection', show_harness.get_text())
 
-        # Benchmarks unified SSOT (136 entries, 135 covers, including RUA Leaderboards + RUA-Arena + Talk2Switch + BoTBench + Embodied Studio + RoboNemesis + RoamBench + EmbodiGrade)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 136)
-        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 135)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 136)
+        # Benchmarks unified SSOT (133 entries, 133 covers — 100% covers after moving pure non-paper leaderboards to Open Source Evaluation & Observability Tooling)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 133)
+        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 133)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 133)
         for new_bench in (
-            'https://littleor.github.io/RUA-Leaderboards/',  # RUA Leaderboards
             'https://arxiv.org/abs/2612.37516',  # RUA-Arena
             'https://arxiv.org/abs/2612.37610',  # Speak, Plan, Switch
             'https://arxiv.org/abs/2612.37604',  # Body-of-Thought
@@ -395,7 +397,6 @@ class WebsiteTest(unittest.TestCase):
             'https://arxiv.org/abs/2603.11975',  # HomeSafe-Bench
             'https://olympicbench.com',          # OlympicBench
             'https://embodiedos.world/',         # EmbodiedOSWorld
-            'https://thinkopenrobots.com/',      # Inkling Robotics Leaderboard
         ):
             self.assertIsNotNone(page.select_one(f'#benchmarks .reading-entry a[href="{migrated_href}"]'), migrated_href)
 

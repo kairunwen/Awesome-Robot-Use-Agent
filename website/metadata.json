@@ -6875,30 +6875,6 @@
       "humanoid-dexterous"
     ]
   },
-  "https://robouse.ai/hub/leaderboard/": {
-    "date": "2026-10-15",
-    "source": "https://robouse.ai/hub/leaderboard/data.json",
-    "date_source": "https://robouse.ai/hub/leaderboard/",
-    "publication": {
-      "venue": "Leaderboard",
-      "year": 2026,
-      "source": "https://robouse.ai/hub/leaderboard/",
-      "checked_at": "2026-10-23"
-    },
-    "implementation_source": "https://github.com/benchflow-ai/robouse",
-    "institutions": [
-      {
-        "name": "BenchFlow",
-        "url": "https://www.benchflow.ai/",
-        "logo": "institutions/069aebad7126.png",
-        "logo_source": "https://www.benchflow.ai/favicon.png"
-      }
-    ],
-    "topics": [
-      "vla-steering",
-      "code-harness"
-    ]
-  },
   "https://arxiv.org/abs/2610.20442": {
     "date": "2026-10-14",
     "authors": [
@@ -27448,22 +27424,6 @@
       "real2sim-world"
     ]
   },
-  "https://thinkopenrobots.com/": {
-    "date": "2026-11-25",
-    "date_source": "https://github.com/robojongit/thinkopenrobots",
-    "authors": [
-      "robojongit"
-    ],
-    "institutions": [],
-    "publication": {
-      "venue": "Open-source benchmark",
-      "year": 2026,
-      "source": "https://github.com/robojongit/thinkopenrobots"
-    },
-    "topics": [
-      "code-harness"
-    ]
-  },
   "https://arxiv.org/abs/2612.23116": {
     "source": "https://arxiv.org/abs/2612.23116",
     "date": "2026-12-14",
@@ -29542,31 +29502,6 @@
       "manipulation",
       "safety-verification",
       "vla-steering"
-    ]
-  },
-  "https://littleor.github.io/RUA-Leaderboards/": {
-    "source": "https://littleor.github.io/RUA-Leaderboards/",
-    "date": "2026-12-23",
-    "date_source": "https://github.com/Littleor/RUA-Leaderboards",
-    "authors": [
-      "Dengming Zhang"
-    ],
-    "publication": {
-      "venue": "Live leaderboard",
-      "year": 2026,
-      "source": "https://littleor.github.io/RUA-Leaderboards/"
-    },
-    "institutions": [
-      {
-        "name": "Shanghai Jiao Tong University",
-        "url": "https://www.sjtu.edu.cn/",
-        "logo": "institutions/18ff21907047.png",
-        "logo_source": "https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png"
-      }
-    ],
-    "topics": [
-      "manipulation",
-      "code-harness"
     ]
   }
 }

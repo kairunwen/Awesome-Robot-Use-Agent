@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 792)
+        self.assertEqual(total, 794)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -140,7 +140,7 @@ class WebsiteTest(unittest.TestCase):
         # Exact section entry counts
         for ident, count in [
             ('articles', 11),
-            ('papers', 451),
+            ('papers', 453),
             ('open-source', 104),
             ('benchmarks', 135),
             ('social-demos', 63),
@@ -275,12 +275,14 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 451)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 453)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 18)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 433)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 433)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 451)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 435)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 435)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 453)
         for new_paper in (
+            'https://arxiv.org/abs/2612.39739',  # The Harness
+            'https://arxiv.org/abs/2612.38661',  # Robo-Pi
             'https://arxiv.org/abs/2612.33998',  # Where Thought Meets the World (Survey)
             'https://arxiv.org/abs/2612.37232',  # StreamingRUA
             'https://arxiv.org/abs/2612.37035',  # TouchICL

@@ -438,9 +438,9 @@
       "updated_at": "2026-12-23T17:35:00+00:00"
     },
     "evolvinglmms-lab/the-harness": {
-      "count": 237,
-      "label": "237",
-      "updated_at": "2026-12-21T08:28:26.644237+00:00"
+      "count": 238,
+      "label": "238",
+      "updated_at": "2026-12-24T05:58:00+00:00"
     },
     "execworld/execworld": {
       "count": 1,
@@ -611,6 +611,11 @@
       "count": 186,
       "label": "186",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "henryliu0405/robo-pi": {
+      "count": 1,
+      "label": "1",
+      "updated_at": "2026-12-24T05:58:00+00:00"
     },
     "hesd10/trajectory-diagnosis": {
       "count": 1,

@@ -29419,5 +29419,129 @@
       "code-harness",
       "manipulation"
     ]
+  },
+  "https://arxiv.org/abs/2612.39739": {
+    "source": "https://arxiv.org/abs/2612.39739",
+    "date": "2026-12-23",
+    "date_source": "https://arxiv.org/abs/2612.39739",
+    "authors": [
+      "Sihan Xu",
+      "Zilin Wang",
+      "Hui Shen",
+      "Zhengjie Xu",
+      "Weiyang Jin",
+      "Yuwei Niu",
+      "Ye Li",
+      "Jiechen Zhang",
+      "Yinpei Dai",
+      "Yunhao Luo",
+      "Wenhao Chai",
+      "Xuweiyi Chen",
+      "Ziwei Liu",
+      "Stella X. Yu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.39739"
+    },
+    "institutions": [
+      {
+        "name": "University of Michigan",
+        "url": "https://umich.edu/",
+        "logo": "institutions/b6622ce10e35.png",
+        "logo_source": "https://www.google.com/s2/favicons?domain=umich.edu&sz=64"
+      },
+      {
+        "name": "LMMs-Lab",
+        "url": "https://www.lmms-lab.com/"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "url": "https://www.ntu.edu.sg/",
+        "logo": "institutions/e6e97fc8806a.png",
+        "logo_source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/favicon.png"
+      },
+      {
+        "name": "EPFL",
+        "url": "https://www.epfl.ch/",
+        "logo": "institutions/c60929beb603.png",
+        "logo_source": "https://www.epfl.ch/wp-content/themes/wp-theme-2018/assets/favicons/favicon-32.png"
+      },
+      {
+        "name": "Princeton University",
+        "url": "https://www.princeton.edu/",
+        "logo": "institutions/a0494f75d64f.png",
+        "logo_source": "https://www.princeton.edu/themes/custom/hobbes/icons/favicon-16x16.png"
+      },
+      {
+        "name": "University of Virginia",
+        "url": "https://www.virginia.edu/"
+      }
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "self-evolving",
+      "interface": "hybrid"
+    },
+    "topics": [
+      "code-harness",
+      "manipulation",
+      "cua-streaming",
+      "safety-verification",
+      "vla-steering"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38661": {
+    "source": "https://arxiv.org/abs/2612.38661",
+    "date": "2026-12-23",
+    "date_source": "https://arxiv.org/abs/2612.38661",
+    "authors": [
+      "Hengyi Liu",
+      "Jiawei Gu",
+      "Linjie Li",
+      "Benlin Liu",
+      "Kangrui Wang",
+      "Yiming Liu",
+      "Xiang Fan",
+      "Manling Li",
+      "Ranjay Krishna"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.38661"
+    },
+    "institutions": [
+      {
+        "name": "University of Washington",
+        "url": "https://www.washington.edu/",
+        "logo": "institutions/8a98feb6a408.ico",
+        "logo_source": "https://www.washington.edu/favicon.ico"
+      },
+      {
+        "name": "Northwestern University",
+        "url": "https://www.northwestern.edu/",
+        "logo": "institutions/441aa302ff60.ico",
+        "logo_source": "https://common.northwestern.edu/favicon.ico"
+      },
+      {
+        "name": "Tsinghua University",
+        "url": "https://www.tsinghua.edu.cn/",
+        "logo": "institutions/896430aee7f5.ico",
+        "logo_source": "https://www.tsinghua.edu.cn/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "static",
+      "interface": "hybrid"
+    },
+    "topics": [
+      "code-harness",
+      "manipulation",
+      "safety-verification",
+      "vla-steering"
+    ]
   }
 }

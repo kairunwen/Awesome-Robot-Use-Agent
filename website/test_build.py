@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 794)
+        self.assertEqual(total, 795)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -142,7 +142,7 @@ class WebsiteTest(unittest.TestCase):
             ('articles', 11),
             ('papers', 453),
             ('open-source', 104),
-            ('benchmarks', 135),
+            ('benchmarks', 136),
             ('social-demos', 63),
             ('learning-resources', 8),
             ('blogs', 9),
@@ -358,11 +358,12 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('Show-Harness Data', show_harness.select_one('.reading-details').get_text())
         self.assertIn('GUMI demonstration collection', show_harness.get_text())
 
-        # Benchmarks unified SSOT (135 entries, 134 covers, including RUA-Arena + Talk2Switch + BoTBench + Embodied Studio + RoboNemesis + RoamBench + EmbodiGrade)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 135)
-        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 134)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 135)
+        # Benchmarks unified SSOT (136 entries, 135 covers, including RUA Leaderboards + RUA-Arena + Talk2Switch + BoTBench + Embodied Studio + RoboNemesis + RoamBench + EmbodiGrade)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 136)
+        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 135)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 136)
         for new_bench in (
+            'https://littleor.github.io/RUA-Leaderboards/',  # RUA Leaderboards
             'https://arxiv.org/abs/2612.37516',  # RUA-Arena
             'https://arxiv.org/abs/2612.37610',  # Speak, Plan, Switch
             'https://arxiv.org/abs/2612.37604',  # Body-of-Thought

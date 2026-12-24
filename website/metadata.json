@@ -29543,5 +29543,30 @@
       "safety-verification",
       "vla-steering"
     ]
+  },
+  "https://littleor.github.io/RUA-Leaderboards/": {
+    "source": "https://littleor.github.io/RUA-Leaderboards/",
+    "date": "2026-12-23",
+    "date_source": "https://github.com/Littleor/RUA-Leaderboards",
+    "authors": [
+      "Dengming Zhang"
+    ],
+    "publication": {
+      "venue": "Live leaderboard",
+      "year": 2026,
+      "source": "https://littleor.github.io/RUA-Leaderboards/"
+    },
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "url": "https://www.sjtu.edu.cn/",
+        "logo": "institutions/18ff21907047.png",
+        "logo_source": "https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "code-harness"
+    ]
   }
 }

@@ -877,6 +877,10 @@
     "Eden": {
       "summary": "Feedback, setup & limits",
       "html": "<p><strong>Feedback / workflow:</strong> Agent-native multi-physics environment nexus (<code>eden-world</code> on PyPI) supporting real-to-sim-to-real robot learning workflows. Apache-2.0.</p><p><strong>Limits:</strong> Simulation and Real2Sim2Real infrastructure layer; high-level task orchestration and hardware bring-up safety gates must be configured per robot.</p>"
+    },
+    "itwalks": {
+      "summary": "Feedback, setup & limits",
+      "html": "<p><strong>Feedback / workflow:</strong> Build-time <code>SKILL.md</code> package and Python/MuJoCo CLI that lets a coding agent author a legged robot in JSON (or load URDF/MJCF), visually check geometry, search for a walking gait on CPU (~1 min), stress-test friction/payload/motor limits across eight hobby servos, and export a 3D page, report, and Arduino sketch (PWM, Feetech, or DYNAMIXEL). MIT.</p><p><strong>Limits:</strong> Simulation-only design and gait-verification skill so far; exported Arduino sketches and servo recommendations have not yet been validated on physical hardware.</p>"
     }
   }
 }

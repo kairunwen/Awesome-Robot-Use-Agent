@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 791)
+        self.assertEqual(total, 792)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -109,7 +109,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Header badges reflect exact Tier 2 totals
         self.assertIn(f'/badge/Resources-{total}-', source)
-        self.assertIn('/badge/Open_Source-103-', source)
+        self.assertIn('/badge/Open_Source-104-', source)
         self.assertIn(f'/badge/Demo-{len(page.select(".entry[data-demo]"))}-', source)
 
         # Top-level MECE H2 groups & nav buttons
@@ -141,7 +141,7 @@ class WebsiteTest(unittest.TestCase):
         for ident, count in [
             ('articles', 11),
             ('papers', 451),
-            ('open-source', 103),
+            ('open-source', 104),
             ('benchmarks', 135),
             ('social-demos', 63),
             ('learning-resources', 8),
@@ -211,12 +211,12 @@ class WebsiteTest(unittest.TestCase):
             'Evaluation & Observability Tooling',
             'Perception, Planning & Control Primitives',
         ])
-        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [40, 15, 21, 4, 23])
+        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [40, 16, 21, 4, 23])
         self.assertEqual([d.has_attr('open') for d in oss_disclosures], [False, False, False, False, False])
         self.assertEqual([b.get_text() for b in page.select('#open-source [data-oss-sort]')], ['Curated', 'Most stars'])
-        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 104)
+        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 105)
         self.assertFalse(page.select('#open-source img[src*="img.shields.io/github/stars/"]'))
-        self.assertEqual(len(page.select('#open-source details.entry-notes')), 75)
+        self.assertEqual(len(page.select('#open-source details.entry-notes')), 76)
 
         # AgenticROS preserves paragraph structure inside hydrated .entry-notes
         agenticros = page.find('span', class_='entry-title', string='AgenticROS').find_parent('details', class_='entry')
@@ -247,6 +247,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/YidaYang/embodify'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/Extelligence-ai/bagel'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/wise-vision/ros2_mcp'))
+        self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/abdumutalipabay0/itwalks'))
         self.assertIsNotNone(oss_disclosures[2].find('a', href='https://github.com/embodied-ai-nexus/Eden'))
         self.assertIsNotNone(oss_disclosures[2].find('a', href='https://github.com/google-deepmind/mujoco_warp'))
         self.assertIsNotNone(oss_disclosures[2].find('a', href='https://github.com/NVlabs/sage'))

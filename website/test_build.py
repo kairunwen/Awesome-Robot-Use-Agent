@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 799)
+        self.assertEqual(total, 805)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -109,7 +109,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Header badges reflect exact Tier 2 totals
         self.assertIn(f'/badge/Resources-{total}-', source)
-        self.assertIn('/badge/Open_Source-108-', source)
+        self.assertIn('/badge/Open_Source-111-', source)
         self.assertIn(f'/badge/Demo-{len(page.select(".entry[data-demo]"))}-', source)
 
         # Top-level MECE H2 groups & nav buttons
@@ -139,9 +139,9 @@ class WebsiteTest(unittest.TestCase):
 
         # Exact section entry counts
         for ident, count in [
-            ('articles', 11),
-            ('papers', 455),
-            ('open-source', 108),
+            ('articles', 13),
+            ('papers', 456),
+            ('open-source', 111),
             ('benchmarks', 134),
             ('social-demos', 63),
             ('learning-resources', 8),
@@ -151,9 +151,11 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(len(page.select(f'#{ident} .entry')), count, ident)
 
         # Articles rendered as reading entries; Blogs restored between Learning Resources and Related Links
-        self.assertEqual(len(page.select('#articles .reading-entry')), 11)
-        self.assertEqual(len(page.select('#articles .reading-resources')), 11)
+        self.assertEqual(len(page.select('#articles .reading-entry')), 13)
+        self.assertEqual(len(page.select('#articles .reading-resources')), 13)
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://yliangwu.github.io/agents-for-dexterous-hands/en.html"]'))
+        self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot"]'))
+        self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://robocurve.org/blog/codex-vs-inspect-robots/"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://research.nvidia.com/labs/srl/projects/astranomy/"]'))
         self.assertEqual([a['href'] for a in page.select('#blogs .entry strong a')], [
             'https://kairunwen.github.io/blog/reset-2026.html',
@@ -211,12 +213,12 @@ class WebsiteTest(unittest.TestCase):
             'Evaluation & Observability Tooling',
             'Perception, Planning & Control Primitives',
         ])
-        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [40, 16, 21, 7, 24])
+        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [42, 16, 21, 7, 25])
         self.assertEqual([d.has_attr('open') for d in oss_disclosures], [False, False, False, False, False])
         self.assertEqual([b.get_text() for b in page.select('#open-source [data-oss-sort]')], ['Curated', 'Most stars'])
-        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 109)
+        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 112)
         self.assertFalse(page.select('#open-source img[src*="img.shields.io/github/stars/"]'))
-        self.assertEqual(len(page.select('#open-source details.entry-notes')), 80)
+        self.assertEqual(len(page.select('#open-source details.entry-notes')), 83)
 
         # AgenticROS preserves paragraph structure inside hydrated .entry-notes
         agenticros = page.find('span', class_='entry-title', string='AgenticROS').find_parent('details', class_='entry')
@@ -235,6 +237,12 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/wendylabsinc/WendyOS'))
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/Corebrum/corebrum-synapse'))
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/OpenDCAI/Robodive'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/DeLin1001/RUADive'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/Mosi-AI/JevStream-RUA'))
+        jevstream = oss_disclosures[0].find('a', href='https://github.com/Mosi-AI/JevStream-RUA').find_parent(class_='entry')
+        jevstream_interface = jevstream.find('dt', string='Interface').find_next_sibling('dd')
+        self.assertIn('original code license pending approval', ''.join(jevstream_interface.find_all(string=True, recursive=False)).lower())
+        self.assertIn('pending approval', jevstream.select_one('.entry-notes').get_text().lower())
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/Agentic-Intelligence-Lab/CleanRUA'))
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/Luban-Agents/Luban'))
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/619lyz/skydive-in-robotics'))
@@ -268,6 +276,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/allenai/vla-evaluation-harness'))
         self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/anonymous-report-421/eval-of-gpt-6-astra-as-policy'))
         self.assertIsNotNone(oss_disclosures[4].find('a', href='https://github.com/RLinf/RUAInfer'))
+        self.assertIsNotNone(oss_disclosures[4].find('a', href='https://github.com/ultrafast-embodied/ultrafast-embodied'))
         self.assertIsNotNone(oss_disclosures[4].find('a', href='https://github.com/RLinf/RLark'))
         self.assertIsNotNone(oss_disclosures[4].find('a', href='https://github.com/Black-AI-Inc/robotune'))
         self.assertIsNotNone(oss_disclosures[4].find('a', href='https://github.com/ofraMesseJ/qnsai-constraint-bench'))
@@ -279,11 +288,11 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 455)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 456)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 18)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 437)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 437)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 455)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 438)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 438)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 456)
         for new_paper in (
             'https://arxiv.org/abs/2612.41437',  # RUA-R1
             'https://arxiv.org/abs/2612.39739',  # The Harness
@@ -309,6 +318,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2606.07723"]'))
         self.assertIsNotNone(page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2512.04069"]'))
         for added_paper, expected_taxonomy in (
+            ('https://arxiv.org/abs/2612.36600', ('governed', 'adapted', 'code-apis')),            # BBM
             ('https://arxiv.org/abs/2612.12919', ('governed', 'static', 'callable-policies')),     # PreFlight
             ('https://arxiv.org/abs/2611.37941', ('governed', 'static', 'hybrid')),                # COMPASS
             ('https://arxiv.org/abs/2610.12424', ('governed', 'self-evolving', 'code-apis')),      # RoboRSI
@@ -328,6 +338,9 @@ class WebsiteTest(unittest.TestCase):
                 added_paper,
             )
         navgpt3 = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2610.10787"]').find_parent(class_='reading-entry')
+        bbm = page.select_one('#papers .reading-entry a[href="https://arxiv.org/abs/2612.36600"]').find_parent(class_='reading-entry')
+        self.assertEqual(set(json.loads(bbm['data-topics'])), {'cua-streaming', 'manipulation', 'safety-verification'})
+        self.assertEqual(bbm.select_one('.reading-cover img')['src'], 'previews/2ef3e646ffebf921.jpg')
         self.assertEqual(navgpt3['data-has-data'], 'true')
         self.assertIsNotNone(navgpt3.find('a', href='https://huggingface.co/datasets/ZGZzz/NavGPT-3-website-media/tree/main/evaluation'))
         self.assertIsNotNone(navgpt3.find('a', href='https://huggingface.co/Metacognition-AI'))
@@ -511,6 +524,9 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('rle-bench/rle-bench', stars_data['repos'])
         self.assertIn('luban-agents/luban', stars_data['repos'])
         self.assertIn('agentexams/olympicbench', stars_data['repos'])
+        self.assertIn('delin1001/ruadive', stars_data['repos'])
+        self.assertIn('mosi-ai/jevstream-rua', stars_data['repos'])
+        self.assertIn('ultrafast-embodied/ultrafast-embodied', stars_data['repos'])
 
     def test_reading_entry_star_normalization_and_logo_fallback(self):
         links = BeautifulSoup(

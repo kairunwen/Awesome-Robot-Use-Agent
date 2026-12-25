@@ -29813,5 +29813,70 @@
       "real2sim-world",
       "real-robot"
     ]
+  },
+  "https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot": {
+    "source": "https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot",
+    "date": "2026-12-15",
+    "date_source": "https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot",
+    "authors": [
+      "Aseem Doriwala",
+      "Pragna Mannam",
+      "Yuan (Emily) Xue"
+    ],
+    "institutions": [
+      {
+        "name": "Scale Labs",
+        "url": "https://labs.scale.com/",
+        "logo": "institutions/11ab626d68d5.svg",
+        "logo_source": "https://labs.scale.com/images/favicon.svg"
+      }
+    ]
+  },
+  "https://robocurve.org/blog/codex-vs-inspect-robots/": {
+    "source": "https://robocurve.org/blog/codex-vs-inspect-robots/",
+    "date": "2026-11-22",
+    "date_source": "https://robocurve.org/blog/codex-vs-inspect-robots/",
+    "authors": [
+      "Drew Nguyen"
+    ],
+    "institutions": [
+      {
+        "name": "Robocurve",
+        "url": "https://robocurve.org/",
+        "logo": "institutions/b5081de86344.svg",
+        "logo_source": "https://robocurve.org/assets/logo/robocurve-mark-v2.svg"
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.36600": {
+    "source": "https://arxiv.org/abs/2612.36600",
+    "date": "2026-12-22",
+    "date_source": "https://arxiv.org/abs/2612.36600",
+    "authors": [
+      "Haoran Lv",
+      "Yongchang Yu",
+      "Manqin Wang",
+      "Chengjin Ni"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.36600"
+    },
+    "institutions": [
+      {
+        "name": "BitMiracle AI Lab"
+      }
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "cua-streaming",
+      "manipulation",
+      "safety-verification"
+    ]
   }
 }

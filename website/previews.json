@@ -2050,5 +2050,17 @@
   "https://arxiv.org/abs/2511.00917": {
     "image": "previews/4631b9329e4c240d.jpg",
     "source": "https://arxiv.org/pdf/2511.00917"
+  },
+  "https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot": {
+    "image": "https://labs.scale.com/og?title=Agentic%20Robotics%3A%20Can%20frontier%20models%20drive%20a%20real%20robot%3F&subtitle=Scale%20Labs&theme=light",
+    "source": "https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot"
+  },
+  "https://robocurve.org/blog/codex-vs-inspect-robots/": {
+    "image": "https://robocurve.org/blog/codex-vs-inspect-robots/og.png",
+    "source": "https://robocurve.org/blog/codex-vs-inspect-robots/"
+  },
+  "https://arxiv.org/abs/2612.36600": {
+    "image": "previews/2ef3e646ffebf921.jpg",
+    "source": "https://arxiv.org/pdf/2612.36600"
   }
 }

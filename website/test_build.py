@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 795)
+        self.assertEqual(total, 796)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -109,7 +109,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Header badges reflect exact Tier 2 totals
         self.assertIn(f'/badge/Resources-{total}-', source)
-        self.assertIn('/badge/Open_Source-107-', source)
+        self.assertIn('/badge/Open_Source-108-', source)
         self.assertIn(f'/badge/Demo-{len(page.select(".entry[data-demo]"))}-', source)
 
         # Top-level MECE H2 groups & nav buttons
@@ -141,7 +141,7 @@ class WebsiteTest(unittest.TestCase):
         for ident, count in [
             ('articles', 11),
             ('papers', 453),
-            ('open-source', 107),
+            ('open-source', 108),
             ('benchmarks', 133),
             ('social-demos', 63),
             ('learning-resources', 8),
@@ -211,12 +211,12 @@ class WebsiteTest(unittest.TestCase):
             'Evaluation & Observability Tooling',
             'Perception, Planning & Control Primitives',
         ])
-        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [40, 16, 21, 7, 23])
+        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [40, 16, 21, 7, 24])
         self.assertEqual([d.has_attr('open') for d in oss_disclosures], [False, False, False, False, False])
         self.assertEqual([b.get_text() for b in page.select('#open-source [data-oss-sort]')], ['Curated', 'Most stars'])
-        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 108)
+        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 109)
         self.assertFalse(page.select('#open-source img[src*="img.shields.io/github/stars/"]'))
-        self.assertEqual(len(page.select('#open-source details.entry-notes')), 79)
+        self.assertEqual(len(page.select('#open-source details.entry-notes')), 80)
 
         # AgenticROS preserves paragraph structure inside hydrated .entry-notes
         agenticros = page.find('span', class_='entry-title', string='AgenticROS').find_parent('details', class_='entry')
@@ -270,6 +270,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(oss_disclosures[4].find('a', href='https://github.com/RLinf/RUAInfer'))
         self.assertIsNotNone(oss_disclosures[4].find('a', href='https://github.com/RLinf/RLark'))
         self.assertIsNotNone(oss_disclosures[4].find('a', href='https://github.com/Black-AI-Inc/robotune'))
+        self.assertIsNotNone(oss_disclosures[4].find('a', href='https://github.com/ofraMesseJ/qnsai-constraint-bench'))
 
         # Folded notes must remain searchable but never leak into card summaries.
         for item in page.select('details.entry'):

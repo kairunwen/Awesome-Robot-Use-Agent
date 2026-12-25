@@ -893,6 +893,10 @@
     "Inkling Robotics Leaderboard (Think Open Robots)": {
       "summary": "Feedback, setup & limits",
       "html": "<p>MIT-licensed repository with challenge rules and submission tooling; rankings evaluate against a private test split while the live public page currently displays sample standings while submissions are open.</p>"
+    },
+    "qnsai-constraint-bench": {
+      "summary": "Feedback, setup & limits",
+      "html": "<p><strong>Feedback / workflow:</strong> Zero-dependency Rust crate checking five symbolic safety invariants (finite kinematics, speed bound, actuator torque ceiling, power/battery reserve floor, and pairwise 3D clearance) plus a pure-Rust QUBO annealing solver, C-ABI FFI (<code>src/ffi.rs</code>), and a standalone ROS 2 Twist guard example (<code>examples/ros2_twist_guard.py</code>). MIT.</p><p><strong>Limits:</strong> Compact proof and benchmark harness isolating the verifier and solver primitives; per the repository scope note, hardware-in-the-loop ROS 2 / Isaac Sim integrations and full deployment stacks are not part of the public repo.</p>"
     }
   }
 }

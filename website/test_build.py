@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 829)
+        self.assertEqual(total, 830)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -146,7 +146,7 @@ class WebsiteTest(unittest.TestCase):
             ('social-demos', 63),
             ('learning-resources', 8),
             ('blogs', 9),
-            ('related-links', 11),
+            ('related-links', 12),
         ]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count, ident)
 

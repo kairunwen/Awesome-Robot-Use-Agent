@@ -29878,5 +29878,940 @@
       "manipulation",
       "safety-verification"
     ]
+  },
+  "https://arxiv.org/abs/2612.41209": {
+    "source": "https://arxiv.org/abs/2612.41209",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.41209",
+    "authors": [
+      "Haoyin Fan",
+      "Yifan Zhang",
+      "Xu Yang",
+      "Zilong Huang",
+      "Xianyu Shu",
+      "Longtao Zeng",
+      "Hao Chen",
+      "Mengjun Chao",
+      "Boren Jiang",
+      "Ke Tang",
+      "Yucheng Zhang",
+      "Shuiqi Cheng",
+      "Jiarong Feng",
+      "Kai Wang",
+      "Zilong Zhang",
+      "Yi Liu",
+      "Jian Yin",
+      "Tianyuan Wei",
+      "Chujie Qin",
+      "Jingbo Gong",
+      "Qibin Hou",
+      "Han Qi",
+      "Shengsheng Qian",
+      "Li Zhang",
+      "Peng Lu",
+      "Chao Yu",
+      "Daquan Zhou",
+      "Liyun Li",
+      "Xuanyi Li"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.41209"
+    },
+    "institutions": [
+      {
+        "name": "EngineAI",
+        "url": "https://engineai-robotics.github.io/Awaken"
+      },
+      {
+        "name": "Nankai University",
+        "url": "https://www.nankai.edu.cn/",
+        "logo": "institutions/4e0af918622c.png",
+        "logo_source": "https://www.nankai.edu.cn/_upload/site/01/08/264/webIcon.png"
+      },
+      {
+        "name": "Harvard University",
+        "url": "https://www.harvard.edu/",
+        "logo": "institutions/f3ed3ed51789.ico",
+        "logo_source": "https://www.harvard.edu/favicon.ico"
+      },
+      {
+        "name": "Institute of Automation, Chinese Academy of Sciences",
+        "url": "https://www.ia.cas.cn/",
+        "logo": "institutions/56335587d9f6.png",
+        "logo_source": "https://www.google.com/s2/favicons?domain=www.ia.cas.cn&sz=64"
+      },
+      {
+        "name": "Peking University",
+        "url": "https://www.pku.edu.cn/",
+        "logo": "institutions/b26f74c5b62b.ico",
+        "logo_source": "https://www.pku.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Tsinghua University",
+        "url": "https://www.tsinghua.edu.cn/",
+        "logo": "institutions/896430aee7f5.ico",
+        "logo_source": "https://www.tsinghua.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Fudan University",
+        "url": "https://www.fudan.edu.cn/",
+        "logo": "institutions/9e6d695284ef.ico",
+        "logo_source": "https://www.fudan.edu.cn/_upload/tpl/00/0e/14/template14/images/favicon.ico"
+      },
+      {
+        "name": "The University of Hong Kong",
+        "url": "https://www.hku.hk/",
+        "logo": "institutions/d8645ef2ec72.png",
+        "logo_source": "https://www.hku.hk/etc.clientlibs/hkucms/clientlibs/clientlib-site/resources/icon-192x192.png"
+      }
+    ],
+    "topics": [
+      "humanoid-dexterous",
+      "manipulation",
+      "real2sim-world",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40954": {
+    "source": "https://arxiv.org/abs/2612.40954",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40954",
+    "authors": [
+      "Yichong Zhang",
+      "Jiayi Qian",
+      "Yanxiang Zhu",
+      "Zizhuo Wang",
+      "Jason Jabbour",
+      "Zishen Wan"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40954"
+    },
+    "institutions": [
+      {
+        "name": "Columbia University",
+        "url": "https://www.columbia.edu/",
+        "logo": "institutions/2284f72d6e68.png",
+        "logo_source": "https://www.google.com/s2/favicons?domain=www.columbia.edu&sz=64"
+      },
+      {
+        "name": "Georgia Institute of Technology",
+        "url": "https://www.gatech.edu/",
+        "logo": "institutions/georgia-tech.ico",
+        "logo_source": "https://www.gatech.edu/themes/custom/gatech/favicon.ico"
+      },
+      {
+        "name": "Harvard University",
+        "url": "https://www.harvard.edu/",
+        "logo": "institutions/f3ed3ed51789.ico",
+        "logo_source": "https://www.harvard.edu/favicon.ico"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "humanoid-dexterous",
+      "cua-streaming",
+      "vla-steering"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38776": {
+    "source": "https://arxiv.org/abs/2612.38776",
+    "date": "2026-12-23",
+    "date_source": "https://arxiv.org/abs/2612.38776",
+    "authors": [
+      "Xinzhu Dong",
+      "Xin Zhou",
+      "Zhaoyang Shi",
+      "Siting Li",
+      "Wuxuan Gong",
+      "Miao Jin",
+      "Chen Wei",
+      "Xiaobo Liu",
+      "Pengbo Wang",
+      "Weiran Xu",
+      "Sheng Gao"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.38776"
+    },
+    "institutions": [
+      {
+        "name": "ZigLeap Inc."
+      },
+      {
+        "name": "Beijing University of Posts and Telecommunications",
+        "url": "https://www.bupt.edu.cn/",
+        "logo": "institutions/0900c84f4601.png",
+        "logo_source": "https://upload.wikimedia.org/wikipedia/en/a/af/BUPT_LOGO.png"
+      },
+      {
+        "name": "Beijing University of Technology",
+        "url": "https://www.bjut.edu.cn/"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "safety-verification",
+      "vla-steering"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38303": {
+    "source": "https://arxiv.org/abs/2612.38303",
+    "date": "2026-12-23",
+    "date_source": "https://arxiv.org/abs/2612.38303",
+    "authors": [
+      "Langyong Shi",
+      "Pengfei Wang",
+      "Runru Zhang",
+      "Chengjin Pi",
+      "Yulong Zhao",
+      "Zhengxu Hou",
+      "Shuo Gao",
+      "Wenli Li",
+      "Lingfei Liao",
+      "Qiangang Zhu",
+      "Wei Cheng",
+      "Chaojie Dong",
+      "Xinyi Quan",
+      "Zixin Ye",
+      "Yongchao Huang",
+      "Chunle Gao",
+      "Yi He",
+      "Yuhang Li",
+      "Tongyu Wei",
+      "Zhiyu Sun",
+      "Huaxia Xia",
+      "Xiaoxiao Hu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.38303"
+    },
+    "institutions": [
+      {
+        "name": "LinkerBot Evolabs",
+        "url": "https://github.com/linkerbot-org"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "humanoid-dexterous",
+      "safety-verification"
+    ]
+  },
+  "https://arxiv.org/abs/2612.41434": {
+    "source": "https://arxiv.org/abs/2612.41434",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.41434",
+    "authors": [
+      "Sooyoung Kim",
+      "Nicolas Dickenmann",
+      "Sai Haneesh Allu",
+      "Daniel Wu",
+      "Jack Xu",
+      "Ankit Goyal"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.41434"
+    },
+    "institutions": [
+      {
+        "name": "Proception AI",
+        "url": "https://www.proception.ai/"
+      }
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "humanoid-dexterous",
+      "manipulation",
+      "code-harness",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2612.41331": {
+    "source": "https://arxiv.org/abs/2612.41331",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.41331",
+    "authors": [
+      "Yuanshuai Li",
+      "Yuping Yan",
+      "Yunqi Zhao",
+      "Jiaqi Cheng",
+      "Bingxun Guo",
+      "Yaochu Jin"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.41331"
+    },
+    "institutions": [
+      {
+        "name": "Westlake University",
+        "url": "https://www.westlake.edu.cn/",
+        "logo": "institutions/530ecf328b64.ico",
+        "logo_source": "https://www.westlake.edu.cn/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "static",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "navigation",
+      "safety-verification",
+      "code-harness",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2612.41181": {
+    "source": "https://arxiv.org/abs/2612.41181",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.41181",
+    "authors": [
+      "Yi Zhang",
+      "Linseng Zhang",
+      "Xiqiao Xiong",
+      "Xiang Fan",
+      "Hongwei Du"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.41181"
+    },
+    "institutions": [
+      {
+        "name": "Harbin Institute of Technology (Shenzhen)",
+        "url": "https://www.hitsz.edu.cn/",
+        "logo": "institutions/cd7198bb7dfc.ico",
+        "logo_source": "https://www.hitsz.edu.cn/_upload/tpl/00/0d/13/template13/favicon.ico"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "url": "https://www.ustc.edu.cn/",
+        "logo": "institutions/e782b66708ca.ico",
+        "logo_source": "https://www.ustc.edu.cn/news/images/ustc.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "static",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "safety-verification",
+      "code-harness",
+      "cua-streaming"
+    ]
+  },
+  "https://arxiv.org/abs/2612.41040": {
+    "source": "https://arxiv.org/abs/2612.41040",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.41040",
+    "authors": [
+      "Fernando Julio Cendra",
+      "Shangzhe Wu",
+      "Gül Varol"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.41040"
+    },
+    "institutions": [
+      {
+        "name": "LIGM, École des Ponts, IP Paris, UGE, CNRS"
+      },
+      {
+        "name": "University of Cambridge",
+        "url": "https://www.cam.ac.uk/",
+        "logo": "institutions/5fe60afe7c3c.ico",
+        "logo_source": "https://www.cam.ac.uk/themes/upstream/cambridge_theme/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "humanoid-dexterous",
+      "code-harness",
+      "self-evolution"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40976": {
+    "source": "https://arxiv.org/abs/2612.40976",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40976",
+    "authors": [
+      "Yifei Zhang",
+      "Zezheng Huai",
+      "Jinhao Wu",
+      "Yitong Chen",
+      "Yubang Wang",
+      "Yang Wang",
+      "Changyi Li",
+      "Yuhao Xu",
+      "Haocheng Xu",
+      "Jiahao Lu",
+      "Shicheng Fang",
+      "Sixian Li",
+      "Haozhe Zhang",
+      "Xuyang Ge",
+      "Lei Xiao",
+      "Pengfang Qian",
+      "Qiming Fan",
+      "Yikang Zhou",
+      "Jingjing Gong",
+      "Yang Gao",
+      "Jing Huo",
+      "Jie Tang",
+      "Hechang Chen",
+      "Yuxin Wang",
+      "Kai Lv",
+      "Xipeng Qiu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40976"
+    },
+    "institutions": [
+      {
+        "name": "OpenMOSS",
+        "url": "https://openmoss.ai/OpenETA/"
+      },
+      {
+        "name": "Fudan University",
+        "url": "https://www.fudan.edu.cn/",
+        "logo": "institutions/9e6d695284ef.ico",
+        "logo_source": "https://www.fudan.edu.cn/_upload/tpl/00/0e/14/template14/images/favicon.ico"
+      },
+      {
+        "name": "Shanghai Innovation Institute",
+        "url": "https://www.sii.edu.cn/",
+        "logo": "institutions/bed28e8b6550.ico",
+        "logo_source": "https://www.sii.edu.cn/_upload/tpl/00/09/9/template9/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40783": {
+    "source": "https://arxiv.org/abs/2612.40783",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40783",
+    "authors": [
+      "Weiyao Zhang",
+      "Guojin Zhong",
+      "Yue Han",
+      "Qirong Wen",
+      "Yunbo Tao",
+      "Shikun Yang",
+      "Conghan Yue",
+      "Xingsong Ye",
+      "Zhineng Chen"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40783"
+    },
+    "institutions": [
+      {
+        "name": "Institute of Trustworthy Embodied AI, Fudan University",
+        "url": "https://www.fudan.edu.cn/",
+        "logo": "institutions/9e6d695284ef.ico",
+        "logo_source": "https://www.fudan.edu.cn/_upload/tpl/00/0e/14/template14/images/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "self-evolution",
+      "code-harness",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40699": {
+    "source": "https://arxiv.org/abs/2612.40699",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40699",
+    "authors": [
+      "Jiankun Zhong",
+      "Kexu Li",
+      "Tianyu Xin",
+      "Wanqi Zhong",
+      "Jiakang Jin",
+      "Fanghao Li",
+      "Chuyang Ye",
+      "Zhuoran Li",
+      "Chenfeng Fu",
+      "Haoxi Ran",
+      "Haozhe Lou",
+      "Jun-Hai Yong",
+      "Bin Wang",
+      "Yiming Li"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40699"
+    },
+    "institutions": [
+      {
+        "name": "Litchi AI",
+        "url": "https://github.com/Litchi-AI"
+      },
+      {
+        "name": "Tsinghua University",
+        "url": "https://www.tsinghua.edu.cn/",
+        "logo": "institutions/896430aee7f5.ico",
+        "logo_source": "https://www.tsinghua.edu.cn/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "real2sim-world",
+      "code-harness",
+      "self-evolution",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40608": {
+    "source": "https://arxiv.org/abs/2612.40608",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40608",
+    "authors": [
+      "Chengcheng Wang",
+      "Yuheng Shi",
+      "Jinjing Zhao",
+      "Yutong Wang",
+      "Siyu Xu",
+      "Chenghao Xia",
+      "Yuechuan Ma",
+      "Wenbo Wang",
+      "Yanxiang Ma",
+      "Zijian Wang",
+      "Minjing Dong",
+      "Xiu Su",
+      "Yunke Wang",
+      "Chengbin Du",
+      "Tao Huang",
+      "Jianyuan Guo",
+      "Chang Xu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40608"
+    },
+    "institutions": [
+      {
+        "name": "StellarEdge AI",
+        "url": "https://www.stelledge.com/",
+        "logo": "institutions/stellaredge-ai.svg",
+        "logo_source": "https://www.stelledge.com/icon.svg?icon.0kb6j8mxvd69f.svg"
+      }
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "adapted",
+      "interface": "hybrid"
+    },
+    "topics": [
+      "manipulation",
+      "vla-steering",
+      "code-harness",
+      "safety-verification"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40577": {
+    "source": "https://arxiv.org/abs/2612.40577",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40577",
+    "authors": [
+      "Zijing Wu",
+      "Honghua Dong",
+      "Guo An",
+      "Yuhao Yan",
+      "Xiang Wang",
+      "Qi Tian"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40577"
+    },
+    "institutions": [
+      {
+        "name": "University of Science and Technology of China",
+        "url": "https://www.ustc.edu.cn/",
+        "logo": "institutions/e782b66708ca.ico",
+        "logo_source": "https://www.ustc.edu.cn/news/images/ustc.ico"
+      },
+      {
+        "name": "Huawei Technologies Co., Ltd.",
+        "url": "https://www.huawei.com/en/",
+        "logo": "institutions/huawei-technologies.png",
+        "logo_source": "https://www.huawei.com/-/media/htemplate-home/1.0.1.20251205144752/components/assets/img/apple-touch-icon-precomposed-180.png"
+      },
+      {
+        "name": "Zhejiang University",
+        "url": "https://www.zju.edu.cn/",
+        "logo": "institutions/0ee75557079d.ico",
+        "logo_source": "https://www.zju.edu.cn/_upload/tpl/0b/bf/3007/template3007/favicon.ico"
+      },
+      {
+        "name": "Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)"
+      }
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "code-harness",
+      "self-evolution",
+      "manipulation",
+      "cua-streaming"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40549": {
+    "source": "https://arxiv.org/abs/2612.40549",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40549",
+    "authors": [
+      "Jiaming Wang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40549"
+    },
+    "institutions": [
+      {
+        "name": "Dexmate"
+      },
+      {
+        "name": "National University of Singapore",
+        "url": "https://nus.edu.sg/",
+        "logo": "institutions/nus.png",
+        "logo_source": "https://www.comp.nus.edu.sg/wp-content/uploads/2023/09/cropped-favicon-192x192.png"
+      }
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "self-evolution",
+      "code-harness"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40507": {
+    "source": "https://arxiv.org/abs/2612.40507",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40507",
+    "authors": [
+      "Haocheng Wang",
+      "Sha Zhang",
+      "Youquan Liu",
+      "Ben Fei",
+      "Runnan Chen"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40507"
+    },
+    "institutions": [
+      {
+        "name": "Shanghai Innovation Institute",
+        "url": "https://www.sii.edu.cn/",
+        "logo": "institutions/bed28e8b6550.ico",
+        "logo_source": "https://www.sii.edu.cn/_upload/tpl/00/09/9/template9/favicon.ico"
+      },
+      {
+        "name": "The Chinese University of Hong Kong",
+        "url": "https://www.cuhk.edu.hk/",
+        "logo": "institutions/019914e9f09f.ico",
+        "logo_source": "https://www.cuhk.edu.hk/favicon.ico"
+      },
+      {
+        "name": "Fudan University",
+        "url": "https://www.fudan.edu.cn/",
+        "logo": "institutions/9e6d695284ef.ico",
+        "logo_source": "https://www.fudan.edu.cn/_upload/tpl/00/0e/14/template14/images/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "static",
+      "interface": "direct-commands"
+    },
+    "topics": [
+      "cua-streaming",
+      "manipulation",
+      "safety-verification"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40330": {
+    "source": "https://arxiv.org/abs/2612.40330",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40330",
+    "authors": [
+      "Chang Liu",
+      "Sibo Tian",
+      "Jiuzhou Lei",
+      "Xiao Liang",
+      "Minghui Zheng"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40330"
+    },
+    "institutions": [
+      {
+        "name": "Texas A&M University",
+        "url": "https://www.tamu.edu/",
+        "logo": "institutions/2611.08946.png",
+        "logo_source": "https://www.tamu.edu/_files/icons/favicon/apple-touch-icon-57x57.png"
+      }
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "self-evolution",
+      "code-harness",
+      "real-robot",
+      "safety-verification"
+    ]
+  },
+  "https://arxiv.org/abs/2612.40243": {
+    "source": "https://arxiv.org/abs/2612.40243",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40243",
+    "authors": [
+      "Xingrong Diao",
+      "Hui Cheng"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40243"
+    },
+    "institutions": [],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "self-evolving",
+      "interface": "hybrid"
+    },
+    "topics": [
+      "self-evolution",
+      "code-harness",
+      "humanoid-dexterous",
+      "manipulation",
+      "navigation"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38446": {
+    "source": "https://arxiv.org/abs/2612.38446",
+    "date": "2026-12-23",
+    "date_source": "https://arxiv.org/abs/2612.38446",
+    "authors": [
+      "Tianshan Zhang",
+      "Arsh Chawla",
+      "Akira Zhao",
+      "Yue Yang",
+      "Hao Tang",
+      "Zeyu Zhang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.38446"
+    },
+    "institutions": [
+      {
+        "name": "Peking University",
+        "url": "https://www.pku.edu.cn/",
+        "logo": "institutions/b26f74c5b62b.ico",
+        "logo_source": "https://www.pku.edu.cn/favicon.ico"
+      },
+      {
+        "name": "MainCode",
+        "url": "https://maincode.com/",
+        "logo": "institutions/ed27b0b958f9.svg",
+        "logo_source": "https://maincode.com/assets/favicon.svg"
+      }
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "direct-commands"
+    },
+    "topics": [
+      "manipulation",
+      "cua-streaming",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38306": {
+    "source": "https://arxiv.org/abs/2612.38306",
+    "date": "2026-12-23",
+    "date_source": "https://arxiv.org/abs/2612.38306",
+    "authors": [
+      "Guangyang Wu",
+      "Zhibin Qin",
+      "Wenting Luan",
+      "Xiufeng Song",
+      "Wenzhen Li",
+      "Xinchao Wang",
+      "Yongbin Zheng",
+      "Xiaohong Liu"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.38306"
+    },
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "url": "https://www.sjtu.edu.cn/",
+        "logo": "institutions/18ff21907047.png",
+        "logo_source": "https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png"
+      },
+      {
+        "name": "National University of Singapore",
+        "url": "https://nus.edu.sg/",
+        "logo": "institutions/nus.png",
+        "logo_source": "https://www.comp.nus.edu.sg/wp-content/uploads/2023/09/cropped-favicon-192x192.png"
+      },
+      {
+        "name": "National University of Defense Technology",
+        "url": "https://www.nudt.edu.cn/",
+        "logo": "institutions/070eaf06e3fd.png",
+        "logo_source": "https://www.nudt.edu.cn/images/favicon.ico"
+      },
+      {
+        "name": "Shanghai Innovation Institute",
+        "url": "https://www.sii.edu.cn/",
+        "logo": "institutions/bed28e8b6550.ico",
+        "logo_source": "https://www.sii.edu.cn/_upload/tpl/00/09/9/template9/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "static",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "real2sim-world",
+      "safety-verification",
+      "code-harness",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38163": {
+    "source": "https://arxiv.org/abs/2612.38163",
+    "date": "2026-12-23",
+    "date_source": "https://arxiv.org/abs/2612.38163",
+    "authors": [
+      "Wanqi Zhong",
+      "Tianyu Xin",
+      "Jiankun Zhong",
+      "Haoran Liao",
+      "Heyang Yu",
+      "Haomin Li",
+      "Mingkang Zhang",
+      "Xiaobiao Du",
+      "Jie Tan",
+      "Yiming Wang",
+      "Haotian Shen",
+      "Bo Peng",
+      "Zizhuo Wang",
+      "Weitao Xiong",
+      "Kexu Li",
+      "Zhenyi Yang",
+      "Zhenyu Yang",
+      "Jiakang Jin",
+      "Chi Wan",
+      "Liyi Luo",
+      "Yongliang Shi",
+      "Haoxi Ran",
+      "Xiaoyu Tian",
+      "Haozhe Lou",
+      "Yiming Li"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.38163"
+    },
+    "institutions": [
+      {
+        "name": "Litchi AI",
+        "url": "https://github.com/Litchi-AI"
+      }
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "real2sim-world",
+      "code-harness",
+      "self-evolution",
+      "manipulation",
+      "navigation",
+      "real-robot"
+    ]
   }
 }

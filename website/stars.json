@@ -82,6 +82,11 @@
       "label": "12",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "aigeeksgroup/jevbot": {
+      "count": 3,
+      "label": "3",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "aim-uofa/roboharness-rl": {
       "count": 34,
       "label": "34",
@@ -136,6 +141,11 @@
       "count": 687,
       "label": "687",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "apple-aiml-research/ml-amp": {
+      "count": 249,
+      "label": "249",
+      "updated_at": "2026-12-25T08:45:00+00:00"
     },
     "apple-aiml-research/ml-flint": {
       "count": 4,
@@ -502,6 +512,11 @@
       "label": "7",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "fiue762/anyrua": {
+      "count": 8,
+      "label": "8",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "forall-labs/opencap": {
       "count": 1,
       "label": "1",
@@ -587,6 +602,11 @@
       "label": "1.1k",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "gulucaptain/dexskydive": {
+      "count": 12,
+      "label": "12",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "gym-anything/robotics": {
       "count": 56,
       "label": "56",
@@ -606,6 +626,11 @@
       "count": 3,
       "label": "3",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "hbboooo/prudent-nav": {
+      "count": 0,
+      "label": "0",
+      "updated_at": "2026-12-25T08:45:00+00:00"
     },
     "hdacnw/guava-release": {
       "count": 65,
@@ -752,6 +777,11 @@
       "label": "12",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "islinxu/kinesis": {
+      "count": 9,
+      "label": "9",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "jackbjed/embodied-astra-robomme": {
       "count": 4,
       "label": "4",
@@ -882,6 +912,11 @@
       "label": "8",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "lezheng-x/rua-mm": {
+      "count": 4,
+      "label": "4",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "lianegalanti/pigey": {
       "count": 83,
       "label": "83",
@@ -907,10 +942,25 @@
       "label": "10",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "linkerbot-org/dexgauge": {
+      "count": 4,
+      "label": "4",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
+    "linkerbot-org/dexgauge-arena": {
+      "count": 2,
+      "label": "2",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "linqi-han/forcelab": {
       "count": 1,
       "label": "1",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "litchi-ai/litchicore": {
+      "count": 121,
+      "label": "121",
+      "updated_at": "2026-12-25T08:45:00+00:00"
     },
     "littleor/rua-leaderboards": {
       "count": 9,
@@ -1198,9 +1248,9 @@
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "openmoss/openeta": {
-      "count": 243,
-      "label": "243",
-      "updated_at": "2026-12-21T08:28:26.644237+00:00"
+      "count": 244,
+      "label": "244",
+      "updated_at": "2026-12-25T08:45:00+00:00"
     },
     "openmoss/vlabench": {
       "count": 482,
@@ -1311,6 +1361,11 @@
       "count": 48,
       "label": "48",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "proception-ai/pro-digi": {
+      "count": 0,
+      "label": "0",
+      "updated_at": "2026-12-25T08:45:00+00:00"
     },
     "pujiayue/homesafe-bench": {
       "count": 10,
@@ -1617,6 +1672,11 @@
       "label": "31",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "ruili3/auro-rua": {
+      "count": 9,
+      "label": "9",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "rxjfighting/roam-bench": {
       "count": 23,
       "label": "23",
@@ -1682,6 +1742,11 @@
       "label": "10",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "sii-esilab/skydivetolab": {
+      "count": 2,
+      "label": "2",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "sjtu-deepvisionlab/roboinf": {
       "count": 32,
       "label": "32",
@@ -1716,6 +1781,11 @@
       "count": 5,
       "label": "5",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "stellaredge-ai/auriga-atom": {
+      "count": 0,
+      "label": "0",
+      "updated_at": "2026-12-25T08:45:00+00:00"
     },
     "stevenkkxs/sera": {
       "count": 6,
@@ -1892,6 +1962,11 @@
       "label": "22",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "wuro-ai/worldrua": {
+      "count": 7,
+      "label": "7",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "wzdthu/nativerua": {
       "count": 10,
       "label": "10",
@@ -2022,6 +2097,11 @@
       "label": "3",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "zhaolin-sun-ai/uni-mapx": {
+      "count": 8,
+      "label": "8",
+      "updated_at": "2026-12-25T08:45:00+00:00"
+    },
     "zhihongcui/reins": {
       "count": 0,
       "label": "0",
@@ -2031,6 +2111,11 @@
       "count": 215,
       "label": "215",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "zhuqinfeng1999/leash": {
+      "count": 14,
+      "label": "14",
+      "updated_at": "2026-12-25T08:45:00+00:00"
     },
     "zju3dv/supernav": {
       "count": 322,

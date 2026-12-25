@@ -29535,5 +29535,178 @@
       "real-robot",
       "code-harness"
     ]
+  },
+  "https://arxiv.org/abs/2612.35350": {
+    "source": "https://arxiv.org/abs/2612.35350",
+    "date": "2026-12-21",
+    "date_source": "https://arxiv.org/abs/2612.35350",
+    "authors": [
+      "Congsheng Xu",
+      "Mingzhe Ye",
+      "Xiaoqian Wu",
+      "Zhihong Liu",
+      "Xiangcheng Liu",
+      "Chengrui Wu",
+      "Jianbo Zhou",
+      "Yaping Li",
+      "Yiqing Wang",
+      "Haotian He",
+      "Yi Yang",
+      "Yiyang Chen",
+      "Shuai Chen",
+      "Ziheng Xi",
+      "Jiacheng Li",
+      "Wei Xiao",
+      "Yiming Chen",
+      "Jiachun Jin",
+      "Zetong Zhou",
+      "Yifan Han",
+      "Zhe Shuai",
+      "Yitian Liu",
+      "Zhaohui Yang",
+      "Xinyan Le",
+      "Yanming Shao",
+      "Junting Chen",
+      "Zhongxi Chen",
+      "Zhixuan Liang",
+      "Qixuan Zhang",
+      "Jiawei Wang",
+      "Yihong Dong",
+      "Haonan Wang",
+      "Qi Zhang",
+      "Zhisheng Zheng",
+      "Wenchao Yue",
+      "Yao Mu",
+      "Zhijie Deng",
+      "Xiaokang Yang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.35350"
+    },
+    "institutions": [
+      {
+        "name": "Sharpa Robotics",
+        "url": "https://www.sharpa.com/"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "url": "https://www.sjtu.edu.cn/",
+        "logo": "institutions/18ff21907047.png",
+        "logo_source": "https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png"
+      },
+      {
+        "name": "Hyper3D.AI",
+        "url": "https://hyper3d.ai/"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "url": "https://www.ustc.edu.cn/",
+        "logo": "institutions/e782b66708ca.ico",
+        "logo_source": "https://www.ustc.edu.cn/news/images/ustc.ico"
+      },
+      {
+        "name": "South China University of Technology",
+        "url": "https://www.scut.edu.cn/",
+        "logo": "institutions/b053135cdbaa.ico",
+        "logo_source": "https://www.scut.edu.cn/favicon.ico"
+      },
+      {
+        "name": "The Chinese University of Hong Kong",
+        "url": "https://www.cuhk.edu.hk/",
+        "logo": "institutions/019914e9f09f.ico",
+        "logo_source": "https://www.cuhk.edu.hk/favicon.ico"
+      },
+      {
+        "name": "Peking University",
+        "url": "https://www.pku.edu.cn/",
+        "logo": "institutions/b26f74c5b62b.ico",
+        "logo_source": "https://www.pku.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Fudan University",
+        "url": "https://www.fudan.edu.cn/",
+        "logo": "institutions/9e6d695284ef.ico",
+        "logo_source": "https://www.fudan.edu.cn/_upload/tpl/00/0e/14/template14/images/favicon.ico"
+      },
+      {
+        "name": "Shanghai Innovation Institute",
+        "url": "https://www.sii.edu.cn/",
+        "logo": "institutions/bed28e8b6550.ico",
+        "logo_source": "https://www.sii.edu.cn/_upload/tpl/00/09/9/template9/favicon.ico"
+      },
+      {
+        "name": "Zhejiang University",
+        "url": "https://www.zju.edu.cn/",
+        "logo": "institutions/0ee75557079d.ico",
+        "logo_source": "https://www.zju.edu.cn/_upload/tpl/0b/bf/3007/template3007/favicon.ico"
+      },
+      {
+        "name": "Westlake University",
+        "url": "https://www.westlake.edu.cn/",
+        "logo": "institutions/530ecf328b64.ico",
+        "logo_source": "https://www.westlake.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Institute of Automation, Chinese Academy of Sciences",
+        "url": "https://www.ia.cas.cn/",
+        "logo": "institutions/56335587d9f6.png",
+        "logo_source": "https://www.google.com/s2/favicons?domain=www.ia.cas.cn&sz=64"
+      },
+      {
+        "name": "The University of Hong Kong",
+        "url": "https://www.hku.hk/",
+        "logo": "institutions/d8645ef2ec72.png",
+        "logo_source": "https://www.hku.hk/etc.clientlibs/hkucms/clientlibs/clientlib-site/resources/icon-192x192.png"
+      },
+      {
+        "name": "National University of Singapore",
+        "url": "https://nus.edu.sg/",
+        "logo": "institutions/nus.png",
+        "logo_source": "https://www.comp.nus.edu.sg/wp-content/uploads/2023/09/cropped-favicon-192x192.png"
+      },
+      {
+        "name": "Wuhan University",
+        "url": "https://www.whu.edu.cn/",
+        "logo": "institutions/30395478fabc.png",
+        "logo_source": "https://www.whu.edu.cn/new2024/images/favicon.png"
+      },
+      {
+        "name": "ShanghaiTech University",
+        "url": "https://www.shanghaitech.edu.cn/",
+        "logo": "institutions/6e3bc0c4ee0c.ico",
+        "logo_source": "https://www.shanghaitech.edu.cn/_upload/tpl/00/20/32/template32/images/favicon.ico"
+      },
+      {
+        "name": "Princeton University",
+        "url": "https://www.princeton.edu/",
+        "logo": "institutions/a0494f75d64f.png",
+        "logo_source": "https://www.princeton.edu/themes/custom/hobbes/icons/favicon-16x16.png"
+      },
+      {
+        "name": "University of Cambridge",
+        "url": "https://www.cam.ac.uk/",
+        "logo": "institutions/5fe60afe7c3c.ico",
+        "logo_source": "https://www.cam.ac.uk/themes/upstream/cambridge_theme/favicon.ico"
+      },
+      {
+        "name": "Tsinghua University",
+        "url": "https://www.tsinghua.edu.cn/",
+        "logo": "institutions/896430aee7f5.ico",
+        "logo_source": "https://www.tsinghua.edu.cn/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "self-evolving",
+      "interface": "hybrid"
+    },
+    "topics": [
+      "real2sim-world",
+      "self-evolution",
+      "manipulation",
+      "code-harness"
+    ]
   }
 }

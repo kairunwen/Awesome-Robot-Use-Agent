@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 797)
+        self.assertEqual(total, 799)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -139,7 +139,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Exact section entry counts
         for ident, count in [
-            ('articles', 11),
+            ('articles', 13),
             ('papers', 453),
             ('open-source', 108),
             ('benchmarks', 134),
@@ -151,9 +151,11 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(len(page.select(f'#{ident} .entry')), count, ident)
 
         # Articles rendered as reading entries; Blogs restored between Learning Resources and Related Links
-        self.assertEqual(len(page.select('#articles .reading-entry')), 11)
-        self.assertEqual(len(page.select('#articles .reading-resources')), 11)
+        self.assertEqual(len(page.select('#articles .reading-entry')), 13)
+        self.assertEqual(len(page.select('#articles .reading-resources')), 13)
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://yliangwu.github.io/agents-for-dexterous-hands/en.html"]'))
+        self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot"]'))
+        self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://robocurve.org/blog/codex-vs-inspect-robots/"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://research.nvidia.com/labs/srl/projects/astranomy/"]'))
         self.assertEqual([a['href'] for a in page.select('#blogs .entry strong a')], [
             'https://kairunwen.github.io/blog/reset-2026.html',

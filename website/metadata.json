@@ -29503,5 +29503,37 @@
       "safety-verification",
       "vla-steering"
     ]
+  },
+  "https://arxiv.org/abs/2612.40532": {
+    "source": "https://arxiv.org/abs/2612.40532",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.40532",
+    "authors": [
+      "WorldEngine AI Inc.",
+      "Boqian Li",
+      "Changhao Song",
+      "Jieyu Zhao",
+      "Haonan Chang",
+      "Jiawei Yang",
+      "Di Huang",
+      "Yue Wang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.40532"
+    },
+    "institutions": [
+      {
+        "name": "WorldEngine AI Inc.",
+        "url": "https://worldengine.ai/"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "humanoid-dexterous",
+      "real-robot",
+      "code-harness"
+    ]
   }
 }

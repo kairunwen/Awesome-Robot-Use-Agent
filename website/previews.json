@@ -2058,5 +2058,9 @@
   "https://robocurve.org/blog/codex-vs-inspect-robots/": {
     "image": "https://robocurve.org/blog/codex-vs-inspect-robots/og.png",
     "source": "https://robocurve.org/blog/codex-vs-inspect-robots/"
+  },
+  "https://arxiv.org/abs/2612.36600": {
+    "image": "previews/2ef3e646ffebf921.jpg",
+    "source": "https://arxiv.org/pdf/2612.36600"
   }
 }

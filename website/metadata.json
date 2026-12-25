@@ -29569,5 +29569,36 @@
         "logo_source": "https://robocurve.org/assets/logo/robocurve-mark-v2.svg"
       }
     ]
+  },
+  "https://arxiv.org/abs/2612.36600": {
+    "source": "https://arxiv.org/abs/2612.36600",
+    "date": "2026-12-22",
+    "date_source": "https://arxiv.org/abs/2612.36600",
+    "authors": [
+      "Haoran Lv",
+      "Yongchang Yu",
+      "Manqin Wang",
+      "Chengjin Ni"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.36600"
+    },
+    "institutions": [
+      {
+        "name": "BitMiracle AI Lab"
+      }
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "cua-streaming",
+      "manipulation",
+      "safety-verification"
+    ]
   }
 }

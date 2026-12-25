@@ -312,6 +312,11 @@
       "label": "0",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "delin1001/ruadive": {
+      "count": 42,
+      "label": "42",
+      "updated_at": "2026-12-25T08:00:00+00:00"
+    },
     "dexmal/auto-insert": {
       "count": 22,
       "label": "22",
@@ -1036,6 +1041,11 @@
       "count": 167,
       "label": "167",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "mosi-ai/jevstream-rua": {
+      "count": 39,
+      "label": "39",
+      "updated_at": "2026-12-25T08:00:00+00:00"
     },
     "motor-mind/motormind-code": {
       "count": 113,
@@ -1786,6 +1796,11 @@
       "count": 10,
       "label": "10",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "ultrafast-embodied/ultrafast-embodied": {
+      "count": 168,
+      "label": "168",
+      "updated_at": "2026-12-25T08:00:00+00:00"
     },
     "umass-embodied-agi/prime": {
       "count": 14,

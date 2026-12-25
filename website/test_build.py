@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 796)
+        self.assertEqual(total, 797)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -142,7 +142,7 @@ class WebsiteTest(unittest.TestCase):
             ('articles', 11),
             ('papers', 453),
             ('open-source', 108),
-            ('benchmarks', 133),
+            ('benchmarks', 134),
             ('social-demos', 63),
             ('learning-resources', 8),
             ('blogs', 9),
@@ -362,11 +362,12 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('Show-Harness Data', show_harness.select_one('.reading-details').get_text())
         self.assertIn('GUMI demonstration collection', show_harness.get_text())
 
-        # Benchmarks unified SSOT (133 entries, 133 covers — 100% covers after moving pure non-paper leaderboards to Open Source Evaluation & Observability Tooling)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 133)
-        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 133)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 133)
+        # Benchmarks unified SSOT (134 entries, 134 covers — 100% covers after moving pure non-paper leaderboards to Open Source Evaluation & Observability Tooling)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 134)
+        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 134)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 134)
         for new_bench in (
+            'https://arxiv.org/abs/2612.40532',  # WEDex
             'https://arxiv.org/abs/2612.37516',  # RUA-Arena
             'https://arxiv.org/abs/2612.37610',  # Speak, Plan, Switch
             'https://arxiv.org/abs/2612.37604',  # Body-of-Thought

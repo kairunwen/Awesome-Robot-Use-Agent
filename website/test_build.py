@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 798)
+        self.assertEqual(total, 799)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -140,7 +140,7 @@ class WebsiteTest(unittest.TestCase):
         # Exact section entry counts
         for ident, count in [
             ('articles', 11),
-            ('papers', 454),
+            ('papers', 455),
             ('open-source', 108),
             ('benchmarks', 134),
             ('social-demos', 63),
@@ -279,12 +279,13 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 454)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 455)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 18)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 436)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 436)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 454)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 437)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 437)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 455)
         for new_paper in (
+            'https://arxiv.org/abs/2612.41437',  # RUA-R1
             'https://arxiv.org/abs/2612.39739',  # The Harness
             'https://arxiv.org/abs/2612.38661',  # Robo-Pi
             'https://arxiv.org/abs/2612.35350',  # Project MoMaInf

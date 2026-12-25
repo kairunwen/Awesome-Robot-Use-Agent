@@ -29708,5 +29708,110 @@
       "manipulation",
       "code-harness"
     ]
+  },
+  "https://arxiv.org/abs/2612.41437": {
+    "source": "https://arxiv.org/abs/2612.41437",
+    "date": "2026-12-24",
+    "date_source": "https://arxiv.org/abs/2612.41437",
+    "authors": [
+      "Zhexuan Xu",
+      "Yuchen Yan",
+      "Zuojun Li",
+      "Ke Cheng",
+      "Changwei Peng",
+      "Hao Lin",
+      "Chunyang Zhu",
+      "Zhen Guo",
+      "Zhanpeng Huang",
+      "Ranwen Jia",
+      "Caizimu Shen",
+      "Jialin Zhang",
+      "Xu Fu",
+      "Lei Ke",
+      "Zhijun Chen",
+      "Yanghao Li",
+      "Wenhao Tang",
+      "Wenbo Li",
+      "Yinuo Chen",
+      "Qi Yao",
+      "Ke Yang",
+      "Weiyang Wang",
+      "Shengbang Liu",
+      "Yufan Chen",
+      "Haoyang Yu",
+      "Tianlin Li",
+      "Quanlu Zhang",
+      "Boxun Li",
+      "Feng Gao",
+      "Chao Yu",
+      "Yu Wang"
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.41437"
+    },
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "url": "https://www.tsinghua.edu.cn/",
+        "logo": "institutions/896430aee7f5.ico",
+        "logo_source": "https://www.tsinghua.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Striding AI",
+        "url": "https://www.striding.ai/",
+        "logo": "institutions/e16226b28857.png",
+        "logo_source": "https://www.striding.ai/favicon.ico"
+      },
+      {
+        "name": "Infinigence-AI",
+        "url": "https://www.infini-ai.com/"
+      },
+      {
+        "name": "Sichuan University",
+        "url": "https://www.scu.edu.cn/",
+        "logo": "institutions/1b9ce65b3b64.png",
+        "logo_source": "https://www.scu.edu.cn/images/favicon.png"
+      },
+      {
+        "name": "Xi'an Jiaotong University",
+        "url": "https://www.xjtu.edu.cn/",
+        "logo": "institutions/231c575ff2c9.ico",
+        "logo_source": "https://www.xjtu.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Nanjing University",
+        "url": "https://www.nju.edu.cn/",
+        "logo": "institutions/3e8ca55becad.png",
+        "logo_source": "https://www.nju.edu.cn/images/favicon.png"
+      },
+      {
+        "name": "Huazhong University of Science and Technology",
+        "url": "https://www.hust.edu.cn/",
+        "logo": "institutions/7940b8a35d1b.ico",
+        "logo_source": "https://www.hust.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Shandong University"
+      },
+      {
+        "name": "Peking University",
+        "url": "https://www.pku.edu.cn/",
+        "logo": "institutions/b26f74c5b62b.ico",
+        "logo_source": "https://www.pku.edu.cn/favicon.ico"
+      }
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "real2sim-world",
+      "real-robot"
+    ]
   }
 }

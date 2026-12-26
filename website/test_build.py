@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 830)
+        self.assertEqual(total, 831)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -82,7 +82,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertTrue(demos_path.is_file())
         demos_text = demos_path.read_text(encoding='utf-8')
         demos_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(demos_text), 'html.parser')
-        self.assertEqual(len(demos_dom.select('.demo-gallery-card')), 63)
+        self.assertEqual(len(demos_dom.select('.demo-gallery-card')), 64)
         self.assertNotIn('src="assets/', demos_text)
         self.assertIn('src="../assets/', demos_text)
         self.assertIn('docs/social-demos.md', raw_readme)
@@ -143,7 +143,7 @@ class WebsiteTest(unittest.TestCase):
             ('papers', 472),
             ('open-source', 115),
             ('benchmarks', 138),
-            ('social-demos', 63),
+            ('social-demos', 64),
             ('learning-resources', 8),
             ('blogs', 9),
             ('related-links', 12),
@@ -514,7 +514,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#social-demos #demo-order'))
         self.assertIsNotNone(page.select_one('#social-demos #demo-task'))
         cards = page.select('#social-demos .demo-card')
-        self.assertEqual(len(cards), 63)
+        self.assertEqual(len(cards), 64)
         self.assertEqual(len(page.select('.demo-grid')), 3)
         self.assertEqual({e['data-demo'] for e in page.select('.entry[data-demo]')}, {'real', 'simulation', 'perception'})
         self.assertEqual({e['data-demo-intro'] for e in page.select('[data-demo-intro]')}, {'real', 'simulation', 'perception'})

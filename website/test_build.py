@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 831)
+        self.assertEqual(total, 847)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -109,7 +109,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Header badges reflect exact Tier 2 totals
         self.assertIn(f'/badge/Resources-{total}-', source)
-        self.assertIn('/badge/Open_Source-115-', source)
+        self.assertIn('/badge/Open_Source-122-', source)
         self.assertIn(f'/badge/Demo-{len(page.select(".entry[data-demo]"))}-', source)
 
         # Top-level MECE H2 groups & nav buttons
@@ -140,9 +140,9 @@ class WebsiteTest(unittest.TestCase):
         # Exact section entry counts
         for ident, count in [
             ('articles', 13),
-            ('papers', 472),
-            ('open-source', 115),
-            ('benchmarks', 138),
+            ('papers', 479),
+            ('open-source', 122),
+            ('benchmarks', 140),
             ('social-demos', 64),
             ('learning-resources', 8),
             ('blogs', 9),
@@ -213,12 +213,12 @@ class WebsiteTest(unittest.TestCase):
             'Evaluation & Observability Tooling',
             'Perception, Planning & Control Primitives',
         ])
-        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [46, 16, 21, 7, 25])
+        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [51, 17, 21, 8, 25])
         self.assertEqual([d.has_attr('open') for d in oss_disclosures], [False, False, False, False, False])
         self.assertEqual([b.get_text() for b in page.select('#open-source [data-oss-sort]')], ['Curated', 'Most stars'])
-        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 116)
+        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 123)
         self.assertFalse(page.select('#open-source img[src*="img.shields.io/github/stars/"]'))
-        self.assertEqual(len(page.select('#open-source details.entry-notes')), 87)
+        self.assertEqual(len(page.select('#open-source details.entry-notes')), 94)
 
         # AgenticROS preserves paragraph structure inside hydrated .entry-notes
         agenticros = page.find('span', class_='entry-title', string='AgenticROS').find_parent('details', class_='entry')
@@ -243,6 +243,11 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/isLinXu/Kinesis'))
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/zhaolin-Sun-AI/Uni-MapX'))
         self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/LeZheng-x/RUA-mm'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/OpenMOSS/OpenETA-RL'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/boss-server-ops/OmniRUA'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/RUA-RSI/RUA-RSI'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/JayCheng113/Rehearse-4B'))
+        self.assertIsNotNone(oss_disclosures[0].find('a', href='https://github.com/yanlaihe/AMP1-Touch'))
         jevstream = oss_disclosures[0].find('a', href='https://github.com/Mosi-AI/JevStream-RUA').find_parent(class_='entry')
         jevstream_interface = jevstream.find('dt', string='Interface').find_next_sibling('dd')
         self.assertIn('original code license pending approval', ''.join(jevstream_interface.find_all(string=True, recursive=False)).lower())
@@ -258,6 +263,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/google-deepmind/robotics-antigravity-plugin'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/YidaYang/embodify'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/Extelligence-ai/bagel'))
+        self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/NelsenEW/rost2'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/wise-vision/ros2_mcp'))
         self.assertIsNotNone(oss_disclosures[1].find('a', href='https://github.com/abdumutalipabay0/itwalks'))
         self.assertIsNotNone(oss_disclosures[2].find('a', href='https://github.com/embodied-ai-nexus/Eden'))
@@ -273,6 +279,7 @@ class WebsiteTest(unittest.TestCase):
             ['https://img.shields.io/github/stars/real2gym/Real2Gym.json', 'https://img.shields.io/github/stars/real2gym/R2G_Agent.json'],
         )
         self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/Littleor/RUA-Leaderboards'))
+        self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/remote-controlled-man/roborundiff'))
         self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/benchflow-ai/robouse'))
         self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/robojongit/thinkopenrobots'))
         self.assertIsNotNone(oss_disclosures[3].find('a', href='https://github.com/Agentic-Intelligence-Lab/ruaboard'))
@@ -292,11 +299,11 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 472)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 479)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 18)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 454)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 454)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 472)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 461)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 461)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 479)
         for new_paper in (
             'https://arxiv.org/abs/2612.41437',  # RUA-R1
             'https://arxiv.org/abs/2612.41434',  # ProDigi
@@ -315,6 +322,13 @@ class WebsiteTest(unittest.TestCase):
             'https://arxiv.org/abs/2612.38446',  # JevBot
             'https://arxiv.org/abs/2612.38306',  # WorldRUA
             'https://arxiv.org/abs/2612.38163',  # Litchi
+            'https://arxiv.org/abs/2612.41074',  # ForeGuard
+            'https://arxiv.org/abs/2612.40964',  # MoRA-World
+            'https://arxiv.org/abs/2612.40251',  # InteractionGym
+            'https://arxiv.org/abs/2612.39037',  # SKIM
+            'https://arxiv.org/abs/2612.38342',  # CoCo
+            'https://arxiv.org/abs/2612.38068',  # WAM-Guard
+            'https://arxiv.org/abs/2612.37328',  # AgenDexGrasp
             'https://arxiv.org/abs/2612.39739',  # The Harness
             'https://arxiv.org/abs/2612.38661',  # Robo-Pi
             'https://arxiv.org/abs/2612.35350',  # Project MoMaInf
@@ -398,11 +412,13 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('GUMI demonstration collection', show_harness.get_text())
 
         # Benchmarks unified SSOT (134 entries, 134 covers — 100% covers after moving pure non-paper leaderboards to Open Source Evaluation & Observability Tooling)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 138)
-        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 138)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 138)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 140)
+        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 140)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 140)
         for new_bench in (
+            'https://arxiv.org/abs/2612.41439',  # Seasoned Place
             'https://arxiv.org/abs/2612.41209',  # AWKN-Mark
+            'https://arxiv.org/abs/2612.36576',  # CoMeBench
             'https://arxiv.org/abs/2612.40954',  # EmbodiedPerf
             'https://arxiv.org/abs/2612.40532',  # WEDex
             'https://arxiv.org/abs/2612.38776',  # IFRoboEval
@@ -557,6 +573,16 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('lezheng-x/rua-mm', stars_data['repos'])
         self.assertIn('litchi-ai/litchicore', stars_data['repos'])
         self.assertIn('apple-aiml-research/ml-amp', stars_data['repos'])
+        self.assertIn('openmoss/openeta-rl', stars_data['repos'])
+        self.assertIn('boss-server-ops/omnirua', stars_data['repos'])
+        self.assertIn('rua-rsi/rua-rsi', stars_data['repos'])
+        self.assertIn('nelsenew/rost2', stars_data['repos'])
+        self.assertIn('jaycheng113/rehearse-4b', stars_data['repos'])
+        self.assertIn('remote-controlled-man/roborundiff', stars_data['repos'])
+        self.assertIn('yanlaihe/amp1-touch', stars_data['repos'])
+        self.assertIn('hzeroto/coevodagger', stars_data['repos'])
+        self.assertIn('hexafuture/urai', stars_data['repos'])
+        self.assertIn('williamlyh/interactiongym', stars_data['repos'])
 
     def test_reading_entry_star_normalization_and_logo_fallback(self):
         links = BeautifulSoup(

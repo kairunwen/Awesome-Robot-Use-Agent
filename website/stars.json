@@ -217,6 +217,11 @@
       "label": "23",
       "updated_at": "2026-12-23T17:35:00+00:00"
     },
+    "boss-server-ops/omnirua": {
+      "count": 2,
+      "label": "2",
+      "updated_at": "2026-12-27T14:55:00+00:00"
+    },
     "boxjod/loopros_client": {
       "count": 7,
       "label": "7",
@@ -667,6 +672,11 @@
       "label": "32",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "hexafuture/urai": {
+      "count": 25,
+      "label": "25",
+      "updated_at": "2026-12-27T14:55:00+00:00"
+    },
     "hjyao00/awesome-agentic-mllms": {
       "count": 221,
       "label": "221",
@@ -688,9 +698,9 @@
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "horizonrobotics/holoagent": {
-      "count": 452,
-      "label": "452",
-      "updated_at": "2026-12-23T17:35:00+00:00"
+      "count": 453,
+      "label": "453",
+      "updated_at": "2026-12-27T14:55:00+00:00"
     },
     "hu-xiao-max/dexgpt": {
       "count": 36,
@@ -726,6 +736,11 @@
       "count": 26,
       "label": "26",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "hzeroto/coevodagger": {
+      "count": 7,
+      "label": "7",
+      "updated_at": "2026-12-27T14:55:00+00:00"
     },
     "ianhequn/agent-home-robot-hub": {
       "count": 199,
@@ -801,6 +816,11 @@
       "count": 37,
       "label": "37",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "jaycheng113/rehearse-4b": {
+      "count": 0,
+      "label": "0",
+      "updated_at": "2026-12-27T14:55:00+00:00"
     },
     "jd-opensource/anydive": {
       "count": 685,
@@ -963,9 +983,9 @@
       "updated_at": "2026-12-25T08:45:00+00:00"
     },
     "littleor/rua-leaderboards": {
-      "count": 9,
-      "label": "9",
-      "updated_at": "2026-12-24T08:56:00+00:00"
+      "count": 25,
+      "label": "25",
+      "updated_at": "2026-12-27T14:55:00+00:00"
     },
     "littleor/turborua": {
       "count": 35,
@@ -1092,6 +1112,11 @@
       "label": "167",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "morphi-ai/mora-world": {
+      "count": 22,
+      "label": "22",
+      "updated_at": "2026-12-27T14:55:00+00:00"
+    },
     "mosi-ai/jevstream-rua": {
       "count": 39,
       "label": "39",
@@ -1116,6 +1141,11 @@
       "count": 11,
       "label": "11",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "nelsenew/rost2": {
+      "count": 7,
+      "label": "7",
+      "updated_at": "2026-12-27T14:55:00+00:00"
     },
     "nikesong/desk-harness": {
       "count": 72,
@@ -1251,6 +1281,11 @@
       "count": 244,
       "label": "244",
       "updated_at": "2026-12-25T08:45:00+00:00"
+    },
+    "openmoss/openeta-rl": {
+      "count": 7,
+      "label": "7",
+      "updated_at": "2026-12-27T14:55:00+00:00"
     },
     "openmoss/vlabench": {
       "count": 482,
@@ -1426,6 +1461,11 @@
       "count": 35,
       "label": "35",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "remote-controlled-man/roborundiff": {
+      "count": 0,
+      "label": "0",
+      "updated_at": "2026-12-27T14:55:00+00:00"
     },
     "rle-bench/rle-bench": {
       "count": 81,
@@ -1667,6 +1707,11 @@
       "label": "0",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "rua-rsi/rua-rsi": {
+      "count": 1,
+      "label": "1",
+      "updated_at": "2026-12-27T14:55:00+00:00"
+    },
     "ruckbreasoning/roboharn-evo": {
       "count": 31,
       "label": "31",
@@ -1736,6 +1781,11 @@
       "count": 686,
       "label": "686",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "sii-esilab/coco": {
+      "count": 2,
+      "label": "2",
+      "updated_at": "2026-12-27T14:55:00+00:00"
     },
     "sii-esilab/rac-nav": {
       "count": 10,
@@ -1927,6 +1977,11 @@
       "label": "106",
       "updated_at": "2026-12-23T17:35:00+00:00"
     },
+    "williamlyh/interactiongym": {
+      "count": 45,
+      "label": "45",
+      "updated_at": "2026-12-27T14:55:00+00:00"
+    },
     "winniechen2002/embodied-playground": {
       "count": 14,
       "label": "14",
@@ -2026,6 +2081,11 @@
       "count": 4,
       "label": "4",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "yanlaihe/amp1-touch": {
+      "count": 5,
+      "label": "5",
+      "updated_at": "2026-12-27T14:55:00+00:00"
     },
     "yidayang/embodify": {
       "count": 5,

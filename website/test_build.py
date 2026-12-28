@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 847)
+        self.assertEqual(total, 848)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -139,7 +139,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Exact section entry counts
         for ident, count in [
-            ('articles', 13),
+            ('articles', 14),
             ('papers', 479),
             ('open-source', 122),
             ('benchmarks', 140),
@@ -151,8 +151,9 @@ class WebsiteTest(unittest.TestCase):
             self.assertEqual(len(page.select(f'#{ident} .entry')), count, ident)
 
         # Articles rendered as reading entries; Blogs restored between Learning Resources and Related Links
-        self.assertEqual(len(page.select('#articles .reading-entry')), 13)
-        self.assertEqual(len(page.select('#articles .reading-resources')), 13)
+        self.assertEqual(len(page.select('#articles .reading-entry')), 14)
+        self.assertEqual(len(page.select('#articles .reading-resources')), 14)
+        self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://hy.tencent.com/research/hypa"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://yliangwu.github.io/agents-for-dexterous-hands/en.html"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://robocurve.org/blog/codex-vs-inspect-robots/"]'))

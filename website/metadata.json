@@ -31261,5 +31261,21 @@
       "code-harness",
       "self-evolution"
     ]
+  },
+  "https://hy.tencent.com/research/hypa": {
+    "source": "https://hy.tencent.com/research/hypa",
+    "date": "2026-12-28",
+    "date_source": "https://hy.tencent.com/research/hypa",
+    "authors": [
+      "Hypa Team"
+    ],
+    "institutions": [
+      {
+        "name": "Tencent Hunyuan",
+        "url": "https://www.tencent.com/",
+        "logo": "institutions/124d6cea98e1.png",
+        "logo_source": "https://www.tencent.com/wp-content/themes/tencent-web/assets/favicon/favicon-32x32.png"
+      }
+    ]
   }
 }

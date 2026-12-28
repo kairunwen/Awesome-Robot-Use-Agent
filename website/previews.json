@@ -2062,5 +2062,9 @@
   "https://arxiv.org/abs/2612.36600": {
     "image": "previews/2ef3e646ffebf921.jpg",
     "source": "https://arxiv.org/pdf/2612.36600"
+  },
+  "https://hy.tencent.com/research/hypa": {
+    "image": "previews/hypa-overview.jpg",
+    "source": "https://hy.tencent.com/research/hypa"
   }
 }

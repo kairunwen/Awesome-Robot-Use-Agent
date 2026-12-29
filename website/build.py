@@ -211,6 +211,10 @@ def read_readme(source, details=None):
                     if len(cells) != 3:
                         continue
                     dt = cells[0].get_text(' ', strip=True)
+                    if re.fullmatch(r'\d{6}', dt):
+                        dt = f'20{dt[:2]}-{dt[2:4]}-{dt[4:6]}'
+                    elif re.fullmatch(r'\d{4}', dt) and not dt.startswith('20'):
+                        dt = f'20{dt[:2]}-{dt[2:4]}'
                     strong = cells[1].find('strong')
                     is_star = '⭐' in cells[1].get_text(' ', strip=True)
                     work_td = soup.new_tag('td')

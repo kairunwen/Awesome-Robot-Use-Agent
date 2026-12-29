@@ -81,6 +81,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertEqual(len(papers_dom.select('table')), 7)
         self.assertTrue(all([th.get_text(' ', strip=True) for th in t.select('thead th')] == ['Date', 'Paper', 'Links'] for t in papers_dom.select('table')))
         self.assertEqual(len(papers_dom.select('tbody tr')), 498)
+        self.assertTrue(all(re.fullmatch(r'(?:\d{6}|\d{4})', tr.find('td').get_text(strip=True)) for tr in papers_dom.select('tbody tr')))
         self.assertEqual(len(papers_dom.select('details.paper-group')), 6)
         self.assertEqual(len(papers_dom.select('details.paper-group[open]')), 0)
         self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 1)

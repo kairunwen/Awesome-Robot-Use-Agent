@@ -167,6 +167,11 @@
       "label": "535",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "autolab-sai-sjtu/a2meas": {
+      "count": 28,
+      "label": "28",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
+    },
     "automatika-robotics/embodied-agents": {
       "count": 83,
       "label": "83",
@@ -181,6 +186,11 @@
       "count": 71,
       "label": "71",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "axellwppr/hitch": {
+      "count": 43,
+      "label": "43",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "behaviortree/behaviortree.cpp": {
       "count": 4344,
@@ -218,9 +228,9 @@
       "updated_at": "2026-12-23T17:35:00+00:00"
     },
     "boss-server-ops/omnirua": {
-      "count": 2,
-      "label": "2",
-      "updated_at": "2026-12-27T14:55:00+00:00"
+      "count": 11,
+      "label": "11",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "boxjod/loopros_client": {
       "count": 7,
@@ -498,9 +508,9 @@
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
     "fast-rua/ora": {
-      "count": 346,
-      "label": "346",
-      "updated_at": "2026-12-21T08:28:26.644237+00:00"
+      "count": 384,
+      "label": "384",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "fastharness/fast-harness": {
       "count": 11,
@@ -717,6 +727,11 @@
       "label": "841",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "hud-evals/rua": {
+      "count": 16,
+      "label": "16",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
+    },
     "huggingface/lerobot": {
       "count": 29610,
       "label": "29.6k",
@@ -731,6 +746,11 @@
       "count": 4,
       "label": "4",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "humyushi/midrobo": {
+      "count": 4,
+      "label": "4",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "hy-liyihan/agentic_rsr": {
       "count": 26,
@@ -817,10 +837,10 @@
       "label": "37",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
-    "jaycheng113/rehearse-4b": {
-      "count": 0,
-      "label": "0",
-      "updated_at": "2026-12-27T14:55:00+00:00"
+    "jaycheng113/rua-runup": {
+      "count": 2,
+      "label": "2",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "jd-opensource/anydive": {
       "count": 685,
@@ -851,6 +871,11 @@
       "count": 123,
       "label": "123",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "jokejoker-designer/real2dsim": {
+      "count": 9,
+      "label": "9",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "junhoo-lee/acro": {
       "count": 1,
@@ -897,6 +922,11 @@
       "label": "614",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "krafton-ai/dexharness": {
+      "count": 7,
+      "label": "7",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
+    },
     "kyunnilee/apro": {
       "count": 1,
       "label": "1",
@@ -906,6 +936,11 @@
       "count": 7,
       "label": "7",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "latentversetech/versal": {
+      "count": 19,
+      "label": "19",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "lbaa2022/llmtaskplanning": {
       "count": 94,
@@ -1283,9 +1318,9 @@
       "updated_at": "2026-12-25T08:45:00+00:00"
     },
     "openmoss/openeta-rl": {
-      "count": 7,
-      "label": "7",
-      "updated_at": "2026-12-27T14:55:00+00:00"
+      "count": 31,
+      "label": "31",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "openmoss/vlabench": {
       "count": 482,
@@ -1426,6 +1461,11 @@
       "count": 85,
       "label": "85",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "quchaosheng/workbench-mobile-home-robot": {
+      "count": 255,
+      "label": "255",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "real-stanford/reflect": {
       "count": 117,
@@ -1710,7 +1750,7 @@
     "rua-rsi/rua-rsi": {
       "count": 1,
       "label": "1",
-      "updated_at": "2026-12-27T14:55:00+00:00"
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "ruckbreasoning/roboharn-evo": {
       "count": 31,
@@ -1741,6 +1781,11 @@
       "count": 148,
       "label": "148",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "sgstq0811/libero-lens": {
+      "count": 0,
+      "label": "0",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "sgtvincent/emos": {
       "count": 81,
@@ -1781,6 +1826,11 @@
       "count": 686,
       "label": "686",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "shutongliu-dev/roboareal": {
+      "count": 7,
+      "label": "7",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "sii-esilab/coco": {
       "count": 2,
@@ -1827,6 +1877,11 @@
       "label": "1.8k",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
     },
+    "stars-disassembly/stars": {
+      "count": 1,
+      "label": "1",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
+    },
     "starvla/starroboeval": {
       "count": 5,
       "label": "5",
@@ -1851,6 +1906,11 @@
       "count": 42,
       "label": "42",
       "updated_at": "2026-12-23T17:35:00+00:00"
+    },
+    "sunnyraj10411/crane": {
+      "count": 1,
+      "label": "1",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "supersglzc/harbor-rl": {
       "count": 28,
@@ -1946,6 +2006,11 @@
       "count": 5,
       "label": "5",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "vgdxhan/xr-rua": {
+      "count": 9,
+      "label": "9",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "vicfei/roboharness": {
       "count": 4,
@@ -2087,6 +2152,11 @@
       "label": "5",
       "updated_at": "2026-12-27T14:55:00+00:00"
     },
+    "yaowu-ai/actbridge-robodojo-submission": {
+      "count": 2,
+      "label": "2",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
+    },
     "yidayang/embodify": {
       "count": 5,
       "label": "5",
@@ -2186,6 +2256,11 @@
       "count": 247,
       "label": "247",
       "updated_at": "2026-12-21T08:28:26.644237+00:00"
+    },
+    "zk-yue/duplexrua": {
+      "count": 2,
+      "label": "2",
+      "updated_at": "2026-12-29T10:59:24.561282+00:00"
     },
     "zqc3117/spotter": {
       "count": 256,

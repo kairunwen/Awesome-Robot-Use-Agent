@@ -4,7 +4,7 @@
 
 # Awesome Robot Use Agent (RUA)
 
-[![Awesome](https://img.shields.io/badge/Awesome-List-111111.svg?style=for-the-badge&labelColor=000000&logo=awesomelists&logoColor=white)](https://awesome.re) [![Website](https://img.shields.io/badge/Website-Visit-111111.svg?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=white)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/) [![Resources](https://img.shields.io/badge/Resources-876-111111.svg?style=for-the-badge&labelColor=000000&logo=readthedocs&logoColor=white)](#contents) [![Open Source](https://img.shields.io/badge/Open_Source-125-111111.svg?style=for-the-badge&labelColor=000000&logo=ros&logoColor=white)](#open-source) [![Demo](https://img.shields.io/badge/Demo-64-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](#social-demos)
+[![Awesome](https://img.shields.io/badge/Awesome-List-111111.svg?style=for-the-badge&labelColor=000000&logo=awesomelists&logoColor=white)](https://awesome.re) [![Website](https://img.shields.io/badge/Website-Visit-111111.svg?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=white)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/) [![Resources](https://img.shields.io/badge/Resources-877-111111.svg?style=for-the-badge&labelColor=000000&logo=readthedocs&logoColor=white)](#contents) [![Open Source](https://img.shields.io/badge/Open_Source-125-111111.svg?style=for-the-badge&labelColor=000000&logo=ros&logoColor=white)](#open-source) [![Demo](https://img.shields.io/badge/Demo-64-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](#social-demos)
 <br>
 [![Discord Join](https://img.shields.io/badge/Discord-Join-111111.svg?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white)](https://discord.gg/rpBvfef4b) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-111111.svg?style=for-the-badge&labelColor=000000&logo=git&logoColor=white)](#-contributing) [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg?style=for-the-badge&labelColor=000000)](LICENSE) [![GitHub Stars](https://img.shields.io/github/stars/kairunwen/Awesome-Robot-Use-Agent?style=for-the-badge&label=Stars&labelColor=000000&color=111111&logo=github&logoColor=white)](https://github.com/kairunwen/Awesome-Robot-Use-Agent) [![Kairun Follow](https://img.shields.io/badge/Kairun-Follow-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](https://x.com/KairunWen)
 
@@ -75,36 +75,27 @@ A curated collection of articles, papers, open-source projects, benchmarks, and 
 
 ## Articles
 
+> Extended summaries for all articles are stored in [`docs/details.json`](docs/details.json) and rendered interactively on the [website](https://kairunwen.github.io/Awesome-Robot-Use-Agent/#articles).
+
 <a id="blogs-and-demos"></a>
 <a id="blogs-and-perspectives"></a>
 
-- **[Hypa: Scaling Agents to the Physical World](https://hy.tencent.com/research/hypa)** — Hypa Team, Tencent Hunyuan · 2026-12-28 · **Technical blog**. Introduces Hypa (Hunyuan Physical Agent), keeping existing coding-agent harnesses (Claude Code, Codex) fixed while connecting embodiments through five privilege-free interfaces (`/spec`, `/status`, `/observe`, `/act`, `/finish`) in Tool or Code Mode. Pairs context ablations showing camera calibration outweighs depth or extra geometry tools with the AutoRoboTask environment/trajectory scaling pipeline (Taxonomy Synth + Any2Sim in Harbor format); mixing 100k RUA trajectories with 300k general agent trajectories lifts Hy4-Hypa average pass@1 across RoboDojo and RoboTwin 2.0 C2R from 34.0% to 64.7% (-66% tokens, -59% cost) and zero-shot RoboCasa365 transfer from 23% to 46% ([WeChat](https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg)).
-
-- **[Agents for Dexterous Hands](https://yliangwu.github.io/agents-for-dexterous-hands/en.html)** — Yuliang Wu, Jianwen Li, Xiaolong Huang · 2026-12-17 · **Evaluation report**. Systematic simulated bimanual dexterity experiments evaluating GPT-6.3 Astra and OpenAI Skydive on real-time multi-finger hand control across manipulation tasks, testbed interfaces, and failure modes.
-
-- **[Agentic Robotics: Can frontier models drive a real robot?](https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot)** — Aseem Doriwala, Pragna Mannam, Yuan (Emily) Xue (Scale Labs) · 2026-12-15 · **Evaluation report**. Evaluates two successive releases from three frontier model families across 600 zero-shot real-world episodes on dual 6-DoF YAM arms, finding pooled success rising from 26% (78/300) to 44% (132/300) and self-verification precision at 83%–96%, while latency and turn-based pose interfaces limit fine contact-rich manipulation.
-
-- **[A bunch of robot harnesses](https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82)** — Pham Binh · 2026-11-26 · **Paper roundup**. Summarizes 29 LLM harnesses for robot manipulation across five categories—robot-use agents, policy steering, self-improving systems, policy training, and harness studies—with individual paper notes, commentary, and shorter notes on recent releases. Notes that reported numbers come directly from each paper under differing evaluation protocols.
-
-- **[Why is Astra better on Codex for robotics?](https://robocurve.org/blog/codex-vs-inspect-robots/)** — Drew Nguyen (Robocurve) · 2026-11-22 · **Evaluation report**. Compares GPT-6.2 Astra on RoboDojo-RC Tier 1 through Codex and Inspect Robots (97% vs. 66% across 120 real-world attempts each). On Stand Up Bottles, porting Codex-authored tools and multi-action turns into Inspect Robots raised full success from 5/10 to 10/10 and cut median calls from 173 to 30 under a matched 200-call budget; the isolated contribution of multi-action turns remains an open question.
-
-- **[Astranomy: An Empirical Study of GPT-6 Astra as a Native Robot Policy](https://research.nvidia.com/labs/srl/projects/astranomy/)** — Jenai Xuning Yang, Ashna Khetan, Shun Zhang (NVIDIA Research) · 2026-10-14 · **CoRL 2026 LBR / Evaluation report**. Empirical study ablating action representations, horizons, robot geometry, context length, task specification, and agentic scaffolding for GPT-6 Astra on RoboLab-120, reaching 74.8% success rate (83.6 completion score) as an agentic policy ([Code](https://github.com/NVlabs/RoboLab/tree/main/policies/ai_native)).
-
-- **[Goosebumps: a Paradigm Shift is Occurring in Robotics](https://x.com/Ken_Goldberg/status/2100986412762087909)** — Ken Goldberg · 2026-09-18 · **Perspective**. Argues that coding agents can bridge model-based engineering and robot learning by writing, testing, and refining modular robot programs offline. Discusses GaP, inverse physics, and real-to-simulation-to-real development, alongside remaining challenges in simulation accuracy, verification, and generalization.
-
-- **[GPT-6 Astra Evaluation on RoboDojo](https://robodojo-benchmark.com/report/gpt-6-astra-eval)** — RoboDojo Team · 2026-09-16 · **Evaluation report**. RoboDojo’s report on evaluating GPT-6 Astra for robot manipulation.
-
-- **[Introducing Auto Engineering for Robotics](https://www.generalrobotics.company/post/introducing-auto-engineering-for-robotics)** — General Robotics · 2026-09-09 · **Research Blog**. Introduces GRID’s agent-driven workflow for robot integration, simulation, skill creation, and deployment evaluation. Demonstrates laboratory manipulation tasks and describes how execution feedback helps agents diagnose failures, repair components, and retain reusable skills and engineering knowledge.
-
-- **[Robot-Use Agents](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html)** — Phillip Isola · 2026-09-07 · **Perspective**. General-purpose AI agents using robots through sensor and actuator APIs, with discussion of deployment, latency, and reliability. [Author post](https://x.com/phillip_isola/status/2097045136051933566); discusses agents including Claude.
-
-- **[Claude plays robotics](https://www.anthropic.com/research/claude-plays-robotics)** — Anthropic · 2026-07-09 · **Research article**. Compares direct motor commands, generated controllers, pretrained-policy supervision, and RL training across control, locomotion, and manipulation tasks. Author-reported results show that robot embodiment and control interface strongly affect performance. Direct-control simulations pause between model calls; physical Go2 explorations should be distinguished from simulated benchmark results.
-
-- **[Introducing Waddle: agents that control robots](https://www.waddlelabs.ai/research/introducing-waddle)** — Waddle Labs · 2026-07 · **Research Blog**. Describes agents that observe camera feeds, generate robot-control programs, and call action models as tools. Presents real-robot demonstrations of task decomposition, outcome verification, replanning, and multi-agent coordination, with reusable skills shared across agents.
-
-- **[NVIDIA brings agents to life with DGX Spark and Reachy Mini](https://huggingface.co/blog/nvidia-reachy-mini)** — Hugging Face & NVIDIA · 2026-01-05 · **Technical tutorial**. Connects Nemotron reasoning and vision models, NeMo Agent Toolkit, and Pipecat to Reachy Mini for voice, camera input, and robot behaviors. Describes ReAct tool calling and Python interfaces for hardware or simulation; focuses on a desktop interactive robot rather than general manipulation.
-
-- **[Gemini Robotics ER 2](https://deepmind.google/models/gemini-robotics/embodied-reasoning/)** — Google DeepMind · **Model overview**. Describes embodied reasoning for multi-step planning, tool use, success tracking, and multi-robot coordination. ER 2 provides high-level decisions while a connected VLA handles motor execution; the page presents developer-reported capabilities and evaluations.
+|Date|Article|Links|
+|-|-|-|
+|`261228`|**Hypa: Scaling Agents to the Physical World** *(Hypa Team, Tencent Hunyuan · Technical blog)*|[![Article][ba]](https://hy.tencent.com/research/hypa) · [WeChat](https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg)|
+|`261217`|**Agents for Dexterous Hands** *(Yuliang Wu, Jianwen Li, Xiaolong Huang · Evaluation report)*|[![Article][ba]](https://yliangwu.github.io/agents-for-dexterous-hands/en.html)|
+|`261215`|**Agentic Robotics: Can frontier models drive a real robot?** *(Aseem Doriwala, Pragna Mannam, Yuan (Emily) Xue (Scale Labs) · Evaluation report)*|[![Article][ba]](https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot)|
+|`261126`|**A bunch of robot harnesses** *(Pham Binh · Paper roundup)*|[![Article][ba]](https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82)|
+|`261122`|**Why is Astra better on Codex for robotics?** *(Drew Nguyen (Robocurve) · Evaluation report)*|[![Article][ba]](https://robocurve.org/blog/codex-vs-inspect-robots/)|
+|`261014`|**Astranomy: An Empirical Study of GPT-6 Astra as a Native Robot Policy** *(Jenai Xuning Yang, Ashna Khetan, Shun Zhang (NVIDIA Research) · CoRL 2026 LBR / Evaluation report)*|[![Article][ba]](https://research.nvidia.com/labs/srl/projects/astranomy/) [![Code](https://img.shields.io/github/stars/NVlabs/RoboLab?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/NVlabs/RoboLab/tree/main/policies/ai_native)|
+|`260918`|**Goosebumps: a Paradigm Shift is Occurring in Robotics** *(Ken Goldberg · Perspective)*|[![Article][ba]](https://x.com/Ken_Goldberg/status/2100986412762087909)|
+|`260916`|**GPT-6 Astra Evaluation on RoboDojo** *(RoboDojo Team · Evaluation report)*|[![Article][ba]](https://robodojo-benchmark.com/report/gpt-6-astra-eval)|
+|`260909`|**Introducing Auto Engineering for Robotics** *(General Robotics · Research Blog)*|[![Article][ba]](https://www.generalrobotics.company/post/introducing-auto-engineering-for-robotics)|
+|`260907`|**Robot-Use Agents** *(Phillip Isola · Perspective)*|[![Article][ba]](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html) · [Author post](https://x.com/phillip_isola/status/2097045136051933566)|
+|`260709`|**Claude plays robotics** *(Anthropic · Research article)*|[![Article][ba]](https://www.anthropic.com/research/claude-plays-robotics)|
+|`2607`|**Introducing Waddle: agents that control robots** *(Waddle Labs · Research Blog)*|[![Article][ba]](https://www.waddlelabs.ai/research/introducing-waddle)|
+|`260105`|**NVIDIA brings agents to life with DGX Spark and Reachy Mini** *(Hugging Face & NVIDIA · Technical tutorial)*|[![Article][ba]](https://huggingface.co/blog/nvidia-reachy-mini)|
+|`—`|**Gemini Robotics ER 2** *(Google DeepMind · Model overview)*|[![Article][ba]](https://deepmind.google/models/gemini-robotics/embodied-reasoning/)|
 
 ---
 
@@ -576,7 +567,7 @@ Dates refer to first arXiv release unless noted. Method summaries reflect author
 </details>
 
 <details class="paper-group">
-<summary><strong>2026-01 – 2026-08 (61 papers)</strong></summary>
+<summary><strong>2026-01 – 2026-08 (62 papers)</strong></summary>
 
 |Date|Paper|Links|
 |-|-|-|
@@ -605,9 +596,9 @@ Dates refer to first arXiv release unless noted. Method summaries reflect author
 |`260707`|**Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition**|[![Paper][bp]](https://arxiv.org/abs/2607.06256)|
 |`260706`|**Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation**|[![Paper][bp]](https://arxiv.org/abs/2607.05377) [![Project][bw]](https://steinate.github.io/cortex.github.io/) [![Code](https://img.shields.io/github/stars/Sage-PhysicalAI/Cortex?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/Sage-PhysicalAI/Cortex) [![Data][bd2]](https://huggingface.co/datasets/Steinate/Cortex) [![Models][bm2]](https://huggingface.co/Steinate/Cortex)|
 |`260706`|**GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks** *(CoRL 2026 (Spotlight))*|[![Paper][bp]](https://arxiv.org/abs/2607.05369) [![Project][bw]](https://graph-robots.github.io/gap/) [![Code](https://img.shields.io/github/stars/graph-robots/graph-as-policy?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/graph-robots/graph-as-policy)|
-|`260630`|⭐ **ASPIRE: Agentic /Skills Discovery for Robotics**|[![Paper][bp]](https://arxiv.org/abs/2607.00272) [![Project][bw]](https://research.nvidia.com/labs/gear/aspire/) [![Code](https://img.shields.io/github/stars/NVlabs/ASPIRE?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/NVlabs/ASPIRE)|
+|`260630`|**ASPIRE: Agentic /Skills Discovery for Robotics**|[![Paper][bp]](https://arxiv.org/abs/2607.00272) [![Project][bw]](https://research.nvidia.com/labs/gear/aspire/) [![Code](https://img.shields.io/github/stars/NVlabs/ASPIRE?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/NVlabs/ASPIRE)|
 |`260622`|**HoloAgent-0: A Unified Embodied Agent Framework with 3D Spatial Memory**|[![Paper][bp]](https://arxiv.org/abs/2606.23565)|
-|`260618`|⭐ **ENPIRE: Agentic Robot Policy Self-Improvement in the Real World**|[![Paper][bp]](https://arxiv.org/abs/2606.19980) [![Project][bw]](https://research.nvidia.com/labs/gear/enpire/) [![Code](https://img.shields.io/github/stars/NVlabs/ENPIRE?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/NVlabs/ENPIRE)|
+|`260618`|**ENPIRE: Agentic Robot Policy Self-Improvement in the Real World**|[![Paper][bp]](https://arxiv.org/abs/2606.19980) [![Project][bw]](https://research.nvidia.com/labs/gear/enpire/) [![Code](https://img.shields.io/github/stars/NVlabs/ENPIRE?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/NVlabs/ENPIRE)|
 |`260617`|**Playful Agentic Robot Learning**|[![Paper][bp]](https://arxiv.org/abs/2606.19419) [![Project][bw]](https://playful-rats.github.io/) [![Code](https://img.shields.io/github/stars/Playful-RATs/RATs?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/Playful-RATs/RATs)|
 |`260616`|**Guava: An Effective and Universal Harness for Embodied Manipulation**|[![Paper][bp]](https://arxiv.org/abs/2606.18363) [![Project][bw]](https://guava-harness.github.io/) [![Code](https://img.shields.io/github/stars/hdacnw/guava-release?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/hdacnw/guava-release)|
 |`260615`|**RHO: Your Coding Agent is Secretly a Roboticist**|[![Paper][bp]](https://arxiv.org/abs/2606.16458) [![Project][bw]](https://rho-robotics.github.io/) [![Code](https://img.shields.io/github/stars/KE7/helix?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/KE7/helix)|
@@ -630,6 +621,7 @@ Dates refer to first arXiv release unless noted. Method summaries reflect author
 |`260407`|**Pre-Execution Safety Gate & Task Safety Contracts for LLM-Controlled Robot Systems (SafeGate)**|[![Paper][bp]](https://arxiv.org/abs/2604.05427)|
 |`260327`|**ROSClaw: An OpenClaw ROS 2 Framework for Agentic Robot Control and Interaction**|[![Paper][bp]](https://arxiv.org/abs/2603.26997)|
 |`260325`|**RoboHarness: A Memory-Augmented Policy Harness for Vision-Language-Action Model Robustness via In-Context Adaptation** *(IROS 2026)*|[![Paper][bp]](https://arxiv.org/abs/2603.24060) [![Project][bw]](https://lzy-1021.github.io/RoboHarness/) [![Code](https://img.shields.io/github/stars/LZY-1021/RoboHarness?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/LZY-1021/RoboHarness)|
+|`260323`|**CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation** *(ICML 2026)*|[![Paper][bp]](https://arxiv.org/abs/2603.22435) [![Project][bw]](https://capgym.github.io/) [![Code](https://img.shields.io/github/stars/capgym/cap-x?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/capgym/cap-x)|
 |`260312`|**RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks**|[![Paper][bp]](https://arxiv.org/abs/2603.11558) [![Project][bw]](https://roboclaw-agibot.github.io/) [![Code](https://img.shields.io/github/stars/RoboClaw-Robotics/RoboClaw?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/RoboClaw-Robotics/RoboClaw)|
 |`260303`|**Act-Observe-Rewrite: Multimodal Coding Agents as In-Context Policy Learners for Robot Manipulation (AOR)**|[![Paper][bp]](https://arxiv.org/abs/2603.04466)|
 |`260303`|**From Language to Action: Can LLM-Based Agents Be Used for Embodied Robot Cognition?** *(ICRA 2026)*|[![Paper][bp]](https://arxiv.org/abs/2603.03148) [![Project][bw]](https://shinasshaji.github.io/icra-llm-robot-cognition/) [![Code](https://img.shields.io/github/stars/ShinasShaji/llm-robot-cognition?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/ShinasShaji/llm-robot-cognition)|
@@ -675,6 +667,7 @@ Dates refer to first arXiv release unless noted. Method summaries reflect author
 
 </details>
 
+[ba]: https://img.shields.io/badge/Article-b64b45?style=flat-square
 [bp]: https://img.shields.io/badge/Paper-b64b45?style=flat-square
 [bw]: https://img.shields.io/badge/Project-3975aa?style=flat-square
 [bd]: https://img.shields.io/badge/Data-268675?style=flat-square

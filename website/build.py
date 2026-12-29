@@ -87,9 +87,10 @@ def load_details():
     """Load externalized per-entry details notes keyed by section namespace."""
     path = ROOT / 'docs' / 'details.json'
     if not path.is_file():
-        return {'papers': {}, 'paper_summaries': {}, 'benchmarks': {}, 'projects': {}, 'datasets': {}}
+        return {'article_summaries': {}, 'papers': {}, 'paper_summaries': {}, 'benchmarks': {}, 'projects': {}, 'datasets': {}}
     data = json.loads(path.read_text(encoding='utf-8'))
     return {
+        'article_summaries': data.get('article_summaries', {}),
         'papers': data.get('papers', {}),
         'paper_summaries': data.get('paper_summaries', {}),
         'benchmarks': data.get('benchmarks', {}),
@@ -266,6 +267,56 @@ def read_readme(source, details=None):
                         else:
                             desc.contents[-1].extract()
                     cells[2].insert(0, desc)
+        elif headers == ['Date', 'Article', 'Links']:
+            article_map = details_map.get('article_summaries', {})
+            ul = soup.new_tag('ul')
+            for row in table.select('tbody tr'):
+                cells = row.find_all('td', recursive=False)
+                if len(cells) != 3:
+                    continue
+                anchors = cells[2].select('a[href]')
+                if not anchors:
+                    continue
+                primary = anchors[0]['href']
+                strong = cells[1].find('strong')
+                title_text = strong.get_text(' ', strip=True) if strong else cells[1].get_text(' ', strip=True)
+                rec = article_map.get(primary, {})
+                meta_text = rec.get('meta', '')
+                summary_md = rec.get('summary', '')
+                if not meta_text:
+                    em = cells[1].find('em')
+                    dt = cells[0].get_text(' ', strip=True)
+                    if re.fullmatch(r'\d{6}', dt):
+                        dt = f'20{dt[:2]}-{dt[2:4]}-{dt[4:6]}'
+                    elif re.fullmatch(r'\d{4}', dt) and not dt.startswith('20'):
+                        dt = f'20{dt[:2]}-{dt[2:4]}'
+                    meta_text = em.get_text(' ', strip=True).strip('()') if em else ''
+                    if dt and dt != '—':
+                        meta_text = f'{meta_text} · {dt}' if meta_text else dt
+                li = soup.new_tag('li')
+                strong_out = soup.new_tag('strong')
+                a_out = soup.new_tag('a', href=primary)
+                a_out.string = title_text
+                strong_out.append(a_out)
+                li.append(strong_out)
+                li.append(f' — {meta_text}. ' if meta_text else '. ')
+                if summary_md:
+                    summary_html = MarkdownIt('commonmark').renderInline(summary_md)
+                    for child in list(BeautifulSoup(summary_html, 'html.parser').contents):
+                        li.append(child.extract())
+                existing_hrefs = {a['href'] for a in li.select('a[href]')}
+                for extra_a in anchors[1:]:
+                    href = extra_a['href']
+                    if href in existing_hrefs:
+                        continue
+                    img = extra_a.find('img')
+                    lbl = (img.get('alt', '').split(' · GitHub stars')[0] if img else extra_a.get_text(' ', strip=True)) or 'Link'
+                    li.append(' ')
+                    na = soup.new_tag('a', href=href)
+                    na.string = lbl
+                    li.append(na)
+                ul.append(li)
+            table.replace_with(ul)
         elif headers == ['Preview', 'Benchmark', 'Environment', 'Evaluation']:
             table['class'] = [*classes, 'layout-benchmark']
             for row in table.select('tbody tr'):

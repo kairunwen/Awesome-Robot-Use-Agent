@@ -2801,6 +2801,11 @@
       "source": "https://rpl.cs.utexas.edu/publications/2026/07/19/fu-icml26-capx/",
       "checked_at": "2026-09-14"
     },
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    },
     "topics": [
       "code-harness",
       "manipulation"

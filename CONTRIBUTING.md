@@ -33,7 +33,7 @@ We collect robot-use agents and resources that help build or evaluate them. Prep
 
 ## 2. Edit the README and extended notes
 
-**Copy a nearby row in the same section of [README.md](README.md).** Papers use single-line three-column tables (`|Date|Paper|Links|` with compact non-wrapping `YYMMDD` dates like `` `261228` ``, `Methods & Frameworks` folded by month in `<details class="paper-group">` blocks, and one-line summaries in [`docs/details.json`](docs/details.json) under `paper_summaries`); Open Source groups use four columns; Benchmarks use four columns (including preview). Social Demos live in [`docs/social-demos.md`](docs/social-demos.md) using a three-column gallery (fill the existing last row before starting another; only the final row may have fewer than three cards). Preserve HTML structure, legacy anchors, and `layout-*` classes.
+**Copy a nearby row in the same section of [README.md](README.md).** Articles (`|Date|Article|Links|`) and Papers (`|Date|Paper|Links|`) use single-line three-column tables with compact non-wrapping `YYMMDD` dates like `` `261228` `` (`Methods & Frameworks` folded by month in `<details class="paper-group">` blocks, with summaries in [`docs/details.json`](docs/details.json) under `article_summaries` / `paper_summaries`); Open Source groups use four columns; Benchmarks use four columns (including preview). Social Demos live in [`docs/social-demos.md`](docs/social-demos.md) using a three-column gallery (fill the existing last row before starting another; only the final row may have fewer than three cards). Preserve HTML structure, legacy anchors, and `layout-*` classes.
 
 - **Name and summary:** Official name plus one short English sentence describing what it does.
 - **Date and type:** Below the name, use the first release date and verified venue/year, e.g. `2024-10-30 · ICLR 2025`, `2026-05-28 · ArXiv 2026`, or `2026-12-08 · Open-source benchmark 2026`. Use `YYYY-MM-DD`, or `YYYY-MM` if only the month is known. Never guess acceptance or dates. Keep Papers newest-first within each subsection and Benchmarks newest-first. Social Demo dates use UTC+8.
@@ -49,7 +49,7 @@ Missing a date or suitable preview? Flag it in the PR so a maintainer can help.
 | Change | Edit |
 | --- | --- |
 | Resource content and links | [README.md](README.md) (or [docs/social-demos.md](docs/social-demos.md) for Social Demos) |
-| Extended per-entry notes & paper summaries | [docs/details.json](docs/details.json) (`paper_summaries`, `papers`, `benchmarks`, `projects`) |
+| Extended per-entry notes & summaries | [docs/details.json](docs/details.json) (`article_summaries`, `paper_summaries`, `papers`, `benchmarks`, `projects`) |
 | Paper/article/benchmark dates, authors, institutions, venue, and 3-axis taxonomy / topic tags | [website/metadata.json](website/metadata.json): use the source URL as the key and include evidence links. |
 | Website paper/article covers | [website/previews.json](website/previews.json) and `website/previews/`; see [cover instructions](website/README.md#paper-and-article-previews). |
 | Website design or behavior | `website/style.css`, `website/template.html`, or `website/app.js`. Parsing/rendering lives in `website/build.py`. |

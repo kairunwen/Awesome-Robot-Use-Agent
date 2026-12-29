@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 876)
+        self.assertEqual(total, 877)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -30,14 +30,14 @@ class WebsiteTest(unittest.TestCase):
         self.assertTrue((OUT / cucumber['src']).is_file())
         self.assertIsNone(page.select_one('.system-comparison'))
 
-        # Starred landmarks: ASPIRE, ENPIRE, Code as Policies in Papers; CaP-X in Benchmarks.
+        # Starred landmarks: Code as Policies in Papers; CaP-X in Benchmarks.
         self.assertFalse(any('⭐' in title.get_text() for title in page.select('#papers .reading-title')))
         paper_starred = [
             entry.select_one('.reading-title').get_text()
             for entry in page.select('#papers .entry')
             if '⭐' in entry.select_one('.reading-publication').get_text()
         ]
-        self.assertEqual({title.split(':')[0] for title in paper_starred}, {'ASPIRE', 'ENPIRE', 'Code as Policies'})
+        self.assertEqual({title.split(':')[0] for title in paper_starred}, {'Code as Policies'})
         bench_starred = [
             entry.select_one('.reading-title').get_text(strip=True)
             for entry in page.select('#benchmarks .entry')
@@ -72,19 +72,24 @@ class WebsiteTest(unittest.TestCase):
         details_path = ROOT / 'docs' / 'details.json'
         self.assertTrue(details_path.is_file())
         details_data = json.loads(details_path.read_text(encoding='utf-8'))
+        self.assertEqual(len(details_data.get('article_summaries', {})), 14)
         self.assertGreaterEqual(len(details_data.get('papers', {})), 407)
-        self.assertEqual(len(details_data.get('paper_summaries', {})), 498)
+        self.assertEqual(len(details_data.get('paper_summaries', {})), 499)
         self.assertGreaterEqual(len(details_data.get('benchmarks', {})), 127)
         self.assertGreaterEqual(len(details_data.get('projects', {})), 66)
+        articles_md = raw_readme.split('\n## Articles\n', 1)[1].split('\n## ', 1)[0]
+        articles_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(articles_md), 'html.parser')
+        self.assertEqual([[th.get_text(' ', strip=True) for th in t.select('thead th')] for t in articles_dom.select('table')], [['Date', 'Article', 'Links']])
+        self.assertEqual(len(articles_dom.select('tbody tr')), 14)
         papers_md = raw_readme.split('\n## Papers\n', 1)[1].split('\n## ', 1)[0]
         papers_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(papers_md), 'html.parser')
         self.assertEqual(len(papers_dom.select('table')), 7)
         self.assertTrue(all([th.get_text(' ', strip=True) for th in t.select('thead th')] == ['Date', 'Paper', 'Links'] for t in papers_dom.select('table')))
-        self.assertEqual(len(papers_dom.select('tbody tr')), 498)
+        self.assertEqual(len(papers_dom.select('tbody tr')), 499)
         self.assertTrue(all(re.fullmatch(r'(?:\d{6}|\d{4})', tr.find('td').get_text(strip=True)) for tr in papers_dom.select('tbody tr')))
         self.assertEqual(len(papers_dom.select('details.paper-group')), 6)
         self.assertEqual(len(papers_dom.select('details.paper-group[open]')), 0)
-        self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 341)
+        self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 343)
 
         # Social Demos externalization & gallery invariants
         demos_path = ROOT / 'docs' / 'social-demos.md'
@@ -149,7 +154,7 @@ class WebsiteTest(unittest.TestCase):
         # Exact section entry counts
         for ident, count in [
             ('articles', 14),
-            ('papers', 498),
+            ('papers', 499),
             ('open-source', 125),
             ('benchmarks', 146),
             ('social-demos', 64),
@@ -320,11 +325,11 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 498)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 499)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 18)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 480)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 480)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 498)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 481)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 481)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 499)
         for new_paper in (
             'https://arxiv.org/abs/2612.45377',  # PodeRUA
             'https://arxiv.org/abs/2612.45317',  # η0-RL (OpenETA-RL)
@@ -502,6 +507,14 @@ class WebsiteTest(unittest.TestCase):
             'https://embodiedos.world/',         # EmbodiedOSWorld
         ):
             self.assertIsNotNone(page.select_one(f'#benchmarks .reading-entry a[href="{migrated_href}"]'), migrated_href)
+
+        cap_x_paper_url = 'https://arxiv.org/abs/2603.22435'
+        for section in ('papers', 'benchmarks'):
+            cap_x_cards = [
+                card for card in page.select(f'#{section} .reading-entry')
+                if card.find('a', href=cap_x_paper_url)
+            ]
+            self.assertEqual(len(cap_x_cards), 1, section)
 
         robocerebra = page.select_one('#benchmarks .reading-entry a[href="https://arxiv.org/abs/2506.06677"]').find_parent(class_='reading-entry')
         self.assertIsNotNone(robocerebra.find('a', href='https://huggingface.co/datasets/qiukingballball/RoboCerebraBench'))

@@ -84,7 +84,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertTrue(all(re.fullmatch(r'(?:\d{6}|\d{4})', tr.find('td').get_text(strip=True)) for tr in papers_dom.select('tbody tr')))
         self.assertEqual(len(papers_dom.select('details.paper-group')), 6)
         self.assertEqual(len(papers_dom.select('details.paper-group[open]')), 0)
-        self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 1)
+        self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 341)
 
         # Social Demos externalization & gallery invariants
         demos_path = ROOT / 'docs' / 'social-demos.md'

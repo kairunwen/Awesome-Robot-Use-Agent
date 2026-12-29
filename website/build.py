@@ -202,11 +202,31 @@ def read_readme(source, details=None):
         if 'layout-paper' in classes or 'layout-benchmark' in classes:
             continue
         headers = [th.get_text(' ', strip=True) for th in table.select('thead th')]
-        if headers in (['Work', 'Links'], ['Work', 'Links', 'Summary']):
+        if headers in (['Date', 'Paper', 'Links'], ['Work', 'Links'], ['Work', 'Links', 'Summary']):
             table['class'] = [*classes, 'layout-paper']
+            is_date_paper_links = headers == ['Date', 'Paper', 'Links']
             for row in table.select('tbody tr'):
                 cells = row.find_all('td', recursive=False)
-                if len(cells) not in (2, 3):
+                if is_date_paper_links:
+                    if len(cells) != 3:
+                        continue
+                    dt = cells[0].get_text(' ', strip=True)
+                    strong = cells[1].find('strong')
+                    is_star = '⭐' in cells[1].get_text(' ', strip=True)
+                    work_td = soup.new_tag('td')
+                    if strong:
+                        work_td.append(strong.extract())
+                    else:
+                        work_td.string = cells[1].get_text(' ', strip=True)
+                    sub = soup.new_tag('sub', attrs={'class': 'layout-meta'})
+                    sub.string = f'{dt} · ⭐' if is_star else dt
+                    work_td.append(sub)
+                    links_td = cells[2].extract()
+                    row.clear()
+                    row.append(work_td)
+                    row.append(links_td)
+                    cells = [work_td, links_td]
+                elif len(cells) not in (2, 3):
                     continue
                 primary = _primary_table_url(cells[1].select('a[href]'))
                 if len(cells) == 2:

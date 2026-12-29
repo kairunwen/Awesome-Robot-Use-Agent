@@ -87,10 +87,11 @@ def load_details():
     """Load externalized per-entry details notes keyed by section namespace."""
     path = ROOT / 'docs' / 'details.json'
     if not path.is_file():
-        return {'papers': {}, 'benchmarks': {}, 'projects': {}, 'datasets': {}}
+        return {'papers': {}, 'paper_summaries': {}, 'benchmarks': {}, 'projects': {}, 'datasets': {}}
     data = json.loads(path.read_text(encoding='utf-8'))
     return {
         'papers': data.get('papers', {}),
+        'paper_summaries': data.get('paper_summaries', {}),
         'benchmarks': data.get('benchmarks', {}),
         'projects': data.get('projects', {}),
         'datasets': data.get('datasets', {}),
@@ -201,13 +202,22 @@ def read_readme(source, details=None):
         if 'layout-paper' in classes or 'layout-benchmark' in classes:
             continue
         headers = [th.get_text(' ', strip=True) for th in table.select('thead th')]
-        if headers == ['Work', 'Links', 'Summary']:
+        if headers in (['Work', 'Links'], ['Work', 'Links', 'Summary']):
             table['class'] = [*classes, 'layout-paper']
             for row in table.select('tbody tr'):
                 cells = row.find_all('td', recursive=False)
-                if len(cells) != 3:
+                if len(cells) not in (2, 3):
                     continue
                 primary = _primary_table_url(cells[1].select('a[href]'))
+                if len(cells) == 2:
+                    summary_cell = soup.new_tag('td')
+                    summary_md = details_map.get('paper_summaries', {}).get(primary, '') if primary else ''
+                    if summary_md:
+                        summary_html = MarkdownIt('commonmark').renderInline(summary_md)
+                        for child in list(BeautifulSoup(summary_html, 'html.parser').contents):
+                            summary_cell.append(child.extract())
+                    row.append(summary_cell)
+                    cells.append(summary_cell)
                 if primary:
                     _hydrate_details_note(soup, cells[2], details_map.get('papers', {}).get(primary), 'Details & sources')
                 sub = cells[0].find('sub')

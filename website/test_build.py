@@ -73,8 +73,12 @@ class WebsiteTest(unittest.TestCase):
         self.assertTrue(details_path.is_file())
         details_data = json.loads(details_path.read_text(encoding='utf-8'))
         self.assertGreaterEqual(len(details_data.get('papers', {})), 407)
+        self.assertEqual(len(details_data.get('paper_summaries', {})), 479)
         self.assertGreaterEqual(len(details_data.get('benchmarks', {})), 127)
         self.assertGreaterEqual(len(details_data.get('projects', {})), 66)
+        papers_md = raw_readme.split('\n## Papers\n', 1)[1].split('\n## ', 1)[0]
+        papers_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(papers_md), 'html.parser')
+        self.assertEqual([[th.get_text(' ', strip=True) for th in t.select('thead th')] for t in papers_dom.select('table')], [['Work', 'Links'], ['Work', 'Links']])
         self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 1)
 
         # Social Demos externalization & gallery invariants

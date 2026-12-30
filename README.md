@@ -1063,13 +1063,13 @@ Tutorials, courses, talks, interviews, and reading guides for robot-use agents.
 
 - <a href="https://www.youtube.com/playlist?list=PLPRcF5HR02_U"><img alt="YouTube" align="texttop" src="https://img.shields.io/badge/YouTube-C75B55?style=flat-square&amp;logo=youtube&amp;logoColor=white"/></a> **[Stanford CS329Z: Engineering AI Agents](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)** — Diyi Yang, Michael Ryan & John Yang (Stanford Online) · 2026-09-23 · 19 lectures · **Course series**. Stanford’s Fall 2026 lecture series on building agentic systems, covering LLM internals, RAG, tool use, orchestration, scaffolds, memory, multi-agent systems, optimization, data, evaluation, safety, coding and proactive agents, plus Terminal-Bench and SWE-bench guest lectures ([course site](https://cs329z.stanford.edu/)).
 
-- **[A bunch of robot harnesses](https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82)** — Pham Binh · 2026-11-26 · **Paper roundup**. Summarizes 29 LLM harnesses for robot manipulation across five categories—robot-use agents, policy steering, self-improving systems, policy training, and harness studies—with individual paper notes, commentary, and shorter notes on recent releases. Notes that reported numbers come directly from each paper under differing evaluation protocols.
-
-- **[NVIDIA brings agents to life with DGX Spark and Reachy Mini](https://huggingface.co/blog/nvidia-reachy-mini)** — Hugging Face & NVIDIA · 2026-01-05 · **Technical tutorial**. Connects Nemotron reasoning and vision models, NeMo Agent Toolkit, and Pipecat to Reachy Mini for voice, camera input, and robot behaviors. Describes ReAct tool calling and Python interfaces for hardware or simulation; focuses on a desktop interactive robot rather than general manipulation.
-
 - <a href="https://www.youtube.com/playlist?list=PLSN0qpDfUvTM"><img alt="YouTube" align="texttop" src="https://img.shields.io/badge/YouTube-C75B55?style=flat-square&amp;logo=youtube&amp;logoColor=white"/></a> **[CMU AI Agents 2026: What Are Agents and How Do They Work?](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM)** — Daniel Fried & Graham Neubig · 2026-09-08 · 1h 08m · **Course lecture**. Introduces AI agents and how they work in the opening lecture of CMU’s CS 11-768 course.
 
 - <a href="https://www.youtube.com/watch?v=6YnLB0XbTnI"><img alt="YouTube" align="texttop" src="https://img.shields.io/badge/YouTube-C75B55?style=flat-square&amp;logo=youtube&amp;logoColor=white"/></a> **[Stanford CS329A: Self-Improving AI Agents — Course Overview](https://www.youtube.com/watch?v=6YnLB0XbTnI)** — Stanford Online · 2026-08-03 · 1h 10m · **Course overview**. Introduces Stanford’s curriculum on self-improving AI agents.
+
+- **[A bunch of robot harnesses](https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82)** — Pham Binh · 2026-11-26 · **Paper roundup**. Summarizes 29 LLM harnesses for robot manipulation across five categories—robot-use agents, policy steering, self-improving systems, policy training, and harness studies—with individual paper notes, commentary, and shorter notes on recent releases. Notes that reported numbers come directly from each paper under differing evaluation protocols.
+
+- **[NVIDIA brings agents to life with DGX Spark and Reachy Mini](https://huggingface.co/blog/nvidia-reachy-mini)** — Hugging Face & NVIDIA · 2026-01-05 · **Technical tutorial**. Connects Nemotron reasoning and vision models, NeMo Agent Toolkit, and Pipecat to Reachy Mini for voice, camera input, and robot behaviors. Describes ReAct tool calling and Python interfaces for hardware or simulation; focuses on a desktop interactive robot rather than general manipulation.
 
 ---
 
@@ -1091,11 +1091,11 @@ Technical blogs, field notes, and engineering retrospectives on robot-use agents
 
 - **[“Agentic robotics” is behind schedule, actually](https://kevin.substack.com/p/agentic-robotics-is-behind-schedule)** — Kevin Black (@kvablack, Physical Intelligence) · 2026-12-04 · **Substack Essay**. Critical perspective on the post-CoRL 2026 agentic robotics hype cycle around GPT-6 Astra and Claude Fable 5 generating text-based end-effector poses, contrasting recent breakthroughs with years of lagging VLM spatial reasoning ([X post](https://x.com/kvablack/status/2128919996499972173)).
 
-- **[Goosebumps: a Paradigm Shift is Occurring in Robotics](https://x.com/Ken_Goldberg/status/2100986412762087909)** — Ken Goldberg · 2026-09-18 · **Perspective**. Argues that coding agents can bridge model-based engineering and robot learning by writing, testing, and refining modular robot programs offline. Discusses GaP, inverse physics, and real-to-simulation-to-real development, alongside remaining challenges in simulation accuracy, verification, and generalization.
-
 - **[Why Is Real2Sim2Real Making a Comeback, and What’s Still Missing?](https://x.com/MarilynLiu97/status/2128681942363304107)** — Marilyn Liu (@MarilynLiu97) · 2026-12-04 · **X Article**. Analyzes how Astra and coding agents are reviving Real2Sim2Real (e.g., Cléo, RUA, and VLM post-training), where physical modeling bottlenecks remain unresolved, and which parts of simulation matter most as training moves beyond behavior cloning.
 
 - **[Post-Astra Robotics](https://yifank.github.io/post-astra-robotics/)** — Yifan Kang (@kyiiiifan) · 2026-11-12 · **Technical Blog (EN / ZH)**. Reflections from CoRL 2026 on why frontier coding agents now lead manipulation benchmarks like RoboDojo Sim, the revival of classical robotics abstractions, seconds-scale thinking latency, and open research problems ([X post](https://x.com/kyiiiifan/status/2122389760903659532)).
+
+- **[Goosebumps: a Paradigm Shift is Occurring in Robotics](https://x.com/Ken_Goldberg/status/2100986412762087909)** — Ken Goldberg · 2026-09-18 · **Perspective**. Argues that coding agents can bridge model-based engineering and robot learning by writing, testing, and refining modular robot programs offline. Discusses GaP, inverse physics, and real-to-simulation-to-real development, alongside remaining challenges in simulation accuracy, verification, and generalization.
 
 ---
 

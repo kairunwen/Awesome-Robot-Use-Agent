@@ -12,10 +12,6 @@
       "meta": "Aseem Doriwala, Pragna Mannam, Yuan (Emily) Xue (Scale Labs) · 2026-12-15 · Evaluation report",
       "summary": "Evaluates two successive releases from three frontier model families across 600 zero-shot real-world episodes on dual 6-DoF YAM arms, finding pooled success rising from 26% (78/300) to 44% (132/300) and self-verification precision at 83%–96%, while latency and turn-based pose interfaces limit fine contact-rich manipulation."
     },
-    "https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82": {
-      "meta": "Pham Binh · 2026-11-26 · Paper roundup",
-      "summary": "Summarizes 29 LLM harnesses for robot manipulation across five categories—robot-use agents, policy steering, self-improving systems, policy training, and harness studies—with individual paper notes, commentary, and shorter notes on recent releases. Notes that reported numbers come directly from each paper under differing evaluation protocols."
-    },
     "https://robocurve.org/blog/codex-vs-inspect-robots/": {
       "meta": "Drew Nguyen (Robocurve) · 2026-11-22 · Evaluation report",
       "summary": "Compares GPT-6.2 Astra on RoboDojo-RC Tier 1 through Codex and Inspect Robots (97% vs. 66% across 120 real-world attempts each). On Stand Up Bottles, porting Codex-authored tools and multi-action turns into Inspect Robots raised full success from 5/10 to 10/10 and cut median calls from 173 to 30 under a matched 200-call budget; the isolated contribution of multi-action turns remains an open question."
@@ -23,10 +19,6 @@
     "https://research.nvidia.com/labs/srl/projects/astranomy/": {
       "meta": "Jenai Xuning Yang, Ashna Khetan, Shun Zhang (NVIDIA Research) · 2026-10-14 · CoRL 2026 LBR / Evaluation report",
       "summary": "Empirical study ablating action representations, horizons, robot geometry, context length, task specification, and agentic scaffolding for GPT-6 Astra on RoboLab-120, reaching 74.8% success rate (83.6 completion score) as an agentic policy ([Code](https://github.com/NVlabs/RoboLab/tree/main/policies/ai_native))."
-    },
-    "https://x.com/Ken_Goldberg/status/2100986412762087909": {
-      "meta": "Ken Goldberg · 2026-09-18 · Perspective",
-      "summary": "Argues that coding agents can bridge model-based engineering and robot learning by writing, testing, and refining modular robot programs offline. Discusses GaP, inverse physics, and real-to-simulation-to-real development, alongside remaining challenges in simulation accuracy, verification, and generalization."
     },
     "https://robodojo-benchmark.com/report/gpt-6-astra-eval": {
       "meta": "RoboDojo Team · 2026-09-16 · Evaluation report",
@@ -47,10 +39,6 @@
     "https://www.waddlelabs.ai/research/introducing-waddle": {
       "meta": "Waddle Labs · 2026-07 · Research Blog",
       "summary": "Describes agents that observe camera feeds, generate robot-control programs, and call action models as tools. Presents real-robot demonstrations of task decomposition, outcome verification, replanning, and multi-agent coordination, with reusable skills shared across agents."
-    },
-    "https://huggingface.co/blog/nvidia-reachy-mini": {
-      "meta": "Hugging Face & NVIDIA · 2026-01-05 · Technical tutorial",
-      "summary": "Connects Nemotron reasoning and vision models, NeMo Agent Toolkit, and Pipecat to Reachy Mini for voice, camera input, and robot behaviors. Describes ReAct tool calling and Python interfaces for hardware or simulation; focuses on a desktop interactive robot rather than general manipulation."
     },
     "https://deepmind.google/models/gemini-robotics/embodied-reasoning/": {
       "meta": "Google DeepMind · Model overview",

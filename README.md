@@ -85,16 +85,13 @@ A curated collection of articles, papers, open-source projects, benchmarks, and 
 |`261228`|**Hypa: Scaling Agents to the Physical World** *(Hypa Team, Tencent Hunyuan · Technical blog)*|[![Article][ba]](https://hy.tencent.com/research/hypa) · [WeChat](https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg)|
 |`261217`|**Agents for Dexterous Hands** *(Yuliang Wu, Jianwen Li, Xiaolong Huang · Evaluation report)*|[![Article][ba]](https://yliangwu.github.io/agents-for-dexterous-hands/en.html)|
 |`261215`|**Agentic Robotics: Can frontier models drive a real robot?** *(Aseem Doriwala, Pragna Mannam, Yuan (Emily) Xue (Scale Labs) · Evaluation report)*|[![Article][ba]](https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot)|
-|`261126`|**A bunch of robot harnesses** *(Pham Binh · Paper roundup)*|[![Article][ba]](https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82)|
 |`261122`|**Why is Astra better on Codex for robotics?** *(Drew Nguyen (Robocurve) · Evaluation report)*|[![Article][ba]](https://robocurve.org/blog/codex-vs-inspect-robots/)|
 |`261014`|**Astranomy: An Empirical Study of GPT-6 Astra as a Native Robot Policy** *(Jenai Xuning Yang, Ashna Khetan, Shun Zhang (NVIDIA Research) · CoRL 2026 LBR / Evaluation report)*|[![Article][ba]](https://research.nvidia.com/labs/srl/projects/astranomy/) [![Code](https://img.shields.io/github/stars/NVlabs/RoboLab?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/NVlabs/RoboLab/tree/main/policies/ai_native)|
-|`260918`|**Goosebumps: a Paradigm Shift is Occurring in Robotics** *(Ken Goldberg · Perspective)*|[![Article][ba]](https://x.com/Ken_Goldberg/status/2100986412762087909)|
 |`260916`|**GPT-6 Astra Evaluation on RoboDojo** *(RoboDojo Team · Evaluation report)*|[![Article][ba]](https://robodojo-benchmark.com/report/gpt-6-astra-eval)|
 |`260909`|**Introducing Auto Engineering for Robotics** *(General Robotics · Research Blog)*|[![Article][ba]](https://www.generalrobotics.company/post/introducing-auto-engineering-for-robotics)|
 |`260907`|**Robot-Use Agents** *(Phillip Isola · Perspective)*|[![Article][ba]](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html) · [Author post](https://x.com/phillip_isola/status/2097045136051933566)|
 |`260709`|**Claude plays robotics** *(Anthropic · Research article)*|[![Article][ba]](https://www.anthropic.com/research/claude-plays-robotics)|
 |`2607`|**Introducing Waddle: agents that control robots** *(Waddle Labs · Research Blog)*|[![Article][ba]](https://www.waddlelabs.ai/research/introducing-waddle)|
-|`260105`|**NVIDIA brings agents to life with DGX Spark and Reachy Mini** *(Hugging Face & NVIDIA · Technical tutorial)*|[![Article][ba]](https://huggingface.co/blog/nvidia-reachy-mini)|
 |`—`|**Gemini Robotics ER 2** *(Google DeepMind · Model overview)*|[![Article][ba]](https://deepmind.google/models/gemini-robotics/embodied-reasoning/)|
 
 ---
@@ -1052,7 +1049,7 @@ Explore 64 demos of GPT-6 Astra, OpenAI Skydive, and GPT-Ada on real robots, in 
 
 ## Learning Resources
 
-Tutorials, courses, talks, and interviews for learning about robot-use agents.
+Tutorials, courses, talks, interviews, and reading guides for robot-use agents.
 
 - <a href="https://www.youtube.com/@RUASeminar"><img alt="YouTube" align="texttop" src="https://img.shields.io/badge/YouTube-C75B55?style=flat-square&amp;logo=youtube&amp;logoColor=white"/></a> **[Robot Use Agent Seminar (RUA Seminar)](https://rua-seminar.github.io/)** — Jun Gao, Yuanbo Yang et al. (University of Michigan & UC San Diego) · 2026-12-16 · **Seminar series**. Public virtual talk series bringing together agentic-robotics practitioners across code as policy, harnesses, RL, System 1/2 design, distillation, and real-time inference—featuring speakers from RAX, Pixel Code Policy, ATLAS, ASPIRE, ORA, ENPIRE, Cléo, Embodied First Exam, and Recova, with all talks recorded publicly on [YouTube](https://www.youtube.com/@RUASeminar).
 
@@ -1065,6 +1062,10 @@ Tutorials, courses, talks, and interviews for learning about robot-use agents.
 - <a href="https://www.youtube.com/watch?v=9YioJzz0tpk"><img alt="YouTube" align="texttop" src="https://img.shields.io/badge/YouTube-C75B55?style=flat-square&amp;logo=youtube&amp;logoColor=white"/></a> **[Real2Sim2Real](https://www.youtube.com/watch?v=9YioJzz0tpk)** — hu-po · 2025-02-08 · 1h 50m · **Paper walkthrough**. Discusses real-to-simulation-to-real learning, digital twins, and reinforcement learning, with a focus on ASAP and humanoid whole-body skills.
 
 - <a href="https://www.youtube.com/playlist?list=PLPRcF5HR02_U"><img alt="YouTube" align="texttop" src="https://img.shields.io/badge/YouTube-C75B55?style=flat-square&amp;logo=youtube&amp;logoColor=white"/></a> **[Stanford CS329Z: Engineering AI Agents](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)** — Diyi Yang, Michael Ryan & John Yang (Stanford Online) · 2026-09-23 · 19 lectures · **Course series**. Stanford’s Fall 2026 lecture series on building agentic systems, covering LLM internals, RAG, tool use, orchestration, scaffolds, memory, multi-agent systems, optimization, data, evaluation, safety, coding and proactive agents, plus Terminal-Bench and SWE-bench guest lectures ([course site](https://cs329z.stanford.edu/)).
+
+- **[A bunch of robot harnesses](https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82)** — Pham Binh · 2026-11-26 · **Paper roundup**. Summarizes 29 LLM harnesses for robot manipulation across five categories—robot-use agents, policy steering, self-improving systems, policy training, and harness studies—with individual paper notes, commentary, and shorter notes on recent releases. Notes that reported numbers come directly from each paper under differing evaluation protocols.
+
+- **[NVIDIA brings agents to life with DGX Spark and Reachy Mini](https://huggingface.co/blog/nvidia-reachy-mini)** — Hugging Face & NVIDIA · 2026-01-05 · **Technical tutorial**. Connects Nemotron reasoning and vision models, NeMo Agent Toolkit, and Pipecat to Reachy Mini for voice, camera input, and robot behaviors. Describes ReAct tool calling and Python interfaces for hardware or simulation; focuses on a desktop interactive robot rather than general manipulation.
 
 - <a href="https://www.youtube.com/playlist?list=PLSN0qpDfUvTM"><img alt="YouTube" align="texttop" src="https://img.shields.io/badge/YouTube-C75B55?style=flat-square&amp;logo=youtube&amp;logoColor=white"/></a> **[CMU AI Agents 2026: What Are Agents and How Do They Work?](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM)** — Daniel Fried & Graham Neubig · 2026-09-08 · 1h 08m · **Course lecture**. Introduces AI agents and how they work in the opening lecture of CMU’s CS 11-768 course.
 
@@ -1089,6 +1090,8 @@ Technical blogs, field notes, and engineering retrospectives on robot-use agents
 - **[Physical Alignment of Foundation Models](https://x.com/ShuoYangAIR/status/2129968746865521130)** — Shuo Yang (@ShuoYangAIR, Mondo Robotics) · 2026-12-07 · **X Article**. Post-CoRL 2026 essay examining controller-architecture debates and arguing that general physical alignment of foundation models leaves substantial room for roboticists’ domain expertise alongside frontier labs.
 
 - **[“Agentic robotics” is behind schedule, actually](https://kevin.substack.com/p/agentic-robotics-is-behind-schedule)** — Kevin Black (@kvablack, Physical Intelligence) · 2026-12-04 · **Substack Essay**. Critical perspective on the post-CoRL 2026 agentic robotics hype cycle around GPT-6 Astra and Claude Fable 5 generating text-based end-effector poses, contrasting recent breakthroughs with years of lagging VLM spatial reasoning ([X post](https://x.com/kvablack/status/2128919996499972173)).
+
+- **[Goosebumps: a Paradigm Shift is Occurring in Robotics](https://x.com/Ken_Goldberg/status/2100986412762087909)** — Ken Goldberg · 2026-09-18 · **Perspective**. Argues that coding agents can bridge model-based engineering and robot learning by writing, testing, and refining modular robot programs offline. Discusses GaP, inverse physics, and real-to-simulation-to-real development, alongside remaining challenges in simulation accuracy, verification, and generalization.
 
 - **[Why Is Real2Sim2Real Making a Comeback, and What’s Still Missing?](https://x.com/MarilynLiu97/status/2128681942363304107)** — Marilyn Liu (@MarilynLiu97) · 2026-12-04 · **X Article**. Analyzes how Astra and coding agents are reviving Real2Sim2Real (e.g., Cléo, RUA, and VLM post-training), where physical modeling bottlenecks remain unresolved, and which parts of simulation matter most as training moves beyond behavior cloning.
 

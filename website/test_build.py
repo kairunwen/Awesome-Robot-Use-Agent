@@ -72,7 +72,7 @@ class WebsiteTest(unittest.TestCase):
         details_path = ROOT / 'docs' / 'details.json'
         self.assertTrue(details_path.is_file())
         details_data = json.loads(details_path.read_text(encoding='utf-8'))
-        self.assertEqual(len(details_data.get('article_summaries', {})), 14)
+        self.assertEqual(len(details_data.get('article_summaries', {})), 11)
         self.assertGreaterEqual(len(details_data.get('papers', {})), 407)
         self.assertEqual(len(details_data.get('paper_summaries', {})), 499)
         self.assertGreaterEqual(len(details_data.get('benchmarks', {})), 127)
@@ -80,7 +80,7 @@ class WebsiteTest(unittest.TestCase):
         articles_md = raw_readme.split('\n## Articles\n', 1)[1].split('\n## ', 1)[0]
         articles_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(articles_md), 'html.parser')
         self.assertEqual([[th.get_text(' ', strip=True) for th in t.select('thead th')] for t in articles_dom.select('table')], [['Date', 'Article', 'Links']])
-        self.assertEqual(len(articles_dom.select('tbody tr')), 14)
+        self.assertEqual(len(articles_dom.select('tbody tr')), 11)
         papers_md = raw_readme.split('\n## Papers\n', 1)[1].split('\n## ', 1)[0]
         papers_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(papers_md), 'html.parser')
         self.assertEqual(len(papers_dom.select('table')), 7)
@@ -153,20 +153,20 @@ class WebsiteTest(unittest.TestCase):
 
         # Exact section entry counts
         for ident, count in [
-            ('articles', 14),
+            ('articles', 11),
             ('papers', 499),
             ('open-source', 125),
             ('benchmarks', 146),
             ('social-demos', 64),
-            ('learning-resources', 8),
-            ('blogs', 9),
+            ('learning-resources', 10),
+            ('blogs', 10),
             ('related-links', 12),
         ]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count, ident)
 
         # Articles rendered as reading entries; Blogs restored between Learning Resources and Related Links
-        self.assertEqual(len(page.select('#articles .reading-entry')), 14)
-        self.assertEqual(len(page.select('#articles .reading-resources')), 14)
+        self.assertEqual(len(page.select('#articles .reading-entry')), 11)
+        self.assertEqual(len(page.select('#articles .reading-resources')), 11)
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://hy.tencent.com/research/hypa"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://yliangwu.github.io/agents-for-dexterous-hands/en.html"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot"]'))
@@ -182,9 +182,10 @@ class WebsiteTest(unittest.TestCase):
             'https://kevin.substack.com/p/agentic-robotics-is-behind-schedule',
             'https://x.com/MarilynLiu97/status/2128681942363304107',
             'https://yifank.github.io/post-astra-robotics/',
+            'https://x.com/Ken_Goldberg/status/2100986412762087909',
         ])
         self.assertEqual([e['data-date'] for e in page.select('#blogs .entry')], [
-            '2026-12-22', '2026-12-16', '2026-12-11', '2026-12-08', '2026-12-08', '2026-12-07', '2026-12-04', '2026-12-04', '2026-11-12',
+            '2026-12-22', '2026-12-16', '2026-12-11', '2026-12-08', '2026-12-08', '2026-12-07', '2026-12-04', '2026-12-04', '2026-11-12', '2026-09-18',
         ])
         self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/from-computer-use-to-robot-use/"]'))
         self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/"]'))
@@ -200,9 +201,11 @@ class WebsiteTest(unittest.TestCase):
             'https://www.youtube.com/playlist?list=PLPRcF5HR02_U',
             'https://www.youtube.com/playlist?list=PLSN0qpDfUvTM',
             'https://www.youtube.com/watch?v=6YnLB0XbTnI',
+            'https://lush-hellebore-4f7.notion.site/A-bunch-of-robot-harnesses-424ef18d714181dabc53f495d1681d82',
+            'https://huggingface.co/blog/nvidia-reachy-mini',
         ])
         self.assertEqual([e['data-date'] for e in page.select('#learning-resources .entry')], [
-            '2026-12-16', '2026-12-08', '2026-11-12', '2026-10-10', '2025-02-08', '2026-09-23', '2026-09-08', '2026-08-03',
+            '2026-12-16', '2026-12-08', '2026-11-12', '2026-10-10', '2025-02-08', '2026-09-23', '2026-09-08', '2026-08-03', '2026-11-26', '2026-01-05',
         ])
         self.assertTrue(all(item.find('a', href=True).find('img', alt='YouTube') for item in page.select('#learning-resources .entry') if 'youtube.com' in item.select_one('strong a')['href']))
         self.assertTrue(all(img.get('align') == 'texttop' for img in page.select('#learning-resources img[alt="YouTube"]')))

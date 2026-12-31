@@ -2142,5 +2142,105 @@
   "https://arxiv.org/abs/2612.41881": {
     "image": "previews/0237f85c674f95a0.jpg",
     "source": "https://arxiv.org/pdf/2612.41881"
+  },
+  "https://arxiv.org/abs/2612.49133": {
+    "image": "previews/f8d7921b2e7fa2ac.jpg",
+    "source": "https://arxiv.org/pdf/2612.49133v1"
+  },
+  "https://arxiv.org/abs/2612.48877": {
+    "image": "previews/e7448a3851b4fea3.jpg",
+    "source": "https://arxiv.org/pdf/2612.48877v1"
+  },
+  "https://arxiv.org/abs/2612.48606": {
+    "image": "previews/d25d07f4d90e14b8.jpg",
+    "source": "https://arxiv.org/pdf/2612.48606v1"
+  },
+  "https://arxiv.org/abs/2612.48312": {
+    "image": "previews/2fcec6ebfcce17d7.jpg",
+    "source": "https://arxiv.org/pdf/2612.48312v1"
+  },
+  "https://arxiv.org/abs/2612.48047": {
+    "image": "previews/3f4b5efa66b6fee0.jpg",
+    "source": "https://arxiv.org/pdf/2612.48047v1"
+  },
+  "https://arxiv.org/abs/2612.47935": {
+    "image": "previews/827c7d2b468dcaf7.jpg",
+    "source": "https://arxiv.org/pdf/2612.47935v1"
+  },
+  "https://arxiv.org/abs/2612.47917": {
+    "image": "previews/de077e7c7ce3a25c.jpg",
+    "source": "https://arxiv.org/pdf/2612.47917v1"
+  },
+  "https://arxiv.org/abs/2612.47757": {
+    "image": "previews/01d9e8b3f835256e.jpg",
+    "source": "https://arxiv.org/pdf/2612.47757v1"
+  },
+  "https://arxiv.org/abs/2612.47752": {
+    "image": "previews/9349add86667be74.jpg",
+    "source": "https://arxiv.org/pdf/2612.47752v1"
+  },
+  "https://arxiv.org/abs/2612.47702": {
+    "image": "previews/59435d65bf17ed80.jpg",
+    "source": "https://arxiv.org/pdf/2612.47702v1"
+  },
+  "https://arxiv.org/abs/2612.47164": {
+    "image": "previews/a97d27e9c3a33c95.jpg",
+    "source": "https://arxiv.org/pdf/2612.47164v1"
+  },
+  "https://arxiv.org/abs/2612.46910": {
+    "image": "previews/8b1d76dec4f31ee3.jpg",
+    "source": "https://arxiv.org/pdf/2612.46910v1"
+  },
+  "https://arxiv.org/abs/2612.46803": {
+    "image": "previews/e755cf00026fb9dd.jpg",
+    "source": "https://arxiv.org/pdf/2612.46803v1"
+  },
+  "https://arxiv.org/abs/2612.46308": {
+    "image": "previews/83af4354c611c921.jpg",
+    "source": "https://arxiv.org/pdf/2612.46308v1"
+  },
+  "https://arxiv.org/abs/2612.46283": {
+    "image": "previews/46a16d82ed849908.jpg",
+    "source": "https://arxiv.org/pdf/2612.46283v1"
+  },
+  "https://arxiv.org/abs/2612.46251": {
+    "image": "previews/eb4fba4bc095a4cd.jpg",
+    "source": "https://arxiv.org/pdf/2612.46251v1"
+  },
+  "https://arxiv.org/abs/2612.46234": {
+    "image": "previews/35590b9b8d52019f.jpg",
+    "source": "https://arxiv.org/pdf/2612.46234v1"
+  },
+  "https://arxiv.org/abs/2612.45878": {
+    "image": "previews/a64b224022cc3c16.jpg",
+    "source": "https://arxiv.org/pdf/2612.45878v1"
+  },
+  "https://arxiv.org/abs/2612.44968": {
+    "image": "previews/3204bf124ae1b735.jpg",
+    "source": "https://arxiv.org/pdf/2612.44968v1"
+  },
+  "https://arxiv.org/abs/2612.48327": {
+    "image": "assets/previews/interject-cover.jpg",
+    "source": "https://arxiv.org/pdf/2612.48327v1"
+  },
+  "https://arxiv.org/abs/2612.48092": {
+    "image": "assets/previews/thinktime-bench-cover.jpg",
+    "source": "https://arxiv.org/pdf/2612.48092v1"
+  },
+  "https://arxiv.org/abs/2612.47997": {
+    "image": "assets/previews/rg-vln-cover.jpg",
+    "source": "https://arxiv.org/pdf/2612.47997v1"
+  },
+  "https://arxiv.org/abs/2612.47970": {
+    "image": "assets/previews/robomurphy-cover.jpg",
+    "source": "https://arxiv.org/pdf/2612.47970v1"
+  },
+  "https://arxiv.org/abs/2612.47800": {
+    "image": "assets/previews/tower-cover.jpg",
+    "source": "https://arxiv.org/pdf/2612.47800v1"
+  },
+  "https://arxiv.org/abs/2612.46224": {
+    "image": "assets/previews/baai-real-cover.jpg",
+    "source": "https://arxiv.org/pdf/2612.46224v1"
   }
 }

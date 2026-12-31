@@ -32402,5 +32402,1016 @@
       "manipulation",
       "real2sim-world"
     ]
+  },
+  "https://arxiv.org/abs/2612.49133": {
+    "date": "2026-12-30",
+    "authors": [
+      "Zhu, Liwei",
+      "Wang, Sen",
+      "Zhou, Leyan",
+      "Bao, Yunfei",
+      "Kang, Miao",
+      "Wang, Jie",
+      "Zhou, Sanping"
+    ],
+    "source": "https://arxiv.org/pdf/2612.49133v1",
+    "date_source": "https://arxiv.org/abs/2612.49133",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.49133"
+    },
+    "institutions": [
+      {
+        "name": "Xi’an Jiaotong University",
+        "url": "https://www.xjtu.edu.cn/",
+        "logo": "institutions/231c575ff2c9.ico",
+        "logo_source": "https://www.xjtu.edu.cn/favicon.ico"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "url": "https://www.ustc.edu.cn/",
+        "logo": "institutions/e782b66708ca.ico",
+        "logo_source": "https://www.ustc.edu.cn/news/images/ustc.ico"
+      }
+    ],
+    "topics": [
+      "navigation",
+      "code-harness"
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "adapted",
+      "interface": "callable-policies"
+    }
+  },
+  "https://arxiv.org/abs/2612.48877": {
+    "date": "2026-12-30",
+    "authors": [
+      "Xu, Jinghong",
+      "Du, Shengdong",
+      "Yi, Xiuwen",
+      "Hu, Jie",
+      "Yang, Yan",
+      "Li, Tianrui"
+    ],
+    "source": "https://arxiv.org/pdf/2612.48877v1",
+    "date_source": "https://arxiv.org/abs/2612.48877",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.48877"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "hybrid"
+    }
+  },
+  "https://arxiv.org/abs/2612.48606": {
+    "date": "2026-12-30",
+    "authors": [
+      "Ryu, Sooyoung",
+      "Dai, Yinpei",
+      "Du, Yilun",
+      "Finn, Chelsea",
+      "Liu, Yuejiang"
+    ],
+    "source": "https://arxiv.org/pdf/2612.48606v1",
+    "date_source": "https://arxiv.org/abs/2612.48606",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.48606"
+    },
+    "institutions": [
+      {
+        "name": "Seoul National University",
+        "url": "https://en.snu.ac.kr/",
+        "logo": "institutions/seoul-national-university.ico",
+        "logo_source": "https://en.snu.ac.kr/_skin/eng/layout/ico/favicon.ico"
+      },
+      {
+        "name": "University of Michigan",
+        "url": "https://umich.edu/",
+        "logo": "institutions/b6622ce10e35.png",
+        "logo_source": "https://www.google.com/s2/favicons?domain=umich.edu&sz=64"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "self-evolution",
+      "real-robot"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "self-evolving",
+      "interface": "hybrid"
+    }
+  },
+  "https://arxiv.org/abs/2612.48312": {
+    "date": "2026-12-30",
+    "authors": [
+      "Chen, Rongkang",
+      "Kang, Yuchen",
+      "Yi, Lei"
+    ],
+    "source": "https://arxiv.org/pdf/2612.48312v1",
+    "date_source": "https://arxiv.org/abs/2612.48312",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.48312"
+    },
+    "institutions": [
+      {
+        "name": "XPENG Robotics",
+        "url": "https://www.xpeng.com/",
+        "logo": "institutions/db5933824c5c.svg",
+        "logo_source": "https://a-cdn.xpeng.com/mall/public/favicon.svg"
+      },
+      {
+        "name": "Peking University",
+        "url": "https://www.pku.edu.cn/",
+        "logo": "institutions/b26f74c5b62b.ico",
+        "logo_source": "https://www.pku.edu.cn/favicon.ico"
+      }
+    ],
+    "topics": [
+      "real2sim-world",
+      "code-harness"
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    }
+  },
+  "https://arxiv.org/abs/2612.48047": {
+    "date": "2026-12-30",
+    "authors": [
+      "Xiong, Tianyu",
+      "Lu, Yi",
+      "Shen, Qiu",
+      "Cao, Xun"
+    ],
+    "source": "https://arxiv.org/pdf/2612.48047v1",
+    "date_source": "https://arxiv.org/abs/2612.48047",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.48047"
+    },
+    "institutions": [
+      {
+        "name": "Nanjing University",
+        "url": "https://www.nju.edu.cn/",
+        "logo": "institutions/3e8ca55becad.png",
+        "logo_source": "https://www.nju.edu.cn/images/favicon.png"
+      }
+    ],
+    "topics": [
+      "real2sim-world",
+      "manipulation",
+      "code-harness"
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    }
+  },
+  "https://arxiv.org/abs/2612.47935": {
+    "date": "2026-12-30",
+    "authors": [
+      "Lin, Weifeng",
+      "Wu, Xuecheng",
+      "Yan, Ruiqi",
+      "Ni, Chaojun",
+      "Hou, Haotian",
+      "Zhao, Ganlong",
+      "Zhang, Yuning",
+      "Liu, Yufei",
+      "Li, Hao",
+      "Lin, Huangxuan",
+      "Tian, Xuanyao",
+      "Huang, Yitao",
+      "Huang, Siyuan",
+      "Liu, Jianbo",
+      "Wang, Xiaogang",
+      "Li, Hongsheng"
+    ],
+    "source": "https://arxiv.org/pdf/2612.47935v1",
+    "date_source": "https://arxiv.org/abs/2612.47935",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.47935"
+    },
+    "institutions": [
+      {
+        "name": "Chinese University of Hong Kong",
+        "url": "https://www.cuhk.edu.hk/",
+        "logo": "institutions/019914e9f09f.ico",
+        "logo_source": "https://www.cuhk.edu.hk/favicon.ico"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "url": "https://www.sjtu.edu.cn/",
+        "logo": "institutions/18ff21907047.png",
+        "logo_source": "https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "vla-steering"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "self-evolving",
+      "interface": "hybrid"
+    }
+  },
+  "https://arxiv.org/abs/2612.47917": {
+    "date": "2026-12-30",
+    "authors": [
+      "Koh, Dooyeol",
+      "Park, Yeong Sang",
+      "Woo, Jieyeon",
+      "Kim, Yerin",
+      "Jung, Sungho",
+      "Kim, Chang-Hyun",
+      "Ahn, Byungtae",
+      "Im, Jae-Won",
+      "Kim, Jeong-Jung"
+    ],
+    "source": "https://arxiv.org/pdf/2612.47917v1",
+    "date_source": "https://arxiv.org/abs/2612.47917",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.47917"
+    },
+    "topics": [
+      "manipulation",
+      "navigation",
+      "real2sim-world",
+      "real-robot"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "callable-policies"
+    }
+  },
+  "https://arxiv.org/abs/2612.47757": {
+    "date": "2026-12-30",
+    "authors": [
+      "Song, Ziying",
+      "Gan, Wanshui",
+      "Yang, Lei",
+      "Liu, Lin",
+      "Li, Zirui",
+      "Xu, Zhuoran",
+      "Jia, Caiyan",
+      "Lv, Chen"
+    ],
+    "source": "https://arxiv.org/pdf/2612.47757v1",
+    "date_source": "https://arxiv.org/abs/2612.47757",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.47757"
+    },
+    "institutions": [
+      {
+        "name": "Nanyang Technological University",
+        "url": "https://www.ntu.edu.sg/",
+        "logo": "institutions/e6e97fc8806a.png",
+        "logo_source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/favicon.png"
+      },
+      {
+        "name": "Shanghai Artificial Intelligence Laboratory",
+        "url": "https://www.shlab.org.cn/",
+        "logo": "institutions/304ced2da780.ico",
+        "logo_source": "https://www.shlab.org.cn/static/asset/img/favicon.ico"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "vla-steering"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "hybrid"
+    }
+  },
+  "https://arxiv.org/abs/2612.47752": {
+    "date": "2026-12-30",
+    "authors": [
+      "Mo, Fan",
+      "Jiang, Yichen",
+      "Lyu, Tian"
+    ],
+    "source": "https://arxiv.org/pdf/2612.47752v1",
+    "date_source": "https://arxiv.org/abs/2612.47752",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.47752"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "safety-verification"
+    ],
+    "taxonomy": {
+      "execution": "governed",
+      "evolution": "static",
+      "interface": "code-apis"
+    }
+  },
+  "https://arxiv.org/abs/2612.47702": {
+    "date": "2026-12-30",
+    "authors": [
+      "Wang, Lijie",
+      "Wang, Yiming",
+      "Wang, Xiaoyu",
+      "Lu, Zheng",
+      "Zhang, Zhengbo",
+      "Xiong, Yi",
+      "Hong, Yizhou",
+      "Wang, Chenqing",
+      "Yang, Fan",
+      "Shan, Wei"
+    ],
+    "source": "https://arxiv.org/pdf/2612.47702v1",
+    "date_source": "https://arxiv.org/abs/2612.47702",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.47702"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "direct-commands"
+    }
+  },
+  "https://arxiv.org/abs/2612.47164": {
+    "date": "2026-12-29",
+    "authors": [
+      "Choi, Suhwan",
+      "Jung, Jaeyoon",
+      "Jeon, Seonghu",
+      "Cheong, Woojin",
+      "Kim, MinSeo",
+      "Kim, Tongmin",
+      "Kim, Jin Hyeon",
+      "Kim, Junsu",
+      "Jang, Kyochul",
+      "Choi, Junhyeok",
+      "Lee, Hyunkoo",
+      "Kim, Seungryong",
+      "Yu, Youngjae",
+      "Hong, Sunghwan",
+      "Lee, Yunsung"
+    ],
+    "source": "https://arxiv.org/pdf/2612.47164v1",
+    "date_source": "https://arxiv.org/abs/2612.47164",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.47164"
+    },
+    "institutions": [
+      {
+        "name": "Seoul National University",
+        "url": "https://en.snu.ac.kr/",
+        "logo": "institutions/seoul-national-university.ico",
+        "logo_source": "https://en.snu.ac.kr/_skin/eng/layout/ico/favicon.ico"
+      },
+      {
+        "name": "MAUM.AI"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "code-harness"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "direct-commands"
+    }
+  },
+  "https://arxiv.org/abs/2612.46910": {
+    "date": "2026-12-29",
+    "authors": [
+      "Lei, Zixing",
+      "Lin, Pei",
+      "Li, Haoyang",
+      "Chen, Anzhe",
+      "Li, Yichen",
+      "Zhou, Gengze",
+      "Wang, Ye",
+      "Xiao, Chenxi",
+      "Jiao, Ziyuan",
+      "Li, Weixin",
+      "Chen, Siheng"
+    ],
+    "source": "https://arxiv.org/pdf/2612.46910v1",
+    "date_source": "https://arxiv.org/abs/2612.46910",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.46910"
+    },
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "url": "https://www.sjtu.edu.cn/",
+        "logo": "institutions/18ff21907047.png",
+        "logo_source": "https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png"
+      },
+      {
+        "name": "Worldline Lab"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "real-robot"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "hybrid"
+    }
+  },
+  "https://arxiv.org/abs/2612.46803": {
+    "date": "2026-12-29",
+    "authors": [
+      "Shi, Yicheng",
+      "Wu, Zhe",
+      "Dong, Shiyuan",
+      "Cai, Jianrong",
+      "Sun, Yirun",
+      "Chao, Xintao",
+      "Sun, Peibo",
+      "Gao, Yunkai",
+      "Chen, Fang",
+      "Wang, Yan"
+    ],
+    "source": "https://arxiv.org/pdf/2612.46803v1",
+    "date_source": "https://arxiv.org/abs/2612.46803",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.46803"
+    },
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "url": "https://www.tsinghua.edu.cn/",
+        "logo": "institutions/896430aee7f5.ico",
+        "logo_source": "https://www.tsinghua.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "url": "https://www.sjtu.edu.cn/",
+        "logo": "institutions/18ff21907047.png",
+        "logo_source": "https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "cua-streaming"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "hybrid"
+    }
+  },
+  "https://arxiv.org/abs/2612.46308": {
+    "date": "2026-12-29",
+    "authors": [
+      "Wu, Peiran",
+      "Liu, Yunze",
+      "Wang, Jing",
+      "Ge, Haonan",
+      "Gu, Yuchao",
+      "Cao, Jin",
+      "Liu, Yunong",
+      "Zhang, Zhuoyang",
+      "He, Wenkun",
+      "Wu, Yecheng",
+      "Niu, Dantong",
+      "Dong, Zhen",
+      "Zhu, Yuke",
+      "Fan, Linxi",
+      "Han, Song",
+      "Cai, Han"
+    ],
+    "source": "https://arxiv.org/pdf/2612.46308v1",
+    "date_source": "https://arxiv.org/abs/2612.46308",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.46308"
+    },
+    "institutions": [
+      {
+        "name": "NVIDIA",
+        "url": "https://www.nvidia.com/",
+        "logo": "institutions/479f42ca565a.ico",
+        "logo_source": "https://www.nvidia.com/favicon.ico"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "code-harness"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "direct-commands"
+    }
+  },
+  "https://arxiv.org/abs/2612.46283": {
+    "date": "2026-12-29",
+    "authors": [
+      "Chen, Kangjie",
+      "Li, Xiangyu",
+      "Sun, Boyi",
+      "Zeng, Wenxuan",
+      "Wai, Choo Sin",
+      "Zhong, Dake",
+      "Wang, Puyi",
+      "Wang, Jinlong",
+      "Zhang, Dongbin",
+      "Zhang, Yu",
+      "Liu, Xianming",
+      "Wang, Boyang"
+    ],
+    "source": "https://arxiv.org/pdf/2612.46283v1",
+    "date_source": "https://arxiv.org/abs/2612.46283",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.46283"
+    },
+    "institutions": [
+      {
+        "name": "XPENG"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "url": "https://www.ucas.ac.cn/",
+        "logo": "institutions/e5395d2edb0c.png",
+        "logo_source": "https://www.ucas.ac.cn/publish/xww/images/icon1.png"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "self-evolution"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    }
+  },
+  "https://arxiv.org/abs/2612.46251": {
+    "date": "2026-12-29",
+    "authors": [
+      "Shen, Yaoyutong",
+      "Wu, Di",
+      "Zheng, Dongchen",
+      "Chen, Jiahui",
+      "You, Feiran",
+      "Chen, Jiayu",
+      "Du, Hongyang"
+    ],
+    "source": "https://arxiv.org/pdf/2612.46251v1",
+    "date_source": "https://arxiv.org/abs/2612.46251",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.46251"
+    },
+    "institutions": [
+      {
+        "name": "University of Hong Kong",
+        "url": "https://www.hku.hk/",
+        "logo": "institutions/d8645ef2ec72.png",
+        "logo_source": "https://www.hku.hk/etc.clientlibs/hkucms/clientlibs/clientlib-site/resources/icon-192x192.png"
+      },
+      {
+        "name": "Tongji University",
+        "url": "https://www.tongji.edu.cn/",
+        "logo": "institutions/tongji-university.png",
+        "logo_source": "https://www.tongji.edu.cn/images/smalllogo.png"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "real-robot"
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    }
+  },
+  "https://arxiv.org/abs/2612.46234": {
+    "date": "2026-12-29",
+    "authors": [
+      "Hu, Hanjiang",
+      "Yong, Silong",
+      "Yang, Cheng",
+      "Chai, Menglei",
+      "Ma, Spencer",
+      "Li, Bowei",
+      "Cao, Chen",
+      "Li, Leo Chenghui"
+    ],
+    "source": "https://arxiv.org/pdf/2612.46234v1",
+    "date_source": "https://arxiv.org/abs/2612.46234",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.46234"
+    },
+    "institutions": [
+      {
+        "name": "Persim Labs"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "url": "https://www.cmu.edu/",
+        "logo": "institutions/3c0141232566.ico",
+        "logo_source": "https://www.cmu.edu/themes/custom/cmu_base/favicon.ico"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "real2sim-world",
+      "self-evolution",
+      "real-robot"
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    }
+  },
+  "https://arxiv.org/abs/2612.45878": {
+    "date": "2026-12-29",
+    "authors": [
+      "He, Dongze",
+      "Xu, Qianqian",
+      "Wang, Zitai",
+      "Hua, Cong",
+      "Huang, Qingming"
+    ],
+    "source": "https://arxiv.org/pdf/2612.45878v1",
+    "date_source": "https://arxiv.org/abs/2612.45878",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.45878"
+    },
+    "topics": [
+      "code-harness",
+      "self-evolution"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "self-evolving",
+      "interface": "code-apis"
+    }
+  },
+  "https://arxiv.org/abs/2612.44968": {
+    "date": "2026-12-28",
+    "authors": [
+      "Liu, Yichen",
+      "Ma, Guoqing",
+      "Dai, Yuming",
+      "Zhao, Canyang",
+      "Li, Ziheng",
+      "Pan, Pengcheng",
+      "Yu, Shan"
+    ],
+    "source": "https://arxiv.org/pdf/2612.44968v1",
+    "date_source": "https://arxiv.org/abs/2612.44968",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.44968"
+    },
+    "topics": [
+      "manipulation",
+      "code-harness",
+      "real-robot"
+    ],
+    "taxonomy": {
+      "execution": "closed-loop",
+      "evolution": "adapted",
+      "interface": "hybrid"
+    }
+  },
+  "https://arxiv.org/abs/2612.48327": {
+    "date": "2026-12-30",
+    "authors": [
+      "Song, Ziying",
+      "Kang, Zejian",
+      "Yang, Lei",
+      "Liu, Lin",
+      "Xu, Shaoqing",
+      "Ma, Mingyu",
+      "Huang, Helong",
+      "Wu, Peiliang",
+      "Jia, Caiyan",
+      "Huang, Xiangru",
+      "Lv, Chen"
+    ],
+    "source": "https://arxiv.org/pdf/2612.48327v1",
+    "date_source": "https://arxiv.org/abs/2612.48327",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.48327"
+    },
+    "institutions": [
+      {
+        "name": "Nanyang Technological University",
+        "url": "https://www.ntu.edu.sg/",
+        "logo": "institutions/e6e97fc8806a.png",
+        "logo_source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/favicon.png"
+      },
+      {
+        "name": "Zhejiang University",
+        "url": "https://www.zju.edu.cn/",
+        "logo": "institutions/0ee75557079d.ico",
+        "logo_source": "https://www.zju.edu.cn/_upload/tpl/0b/bf/3007/template3007/favicon.ico"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "vla-steering"
+    ]
+  },
+  "https://arxiv.org/abs/2612.48092": {
+    "date": "2026-12-30",
+    "authors": [
+      "Liang, Junheng",
+      "Yao, Yuhang",
+      "Shi, Tianyu",
+      "Feng, Noah",
+      "Feng, Pengbin",
+      "Min, Anna",
+      "Li, Yuxuan",
+      "Wang, Xian",
+      "Zhi, Yuyi",
+      "Zhang, Yujia",
+      "Wang, Zeyu",
+      "She, Dangen",
+      "Zhu, Junfan",
+      "Zhang, Xiaotong"
+    ],
+    "source": "https://arxiv.org/pdf/2612.48092v1",
+    "date_source": "https://arxiv.org/abs/2612.48092",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.48092"
+    },
+    "institutions": [
+      {
+        "name": "University of Science and Technology Beijing"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "url": "https://www.cmu.edu/",
+        "logo": "institutions/3c0141232566.ico",
+        "logo_source": "https://www.cmu.edu/themes/custom/cmu_base/favicon.ico"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "cua-streaming"
+    ]
+  },
+  "https://arxiv.org/abs/2612.47997": {
+    "date": "2026-12-30",
+    "authors": [
+      "Zhong, Jiaru",
+      "Yang, Yuxiang",
+      "Cui, Wei",
+      "Chen, Junliang",
+      "Zhang, Jingbo",
+      "Xu, Huaiyuan",
+      "Xu, Jiahui",
+      "Guo, Yijie",
+      "Wang, Yi",
+      "Zhang, Qiang",
+      "Chau, Lap-Pui"
+    ],
+    "source": "https://arxiv.org/pdf/2612.47997v1",
+    "date_source": "https://arxiv.org/abs/2612.47997",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.47997"
+    },
+    "institutions": [
+      {
+        "name": "The Hong Kong Polytechnic University",
+        "url": "https://www.polyu.edu.hk/",
+        "logo": "institutions/2611.10748.ico",
+        "logo_source": "https://www.polyu.edu.hk/-/media/department/home/setting/favicon.ico?rev=3645ae56c1674f7ba7ff351ec16123df&hash=362CCC9C57A3CEBB5D28EEA507E98503"
+      },
+      {
+        "name": "X-Humanoid"
+      }
+    ],
+    "topics": [
+      "navigation"
+    ]
+  },
+  "https://arxiv.org/abs/2612.47970": {
+    "date": "2026-12-30",
+    "authors": [
+      "Wu, Zhiquan",
+      "Ying, Kaining",
+      "Wan, Guanglu",
+      "Hu, Jie",
+      "Ding, Henghui"
+    ],
+    "source": "https://arxiv.org/pdf/2612.47970v1",
+    "date_source": "https://arxiv.org/abs/2612.47970",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.47970"
+    },
+    "topics": [
+      "manipulation",
+      "safety-verification"
+    ]
+  },
+  "https://arxiv.org/abs/2612.47800": {
+    "date": "2026-12-30",
+    "authors": [
+      "Mak, Chak-Wing",
+      "Yang, Zewen",
+      "Zhang, Xiaojie",
+      "Zhu, Guanyu",
+      "Rui, Yuhan",
+      "Wang, Yu-Kai",
+      "Wu, Yinyu",
+      "Fu, Chuyao",
+      "Ge, Kuangzhi",
+      "Gao, Shengjie",
+      "Zhang, Kevin",
+      "Chi, Xiaowei",
+      "Guo, Yike",
+      "Han, Sirui",
+      "Zhang, Shanghang"
+    ],
+    "source": "https://arxiv.org/pdf/2612.47800v1",
+    "date_source": "https://arxiv.org/abs/2612.47800",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.47800"
+    },
+    "institutions": [
+      {
+        "name": "Peking University",
+        "url": "https://www.pku.edu.cn/",
+        "logo": "institutions/b26f74c5b62b.ico",
+        "logo_source": "https://www.pku.edu.cn/favicon.ico"
+      },
+      {
+        "name": "Hong Kong University of Science and Technology",
+        "url": "https://hkust.edu.hk/",
+        "logo": "institutions/0d36aeb3c8ca.ico",
+        "logo_source": "https://hkust.edu.hk/themes/custom/hkust/favicon.ico"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "real-robot"
+    ]
+  },
+  "https://arxiv.org/abs/2612.46224": {
+    "date": "2026-12-29",
+    "authors": [
+      "Gao, Dahui",
+      "Shi, Kewei",
+      "Guo, Meishan",
+      "Liu, Lu",
+      "Wu, Ruonan",
+      "Hou, Xiangrui",
+      "Zhou, Jiayi",
+      "Li, Chaozhuo",
+      "Yu, Chenhao",
+      "Yang, Yaodong",
+      "Cui, Wei",
+      "Qin, Bowen",
+      "Wang, Xi",
+      "Liu, Jiakang",
+      "Song, Wenxuan",
+      "Chen, Boyuan",
+      "Zhang, Yuhao",
+      "Wang, Huanran",
+      "Yang, Huan",
+      "Luo, Shaqi",
+      "Yao, Guocai",
+      "Wang, Pengwei",
+      "Yu, Zhiwei",
+      "Jiao, Yance",
+      "Lin, Zhe",
+      "Zhu, Haoyu",
+      "Li, Guozheng",
+      "Wei, Bingqing",
+      "Su, Yuanchen",
+      "Shu, Junyang",
+      "Liu, Yuanzhi",
+      "Zhang, Shuo",
+      "Zhang, Yuxuan",
+      "Chang, Ruining",
+      "Peng, Tairan",
+      "Wang, Jingbin",
+      "Liao, Yufei",
+      "Dong, Changwen",
+      "Wang, Yongtao",
+      "Liang, Kongming",
+      "He, Zheqi",
+      "Li, Xuejing",
+      "Liu, Ying",
+      "Zheng, Jingshu",
+      "Xu, Haiyu",
+      "Zhang, Wenting",
+      "Zhang, Borong",
+      "Huo, Tianlin",
+      "He, Ziyuan",
+      "Liu, Yuwan",
+      "Ren, Zhaoxing",
+      "Zhao, Chenyang",
+      "Zhao, Boning",
+      "Feng, Ruoxuan",
+      "Hu, Di",
+      "Zhang, Wanyue",
+      "Ren, Shuo",
+      "Dong, Han",
+      "Lu, Zhi",
+      "Yang, Yang",
+      "Ye, Qiwei",
+      "Li, Chongxuan",
+      "Li, Hongyang",
+      "Xu, Huazhe",
+      "An, Bo",
+      "Wang, Jun",
+      "Lin, Yonghua",
+      "Wang, Zhongyuan",
+      "Huang, Tiejun"
+    ],
+    "source": "https://arxiv.org/pdf/2612.46224v1",
+    "date_source": "https://arxiv.org/abs/2612.46224",
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.46224"
+    },
+    "institutions": [
+      {
+        "name": "Beijing Academy of Artificial Intelligence",
+        "url": "https://www.baai.ac.cn/",
+        "logo": "institutions/1ee89a0587eb.png",
+        "logo_source": "https://www.baai.ac.cn/Upfile/File/2025-02-26/c843bcbb-5278-418d-bda6-f199bd9797f9..png"
+      }
+    ],
+    "topics": [
+      "manipulation",
+      "real2sim-world",
+      "safety-verification",
+      "real-robot"
+    ]
   }
 }

@@ -64,3 +64,10 @@ Copies of official previews, resized where needed. Animated WebP files retain th
 - [partnr-overview.png](https://raw.githubusercontent.com/facebookresearch/partnr-planner/main/docs/cover_fig.png) — Overview image from the official project repository.
 - [alfworld-overview.png](https://raw.githubusercontent.com/alfworld/alfworld/master/media/alfworld_teaser.png) — Overview image from the official project repository.
 - [alfred-overview.png](https://raw.githubusercontent.com/askforalfred/alfred/master/media/instr_teaser.png) — Overview image from the official project repository.
+
+- [interject-cover.jpg](https://arxiv.org/pdf/2612.48327v1) — Interject paper, first page.
+- [thinktime-bench-cover.jpg](https://arxiv.org/pdf/2612.48092v1) — ThinkTime-Bench paper, first page.
+- [rg-vln-cover.jpg](https://arxiv.org/pdf/2612.47997v1) — RG-VLN paper, first page.
+- [robomurphy-cover.jpg](https://arxiv.org/pdf/2612.47970v1) — RoboMurphy paper, first page.
+- [tower-cover.jpg](https://arxiv.org/pdf/2612.47800v1) — TOWER paper, first page.
+- [baai-real-cover.jpg](https://arxiv.org/pdf/2612.46224v1) — BAAI REAL paper, first page.

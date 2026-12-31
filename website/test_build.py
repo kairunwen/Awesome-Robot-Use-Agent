@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 877)
+        self.assertEqual(total, 902)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -74,7 +74,7 @@ class WebsiteTest(unittest.TestCase):
         details_data = json.loads(details_path.read_text(encoding='utf-8'))
         self.assertEqual(len(details_data.get('article_summaries', {})), 11)
         self.assertGreaterEqual(len(details_data.get('papers', {})), 407)
-        self.assertEqual(len(details_data.get('paper_summaries', {})), 499)
+        self.assertEqual(len(details_data.get('paper_summaries', {})), 518)
         self.assertGreaterEqual(len(details_data.get('benchmarks', {})), 127)
         self.assertGreaterEqual(len(details_data.get('projects', {})), 66)
         articles_md = raw_readme.split('\n## Articles\n', 1)[1].split('\n## ', 1)[0]
@@ -85,11 +85,11 @@ class WebsiteTest(unittest.TestCase):
         papers_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(papers_md), 'html.parser')
         self.assertEqual(len(papers_dom.select('table')), 7)
         self.assertTrue(all([th.get_text(' ', strip=True) for th in t.select('thead th')] == ['Date', 'Paper', 'Links'] for t in papers_dom.select('table')))
-        self.assertEqual(len(papers_dom.select('tbody tr')), 499)
+        self.assertEqual(len(papers_dom.select('tbody tr')), 518)
         self.assertTrue(all(re.fullmatch(r'(?:\d{6}|\d{4})', tr.find('td').get_text(strip=True)) for tr in papers_dom.select('tbody tr')))
         self.assertEqual(len(papers_dom.select('details.paper-group')), 6)
         self.assertEqual(len(papers_dom.select('details.paper-group[open]')), 0)
-        self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 343)
+        self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 349)
 
         # Social Demos externalization & gallery invariants
         demos_path = ROOT / 'docs' / 'social-demos.md'
@@ -154,9 +154,9 @@ class WebsiteTest(unittest.TestCase):
         # Exact section entry counts
         for ident, count in [
             ('articles', 11),
-            ('papers', 499),
+            ('papers', 518),
             ('open-source', 125),
-            ('benchmarks', 146),
+            ('benchmarks', 152),
             ('social-demos', 64),
             ('learning-resources', 10),
             ('blogs', 10),
@@ -328,11 +328,11 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 499)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 518)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 18)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 481)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 481)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 499)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 500)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 500)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 518)
         for new_paper in (
             'https://arxiv.org/abs/2612.45377',  # PodeRUA
             'https://arxiv.org/abs/2612.45317',  # η0-RL (OpenETA-RL)
@@ -459,10 +459,10 @@ class WebsiteTest(unittest.TestCase):
         self.assertIn('Show-Harness Data', show_harness.select_one('.reading-details').get_text())
         self.assertIn('GUMI demonstration collection', show_harness.get_text())
 
-        # Benchmarks unified SSOT (146 entries, 146 covers — 100% covers)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 146)
-        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 146)
-        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 146)
+        # Benchmarks unified SSOT (152 entries, 152 covers — 100% covers)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry')), 152)
+        self.assertEqual(len(page.select('#benchmarks .reading-cover img')), 152)
+        self.assertEqual(len(page.select('#benchmarks .reading-entry[data-topics]')), 152)
         for new_bench in (
             'https://arxiv.org/abs/2612.44596',  # RoboNCAP
             'https://arxiv.org/abs/2612.44088',  # BEHAVIOR Humanoid

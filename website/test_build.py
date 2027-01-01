@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 902)
+        self.assertEqual(total, 908)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -72,31 +72,31 @@ class WebsiteTest(unittest.TestCase):
         details_path = ROOT / 'docs' / 'details.json'
         self.assertTrue(details_path.is_file())
         details_data = json.loads(details_path.read_text(encoding='utf-8'))
-        self.assertEqual(len(details_data.get('article_summaries', {})), 11)
+        self.assertEqual(len(details_data.get('article_summaries', {})), 12)
         self.assertGreaterEqual(len(details_data.get('papers', {})), 407)
-        self.assertEqual(len(details_data.get('paper_summaries', {})), 518)
+        self.assertEqual(len(details_data.get('paper_summaries', {})), 519)
         self.assertGreaterEqual(len(details_data.get('benchmarks', {})), 127)
         self.assertGreaterEqual(len(details_data.get('projects', {})), 66)
         articles_md = raw_readme.split('\n## Articles\n', 1)[1].split('\n## ', 1)[0]
         articles_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(articles_md), 'html.parser')
         self.assertEqual([[th.get_text(' ', strip=True) for th in t.select('thead th')] for t in articles_dom.select('table')], [['Date', 'Article', 'Links']])
-        self.assertEqual(len(articles_dom.select('tbody tr')), 11)
+        self.assertEqual(len(articles_dom.select('tbody tr')), 12)
         papers_md = raw_readme.split('\n## Papers\n', 1)[1].split('\n## ', 1)[0]
         papers_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(papers_md), 'html.parser')
         self.assertEqual(len(papers_dom.select('table')), 7)
         self.assertTrue(all([th.get_text(' ', strip=True) for th in t.select('thead th')] == ['Date', 'Paper', 'Links'] for t in papers_dom.select('table')))
-        self.assertEqual(len(papers_dom.select('tbody tr')), 518)
+        self.assertEqual(len(papers_dom.select('tbody tr')), 519)
         self.assertTrue(all(re.fullmatch(r'(?:\d{6}|\d{4})', tr.find('td').get_text(strip=True)) for tr in papers_dom.select('tbody tr')))
         self.assertEqual(len(papers_dom.select('details.paper-group')), 6)
         self.assertEqual(len(papers_dom.select('details.paper-group[open]')), 0)
-        self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 349)
+        self.assertEqual(len(re.findall(r'img\.shields\.io/github/stars/', raw_readme)), 351)
 
         # Social Demos externalization & gallery invariants
         demos_path = ROOT / 'docs' / 'social-demos.md'
         self.assertTrue(demos_path.is_file())
         demos_text = demos_path.read_text(encoding='utf-8')
         demos_dom = BeautifulSoup(MarkdownIt('commonmark').enable('table').render(demos_text), 'html.parser')
-        self.assertEqual(len(demos_dom.select('.demo-gallery-card')), 64)
+        self.assertEqual(len(demos_dom.select('.demo-gallery-card')), 66)
         self.assertNotIn('src="assets/', demos_text)
         self.assertIn('src="../assets/', demos_text)
         self.assertIn('docs/social-demos.md', raw_readme)
@@ -123,7 +123,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Header badges reflect exact Tier 2 totals
         self.assertIn(f'/badge/Resources-{total}-', source)
-        self.assertIn('/badge/Open_Source-125-', source)
+        self.assertIn('/badge/Open_Source-126-', source)
         self.assertIn(f'/badge/Demo-{len(page.select(".entry[data-demo]"))}-', source)
 
         # Top-level MECE H2 groups & nav buttons
@@ -153,20 +153,20 @@ class WebsiteTest(unittest.TestCase):
 
         # Exact section entry counts
         for ident, count in [
-            ('articles', 11),
-            ('papers', 518),
-            ('open-source', 125),
+            ('articles', 12),
+            ('papers', 519),
+            ('open-source', 126),
             ('benchmarks', 152),
-            ('social-demos', 64),
+            ('social-demos', 66),
             ('learning-resources', 10),
-            ('blogs', 10),
+            ('blogs', 11),
             ('related-links', 12),
         ]:
             self.assertEqual(len(page.select(f'#{ident} .entry')), count, ident)
 
         # Articles rendered as reading entries; Blogs restored between Learning Resources and Related Links
-        self.assertEqual(len(page.select('#articles .reading-entry')), 11)
-        self.assertEqual(len(page.select('#articles .reading-resources')), 11)
+        self.assertEqual(len(page.select('#articles .reading-entry')), 12)
+        self.assertEqual(len(page.select('#articles .reading-resources')), 12)
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://hy.tencent.com/research/hypa"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://yliangwu.github.io/agents-for-dexterous-hands/en.html"]'))
         self.assertIsNotNone(page.select_one('#articles .reading-entry a[href="https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot"]'))
@@ -183,9 +183,10 @@ class WebsiteTest(unittest.TestCase):
             'https://x.com/MarilynLiu97/status/2128681942363304107',
             'https://yifank.github.io/post-astra-robotics/',
             'https://x.com/Ken_Goldberg/status/2100986412762087909',
+            'https://trinkle23897.github.io/learning-beyond-gradients/',
         ])
         self.assertEqual([e['data-date'] for e in page.select('#blogs .entry')], [
-            '2026-12-22', '2026-12-16', '2026-12-11', '2026-12-08', '2026-12-08', '2026-12-07', '2026-12-04', '2026-12-04', '2026-11-12', '2026-09-18',
+            '2026-12-22', '2026-12-16', '2026-12-11', '2026-12-08', '2026-12-08', '2026-12-07', '2026-12-04', '2026-12-04', '2026-11-12', '2026-09-18', '2026-05-07',
         ])
         self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/from-computer-use-to-robot-use/"]'))
         self.assertIsNotNone(page.select_one('#blogs a[href="https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/"]'))
@@ -231,10 +232,10 @@ class WebsiteTest(unittest.TestCase):
             'Evaluation & Observability Tooling',
             'Perception, Planning & Control Primitives',
         ])
-        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [52, 17, 22, 9, 25])
+        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [52, 17, 22, 9, 26])
         self.assertEqual([d.has_attr('open') for d in oss_disclosures], [False, False, False, False, False])
         self.assertEqual([b.get_text() for b in page.select('#open-source [data-oss-sort]')], ['Curated', 'Most stars'])
-        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 126)
+        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 127)
         self.assertFalse(page.select('#open-source img[src*="img.shields.io/github/stars/"]'))
         self.assertEqual(len(page.select('#open-source details.entry-notes')), 97)
 
@@ -328,11 +329,11 @@ class WebsiteTest(unittest.TestCase):
                 self.assertNotIn(note_text, item.select_one('.entry-description').get_text())
 
         # Papers 3-axis taxonomy & subsection facets
-        self.assertEqual(len(page.select('#papers .reading-entry')), 518)
+        self.assertEqual(len(page.select('#papers .reading-entry')), 519)
         self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="surveys"]')), 18)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 500)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 500)
-        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 518)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-subsection="methods"]')), 501)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-execution][data-evolution][data-interface]')), 501)
+        self.assertEqual(len(page.select('#papers .reading-entry[data-topics]')), 519)
         for new_paper in (
             'https://arxiv.org/abs/2612.45377',  # PodeRUA
             'https://arxiv.org/abs/2612.45317',  # η0-RL (OpenETA-RL)
@@ -592,7 +593,7 @@ class WebsiteTest(unittest.TestCase):
         self.assertIsNotNone(page.select_one('#social-demos #demo-order'))
         self.assertIsNotNone(page.select_one('#social-demos #demo-task'))
         cards = page.select('#social-demos .demo-card')
-        self.assertEqual(len(cards), 64)
+        self.assertEqual(len(cards), 66)
         self.assertEqual(len(page.select('.demo-grid')), 3)
         self.assertEqual({e['data-demo'] for e in page.select('.entry[data-demo]')}, {'real', 'simulation', 'perception'})
         self.assertEqual({e['data-demo-intro'] for e in page.select('[data-demo-intro]')}, {'real', 'simulation', 'perception'})

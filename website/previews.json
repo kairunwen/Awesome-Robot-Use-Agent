@@ -2242,5 +2242,13 @@
   "https://arxiv.org/abs/2612.46224": {
     "image": "assets/previews/baai-real-cover.jpg",
     "source": "https://arxiv.org/pdf/2612.46224v1"
+  },
+  "https://trinkle23897.github.io/beating-neural-nets/": {
+    "image": "previews/jiayi-weng-code-vs-nets.jpg",
+    "source": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg"
+  },
+  "https://arxiv.org/abs/2612.48653": {
+    "image": "previews/6957a8730b88a2d6.jpg",
+    "source": "https://arxiv.org/pdf/2612.48653v1"
   }
 }

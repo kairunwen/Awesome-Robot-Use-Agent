@@ -1,5 +1,6 @@
 {
   "article_summaries": {
+    "https://trinkle23897.github.io/beating-neural-nets/": {"meta": "Jiayi Weng · 2026-12-24 · Technical blog", "summary": "Jiayi Weng describes how a coding agent iterates executable policies from feedback. In a December 28 update, a 365-byte controller passes 913 of 1,024 simulated pen drops. It selects its initial motion from the pen state and executes the rest open loop. The repository includes the controller and evaluator."},
     "https://hy.tencent.com/research/hypa": {
       "meta": "Hypa Team, Tencent Hunyuan · 2026-12-28 · Technical blog",
       "summary": "Introduces Hypa (Hunyuan Physical Agent), keeping existing coding-agent harnesses (Claude Code, Codex) fixed while connecting embodiments through five privilege-free interfaces (`/spec`, `/status`, `/observe`, `/act`, `/finish`) in Tool or Code Mode. Pairs context ablations showing camera calibration outweighs depth or extra geometry tools with the AutoRoboTask environment/trajectory scaling pipeline (Taxonomy Synth + Any2Sim in Harbor format); mixing 100k RUA trajectories with 300k general agent trajectories lifts Hy4-Hypa average pass@1 across RoboDojo and RoboTwin 2.0 C2R from 34.0% to 64.7% (-66% tokens, -59% cost) and zero-shot RoboCasa365 transfer from 23% to 46% ([WeChat](https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg))."
@@ -534,6 +535,7 @@
     "https://arxiv.org/abs/2612.41662": "Rebinds tool arguments cleanly to new scene layouts while preserving verified workflows whenever subsequent attempts fail; achieves 94.35 mean score and 93.15% success rate on RoboDojo (equally averaged across four capabilities) while cutting runtime on repeated tasks with frozen planner weights."
   },
   "paper_summaries": {
+    "https://arxiv.org/abs/2612.48653": "Extends heuristic learning with task-level joint optimization across modules and incremental replacement on matched inputs. A reusable agent skill uses execution traces to diagnose solver failures, with examples in motion retargeting, arm planning, tracking, and camera motion.",
     "https://arxiv.org/abs/2612.49133": "Compiles navigation-agent decisions into a policy graph that reacts to live observations without online planner calls. The authors evaluate unseen R2R-CE routes and show a Unitree G1 deployment.",
     "https://arxiv.org/abs/2612.48877": "Allocates decisions by action phase, delegating recurring geometric adjustments to skills that use visual and proprioceptive feedback and reserving VLM calls for semantic decisions.",
     "https://arxiv.org/abs/2612.48606": "Infers what to remember from action prediction errors and refines memory prompts. Evaluated on RoboMME, MIKASA, and two real-world tasks.",

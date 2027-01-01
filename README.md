@@ -4,7 +4,7 @@
 
 # Awesome Robot Use Agent (RUA)
 
-[![Awesome](https://img.shields.io/badge/Awesome-List-111111.svg?style=for-the-badge&labelColor=000000&logo=awesomelists&logoColor=white)](https://awesome.re) [![Website](https://img.shields.io/badge/Website-Visit-111111.svg?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=white)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/) [![Resources](https://img.shields.io/badge/Resources-902-111111.svg?style=for-the-badge&labelColor=000000&logo=readthedocs&logoColor=white)](#contents) [![Open Source](https://img.shields.io/badge/Open_Source-125-111111.svg?style=for-the-badge&labelColor=000000&logo=ros&logoColor=white)](#open-source) [![Demo](https://img.shields.io/badge/Demo-64-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](#social-demos)
+[![Awesome](https://img.shields.io/badge/Awesome-List-111111.svg?style=for-the-badge&labelColor=000000&logo=awesomelists&logoColor=white)](https://awesome.re) [![Website](https://img.shields.io/badge/Website-Visit-111111.svg?style=for-the-badge&labelColor=000000&logo=githubpages&logoColor=white)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/) [![Resources](https://img.shields.io/badge/Resources-908-111111.svg?style=for-the-badge&labelColor=000000&logo=readthedocs&logoColor=white)](#contents) [![Open Source](https://img.shields.io/badge/Open_Source-126-111111.svg?style=for-the-badge&labelColor=000000&logo=ros&logoColor=white)](#open-source) [![Demo](https://img.shields.io/badge/Demo-66-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](#social-demos)
 <br>
 [![Discord Join](https://img.shields.io/badge/Discord-Join-111111.svg?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white)](https://discord.gg/rpBvfef4b) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-111111.svg?style=for-the-badge&labelColor=000000&logo=git&logoColor=white)](#-contributing) [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg?style=for-the-badge&labelColor=000000)](LICENSE) [![GitHub Stars](https://img.shields.io/github/stars/kairunwen/Awesome-Robot-Use-Agent?style=for-the-badge&label=Stars&labelColor=000000&color=111111&logo=github&logoColor=white)](https://github.com/kairunwen/Awesome-Robot-Use-Agent) [![Kairun Follow](https://img.shields.io/badge/Kairun-Follow-111111.svg?style=for-the-badge&labelColor=000000&logo=x&logoColor=white)](https://x.com/KairunWen)
 
@@ -83,6 +83,7 @@ A curated collection of articles, papers, open-source projects, benchmarks, and 
 |Date|Article|Links|
 |-|-|-|
 |`261228`|**Hypa: Scaling Agents to the Physical World** *(Hypa Team, Tencent Hunyuan · Technical blog)*|[![Article][ba]](https://hy.tencent.com/research/hypa) · [WeChat](https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg)|
+|`261224`|**Beating Neural Nets with Code** *(Jiayi Weng · Technical blog)*|[![Article][ba]](https://trinkle23897.github.io/beating-neural-nets/) [![Code](https://img.shields.io/github/stars/Trinkle23897/beating-neural-nets?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/Trinkle23897/beating-neural-nets)|
 |`261217`|**Agents for Dexterous Hands** *(Yuliang Wu, Jianwen Li, Xiaolong Huang · Evaluation report)*|[![Article][ba]](https://yliangwu.github.io/agents-for-dexterous-hands/en.html)|
 |`261215`|**Agentic Robotics: Can frontier models drive a real robot?** *(Aseem Doriwala, Pragna Mannam, Yuan (Emily) Xue (Scale Labs) · Evaluation report)*|[![Article][ba]](https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot)|
 |`261122`|**Why is Astra better on Codex for robotics?** *(Drew Nguyen (Robocurve) · Evaluation report)*|[![Article][ba]](https://robocurve.org/blog/codex-vs-inspect-robots/)|
@@ -136,12 +137,13 @@ Dates refer to first arXiv release unless noted. Method summaries reflect author
 <a id="execution-feedback-and-recovery"></a>
 
 <details class="paper-group">
-<summary><strong>2026-12 (242 papers)</strong></summary>
+<summary><strong>2026-12 (243 papers)</strong></summary>
 
 |Date|Paper|Links|
 |-|-|-|
 |`261230`|**Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation (A2G)**|[![Paper][bp]](https://arxiv.org/abs/2612.49133) [![Project][bw]](https://liwei-zhu.github.io/A2G/)|
 |`261230`|**Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents (PhaseRUA)**|[![Paper][bp]](https://arxiv.org/abs/2612.48877)|
+|`261230`|**Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision**|[![Paper][bp]](https://arxiv.org/abs/2612.48653) [![Code](https://img.shields.io/github/stars/giogio444/heuristic-learning?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/giogio444/heuristic-learning)|
 |`261230`|**MEMI: Reverse-Engineering What Robots Should Remember**|[![Paper][bp]](https://arxiv.org/abs/2612.48606)|
 |`261230`|**AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI**|[![Paper][bp]](https://arxiv.org/abs/2612.48312)|
 |`261230`|**ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos**|[![Paper][bp]](https://arxiv.org/abs/2612.48047) [![Project][bw]](https://bear-ty.github.io/ActMirror_page/) [![Code](https://img.shields.io/github/stars/bear-ty/ActMirror?style=flat-square&logo=github&label=Code%20%E2%98%85&color=333)](https://github.com/bear-ty/ActMirror)|
@@ -877,6 +879,7 @@ Reusable perception, grasp generation, motion planning, execution infrastructure
 |**cuRobo**|Planning & Control|GPU-accelerated kinematics, collision checking, and motion generation. Requires CUDA, robot and collision-world configuration, and an execution adapter. Planning a trajectory does not verify task success.|[Code and documentation](https://github.com/NVlabs/curobo) · [Paper (V2)](https://arxiv.org/abs/2603.05493) · [Docs](https://nvlabs.github.io/curobo)|
 |**PyRoki**|Planning & Control|JAX-based robot kinematic optimization, inverse kinematics, and configurable collision costs. A default ASPIRE simulation service and an ENPIRE planning backend. Collision handling depends on the integration; ENPIRE’s documented RoboCasa IK path has no scene collision checking.|[Paper](https://arxiv.org/abs/2505.03728) · [Project](https://pyroki-toolkit.github.io/) · [Code and documentation](https://github.com/chungmin99/pyroki) · [ASPIRE integration](https://github.com/NVlabs/ASPIRE/blob/main/aspire/sim/docs/configuration.md)|
 |**RoboKit**|Planning & Control|GPU-parallel differentiable optimization for inverse kinematics, motion planning, retargeting, grasp synthesis, and simulation-based control. Loads URDF/MJCF models and composes task objectives through Python APIs. Applications can connect its solvers to agent tools, robot execution, and outcome feedback.|[Paper](https://openrobokit.com/robokit/paper.pdf) · [Project](https://openrobokit.com/robokit/) · [Code and documentation](https://github.com/openrobokit/robokit) · [Docs](https://openrobokit.com/docs/robokit/overview/)|
+|**Heuristic Mimic**|Planning & Control|Uses coding-agent iteration in simulation to build a classical whole-body tracking controller for Unitree R1. The author reports 12 of 26 dances completed on hardware. The public repository provides simulation code.|[Project](https://jiahuilei.com/blog/heuristic-mimic/) · [Code](https://github.com/JiahuiLei/Heuristic-Mimic)|
 |**MPlib**|Planning & Control|Lightweight Python motion planning decoupled from ROS. A planning backend for a custom tool; robot models, collision geometry, and execution must be supplied by the application.|[Code and documentation](https://github.com/haosulab/MPlib) · [Docs](https://motion-planning-lib.readthedocs.io/)|
 |**Mink**|Planning & Control|MuJoCo-based differential inverse kinematics with joint limits and collision avoidance. A local kinematic solver, not a global task planner or a locomotion policy. The application supplies targets and the control loop.|[Code and documentation](https://github.com/kevinzakka/mink) · [Docs](https://kevinzakka.github.io/mink/)|
 |**Pink**|Planning & Control|Task-weighted differential inverse kinematics using Pinocchio and quadratic-programming solvers. ENPIRE’s YAM environment uses Pink to convert end-effector targets into joint velocities. Requires a robot model, task targets, and a control loop; it is not a global motion planner.|[Code and documentation](https://github.com/pink-kinematics/pink) · [ENPIRE integration](https://github.com/NVlabs/ENPIRE/blob/main/enpire/env/forge/cap/env/yam.py)|
@@ -1064,9 +1067,9 @@ Reusable perception, grasp generation, motion planning, execution infrastructure
 ## Social Demos
 
 <!-- social-demos:placeholder:start -->
-Explore 64 demos of GPT-6 Astra, OpenAI Skydive, and GPT-Ada on real robots, in simulation, and in perception and reconstruction tasks. The gallery includes X / Twitter and RedNote posts through 2026-12-21. It lives on a separate page to keep this README within GitHub’s 512 KB rendering limit.
+Explore 66 demos of robot-use agents and agent-generated controllers on real robots, in simulation, and in perception and reconstruction tasks. The gallery includes X / Twitter and RedNote posts through 2026-12-30. It lives on a separate page to keep this README within GitHub’s 512 KB rendering limit.
 
-- **[Browse all 64 Social Demos →](docs/social-demos.md)** ([Real robots](docs/social-demos.md#real-robot-demonstrations) · [Simulation](docs/social-demos.md#simulation-demonstrations) · [Perception & reconstruction](docs/social-demos.md#perception-and-reconstruction))
+- **[Browse all 66 Social Demos →](docs/social-demos.md)** ([Real robots](docs/social-demos.md#real-robot-demonstrations) · [Simulation](docs/social-demos.md#simulation-demonstrations) · [Perception & reconstruction](docs/social-demos.md#perception-and-reconstruction))
 - **[Interactive filterable gallery on the website →](https://kairunwen.github.io/Awesome-Robot-Use-Agent/#social-demos)**
 <!-- social-demos:placeholder:end -->
 
@@ -1121,6 +1124,8 @@ Technical blogs, field notes, and engineering retrospectives on robot-use agents
 - **[Post-Astra Robotics](https://yifank.github.io/post-astra-robotics/)** — Yifan Kang (@kyiiiifan) · 2026-11-12 · **Technical Blog (EN / ZH)**. Reflections from CoRL 2026 on why frontier coding agents now lead manipulation benchmarks like RoboDojo Sim, the revival of classical robotics abstractions, seconds-scale thinking latency, and open research problems ([X post](https://x.com/kyiiiifan/status/2122389760903659532)).
 
 - **[Goosebumps: a Paradigm Shift is Occurring in Robotics](https://x.com/Ken_Goldberg/status/2100986412762087909)** — Ken Goldberg · 2026-09-18 · **Perspective**. Argues that coding agents can bridge model-based engineering and robot learning by writing, testing, and refining modular robot programs offline. Discusses GaP, inverse physics, and real-to-simulation-to-real development, alongside remaining challenges in simulation accuracy, verification, and generalization.
+
+- **[Learning Beyond Gradients](https://trinkle23897.github.io/learning-beyond-gradients/)** — Jiayi Weng · 2026-05-07 · **Technical blog**. Introduces heuristic learning as iterative editing of executable programs using trial feedback, failure replays, and regression tests. Includes MuJoCo Ant and HalfCheetah case studies. [Code](https://github.com/Trinkle23897/learning-beyond-gradients)
 
 ---
 

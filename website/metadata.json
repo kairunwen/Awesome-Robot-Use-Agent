@@ -33413,5 +33413,53 @@
       "safety-verification",
       "real-robot"
     ]
+  },
+  "https://trinkle23897.github.io/beating-neural-nets/": {
+    "date": "2026-12-24",
+    "authors": [
+      "Jiayi Weng"
+    ],
+    "source": "https://trinkle23897.github.io/beating-neural-nets/",
+    "date_source": "https://trinkle23897.github.io/beating-neural-nets/"
+  },
+  "https://arxiv.org/abs/2612.48653": {
+    "date": "2026-12-30",
+    "authors": [
+      "Jiachen Zeng",
+      "Xiaoxiao Long"
+    ],
+    "source": "https://arxiv.org/pdf/2612.48653v1",
+    "date_source": "https://arxiv.org/abs/2612.48653",
+    "institutions": [
+      {
+        "name": "Nanjing University",
+        "url": "https://www.nju.edu.cn/",
+        "logo": "institutions/3e8ca55becad.png",
+        "logo_source": "https://www.nju.edu.cn/images/favicon.png"
+      }
+    ],
+    "publication": {
+      "venue": "ArXiv",
+      "year": 2026,
+      "source": "https://arxiv.org/abs/2612.48653"
+    },
+    "topics": [
+      "code-harness",
+      "manipulation",
+      "humanoid-dexterous"
+    ],
+    "taxonomy": {
+      "execution": "build-time",
+      "evolution": "adapted",
+      "interface": "code-apis"
+    }
+  },
+  "https://trinkle23897.github.io/learning-beyond-gradients/": {
+    "date": "2026-05-07",
+    "authors": [
+      "Jiayi Weng"
+    ],
+    "source": "https://trinkle23897.github.io/learning-beyond-gradients/",
+    "date_source": "https://trinkle23897.github.io/learning-beyond-gradients/"
   }
 }

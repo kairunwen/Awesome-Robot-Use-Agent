@@ -797,7 +797,7 @@
     "https://arxiv.org/abs/2611.37676": "RALLY frames code-policy refinement as a two-agent game where an adversary proposes failure-inducing scene variations and a collaborator proposes related tasks to broaden harness generality.",
     "https://arxiv.org/abs/2611.36808": "Has robot coding agents author an executable, fault-certified code world model before writing manipulation skills so predicted subgoal outcomes can detect disturbances and trigger rollbacks.",
     "https://arxiv.org/abs/2611.36564": "Uses a language-model agent to express the entire feasible action set of a manipulation task in Lean 4 over physical laws, then selects and verifies a command before moving the robot.",
-    "https://arxiv.org/abs/2611.34778": "X-Harness studies how to combine a reasoning VLM with VLA and world-action policies through a robot-control harness.",
+    "https://arxiv.org/abs/2611.34778": "X-Harness evolves auditable programs that orchestrate frozen VLA and world-action policies, 3D perception, and motion primitives. Offline execution runs at 16.7–25 Hz without test-time VLM calls, with optional watchdog-triggered rescue.",
     "https://arxiv.org/abs/2611.34750": "SOLVE lets a multimodal agent issue sparse, ordered 6-DoF end-effector keyposes and revise them from execution feedback.",
     "https://arxiv.org/abs/2611.34675": "RoboEvo² uses policy failures to guide harness evolution and verified harness trajectories to improve the policy.",
     "https://arxiv.org/abs/2611.33915": "SEEK retains executable manipulation procedures and measured action effects so a frozen model can improve across attempts.",
@@ -1468,7 +1468,7 @@
     },
     "ARISE Harness": {
       "summary": "Feedback, setup & limits",
-      "html": "<p><strong>Feedback / workflow:</strong> Coding agents write vision-only Graph-as-Policy workflows using calibrated RGB-D and proprioception (static checks block privileged simulator access), refine from development debug reports, and require ≥97% success on held-out scenes.</p><p><strong>Setup:</strong> MIT license; requires Linux, an NVIDIA GPU, uv, and Claude Code (or compatible coding agent) plus per-benchmark setup scripts.</p><p><strong>Limits:</strong> Evaluated on simulated manipulation suites; DexMimicGen, Adroit, and RoboCasa tasks live separately in Agentic Data Curation.</p>"
+      "html": "<p><strong>Feedback / workflow:</strong> Coding agents write vision-only Graph-as-Policy workflows using calibrated RGB-D and proprioception (static checks block privileged simulator access), refine from development debug reports that may contain simulator state, and target ≥97% success on held-out scenes.</p><p><strong>Setup:</strong> MIT license; requires Linux, an NVIDIA GPU, uv, and Claude Code (or compatible coding agent) plus per-benchmark setup scripts.</p><p><strong>Limits:</strong> The public setup scripts cover 51 of the 54 reported programs. The remaining simulator tasks are linked through Agentic Data Curation.</p>"
     },
     "open-robot-skills": {
       "summary": "Feedback, setup & limits",

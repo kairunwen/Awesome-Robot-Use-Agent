@@ -20,7 +20,7 @@ class WebsiteTest(unittest.TestCase):
         # Video CDN rejects a localhost Referer; media requests must omit it.
         self.assertIsNotNone(page.select_one('meta[name="referrer"][content="no-referrer"]'))
         self.assertEqual(len(page.select('.entry')), total)
-        self.assertEqual(total, 908)
+        self.assertEqual(total, 910)
 
         guide_image = page.select_one("#getting-started .guide-visual img")
         self.assertEqual(guide_image["src"], "assets/previews/robot-use-overview.png")
@@ -123,7 +123,7 @@ class WebsiteTest(unittest.TestCase):
 
         # Header badges reflect exact Tier 2 totals
         self.assertIn(f'/badge/Resources-{total}-', source)
-        self.assertIn('/badge/Open_Source-126-', source)
+        self.assertIn('/badge/Open_Source-128-', source)
         self.assertIn(f'/badge/Demo-{len(page.select(".entry[data-demo]"))}-', source)
 
         # Top-level MECE H2 groups & nav buttons
@@ -155,7 +155,7 @@ class WebsiteTest(unittest.TestCase):
         for ident, count in [
             ('articles', 12),
             ('papers', 519),
-            ('open-source', 126),
+            ('open-source', 128),
             ('benchmarks', 152),
             ('social-demos', 66),
             ('learning-resources', 10),
@@ -232,10 +232,10 @@ class WebsiteTest(unittest.TestCase):
             'Evaluation & Observability Tooling',
             'Perception, Planning & Control Primitives',
         ])
-        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [52, 17, 22, 9, 26])
+        self.assertEqual([len(d.select('.entry')) for d in oss_disclosures], [54, 17, 22, 9, 26])
         self.assertEqual([d.has_attr('open') for d in oss_disclosures], [False, False, False, False, False])
         self.assertEqual([b.get_text() for b in page.select('#open-source [data-oss-sort]')], ['Curated', 'Most stars'])
-        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 127)
+        self.assertEqual(len(page.select('#open-source .project-stars[data-stars-url]')), 129)
         self.assertFalse(page.select('#open-source img[src*="img.shields.io/github/stars/"]'))
         self.assertEqual(len(page.select('#open-source details.entry-notes')), 97)
 
